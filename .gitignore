@@ -34,6 +34,11 @@ env/.env.local
 env/*.local
 # Committed: env/.env.test, env/.env.production, env/.env.example
 
+# Root environment files
+.env
+.env.development
+.env.uat
+
 # AI agents
 CLAUDE.md
 /.claude
