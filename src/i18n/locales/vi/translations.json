@@ -1,0 +1,3484 @@
+{
+  "nav": {
+    "dashboards": {
+      "dashboards": "Bảng điều khiển",
+      "home": "Trang chủ",
+      "organization": "Quản lý Tổ chức & Đào tạo"
+    },
+    "academic_ops": {
+      "academic_ops": "Vận hành học vụ",
+      "credit_transfers": "Công nhận tín chỉ",
+      "grade_appeals": "Phúc khảo điểm",
+      "conduct_scores": "Điểm rèn luyện",
+      "program_history": "Lịch sử chuyển ngành",
+      "grade_scales": "Thang điểm",
+      "transcript": "Bảng điểm & GPA",
+      "academic_warnings": "Cảnh báo học vụ",
+      "graduation": "Xét tốt nghiệp",
+      "group_curriculum": "Chương trình đào tạo",
+      "group_operations": "Tổ chức đào tạo",
+      "group_grades": "Điểm & Học vụ",
+      "group_graduation": "Tốt nghiệp & CTSV",
+      "courses": "Môn học",
+      "subjects": "Học phần",
+      "program_subjects": "Khung chương trình",
+      "elective_groups": "Nhóm tự chọn",
+      "prerequisites": "Điều kiện tiên quyết",
+      "equivalences": "Học phần tương đương",
+      "academic_years": "Niên khóa",
+      "semesters": "Học kỳ",
+      "course_sections": "Lớp học phần",
+      "enrollments": "Đăng ký học phần",
+      "score_components": "Đầu điểm",
+      "grade_entry": "Nhập điểm",
+      "group_planning": "Kế hoạch & Tổ chức ĐT",
+      "group_grading": "Quản lý điểm",
+      "group_standing": "Học vụ & Tiến độ",
+      "group_student_affairs": "Công tác sinh viên"
+    },
+    "organization": {
+      "faculties": "Quản lý Khoa",
+      "subjects": "Quản lý Bộ môn",
+      "branches": "Quản lý Ngành",
+      "programs": "Quản lý Chương trình đào tạo",
+      "subjects_detail": "Quản lý Môn học phần"
+    },
+    "management_user": {
+      "user": "Quản lý Người dùng",
+      "account": "Quản lý Tài khoản",
+      "teacher": "Quản lý Giáo viên",
+      "student": "Quản lý Học sinh"
+    },
+    "train_ops": {
+      "train_ops": "Đào tạo & vận hành",
+      "nominal_class": "Lớp danh nghĩa"
+    },
+    "classsection_course": {
+      "classsection_course": "Lớp học phần/Khoá học",
+      "my_courses": "Khóa học tôi đã tạo"
+    },
+    "settings": {
+      "settings": "Cài đặt",
+      "general": "Tổng quan",
+      "appearance": "Giao diện"
+    },
+    "search": {
+      "placeholder": "Tìm trang, chức năng...",
+      "no_results": "Không tìm thấy kết quả"
+    },
+    "super_admin": {
+      "title": "Quản lý Hệ thống SaaS"
+    }
+  },
+  "common": {
+    "delete": "Xóa",
+    "confirm": "Xác nhận",
+    "cancel": "Hủy",
+    "creating": "Đang tạo",
+    "create": "Thêm",
+    "active": "Hoạt động",
+    "inactive": "Không hoạt động",
+    "male": "Nam",
+    "female": "Nữ",
+    "other": "Khác",
+    "working": "Đang làm việc",
+    "not_working": "Không làm việc",
+    "formal": "Chính thức",
+    "informal": "Không chính thức",
+    "regular": "Thường",
+    "advanced": "Nâng cao",
+    "high_quality": "Chất lượng cao",
+    "credit": "Tín chỉ",
+    "course": "Niên chế",
+    "account_granted": "Đã cấp tài khoản",
+    "account_not_granted": "Chưa cấp tài khoản",
+    "studying": "Đang học",
+    "graduated": "Đã tốt nghiệp",
+    "suspended": "Bảo lưu",
+    "dropped": "Thôi học",
+    "view": "Xem",
+    "university": "Đại học",
+    "college": "Cao đẳng",
+    "graduate": "Sau đại học",
+    "fulltime": "Toàn thời gian",
+    "parttime": "Bán thời gian",
+    "blended": "Kết hợp",
+    "transfer": "Hợp đồng thời hạn",
+    "all": "Tất cả",
+    "result": "Kết quả",
+    "saving": "Đang lưu",
+    "save": "Lưu",
+    "edit": "Chỉnh sửa",
+    "back": "Quay lại",
+    "results": "Kết quả",
+    "no_data": "Không có dữ liệu",
+    "loading": "Đang tải...",
+    "add": "Thêm",
+    "selected_rows": {
+      "selected_count": "Đã chọn {{count}} dòng",
+      "in_total": "trên tổng {{total}}",
+      "delete": "Xóa đã chọn",
+      "delete_selected": "Xóa đã chọn",
+      "confirm": {
+        "title": "Xóa các mục đã chọn",
+        "message": "Bạn có chắc chắn muốn xóa {{count}} mục đã chọn?",
+        "confirm": "Xóa",
+        "success_title": "Đã xóa thành công",
+        "error_title": "Xóa thất bại"
+      },
+      "cancel": "Hủy"
+    }
+  },
+  "auth": {
+    "login": "Đăng nhập",
+    "welcome_back": "Chào mừng trở lại",
+    "please_sign_in": "Vui lòng đăng nhập để tiếp tục",
+    "username": "Tên đăng nhập",
+    "password": "Mật khẩu",
+    "login_failed": "Đăng nhập không thành công.",
+    "invalid_response": "Phản hồi đăng nhập không hợp lệ",
+    "or": "HOẶC",
+    "google_login_failed": "Đăng nhập bằng Google không thành công.",
+    "change_password_title": "Đổi mật khẩu",
+    "change_password_subtitle": "Tài khoản của bạn cần đổi mật khẩu trước khi sử dụng",
+    "new_password": "Mật khẩu mới",
+    "confirm_new_password": "Xác nhận mật khẩu mới",
+    "password_required": "Vui lòng nhập mật khẩu",
+    "password_rule": "Mật khẩu phải dài từ 8 ký tự, gồm ít nhất 1 chữ hoa, 1 chữ thường và 1 chữ số.",
+    "password_not_match": "Mật khẩu xác nhận không khớp",
+    "change_password_submit": "Đổi mật khẩu",
+    "change_password_success": "Đổi mật khẩu thành công",
+    "change_password_failed": "Đổi mật khẩu không thành công.",
+    "back_to_login": "Quay lại đăng nhập"
+  },
+  "profile": {
+    "profile": "Hồ sơ",
+    "settings": "Cài đặt",
+    "settings_desc": "Cài đặt hồ sơ",
+    "logout": "Đăng xuất",
+    "roles": {
+      "Student": "Sinh viên",
+      "Teacher": "Giảng viên",
+      "School": "Trường",
+      "Admin": "Quản trị",
+      "Approver": "Duyệt",
+      "Uploader": "Tải lên"
+    }
+  },
+  "settings_page": {
+    "general": {
+      "title": "Tổng quan",
+      "subtitle": "Cập nhật thông tin tài khoản",
+      "avatar": "Ảnh đại diện",
+      "username": "Tên đăng nhập",
+      "full_name": "Họ và tên",
+      "email": "Email",
+      "phone": "Số điện thoại",
+      "cancel": "Hủy",
+      "save": "Lưu"
+    },
+    "theme": {
+      "title": "Giao diện",
+      "subtitle": "Thay đổi giao diện của ứng dụng"
+    }
+  },
+  "faculties_page": {
+    "title": "Quản lý khoa",
+    "subtitle": {
+      "empty_all": "Chưa có khoa nào trong hệ thống",
+      "no_match": "Không tìm thấy khoa phù hợp ({{count}} khoa có sẵn)",
+      "list_summary": "Danh sách các khoa thuộc trường ({{faculties}} khoa)"
+    },
+    "search_placeholder": "Tìm kiếm theo tên khoa",
+    "status_placeholder": "Chọn trạng thái",
+    "status": {
+      "all": "Tất cả",
+      "active": "Hoạt động",
+      "inactive": "Tạm nghỉ"
+    },
+    "buttons": {
+      "add_new": "Thêm khoa mới",
+      "add_from_file": "Thêm mới bằng file",
+      "download_template": "Tải xuống file mẫu",
+      "template": "Mẫu",
+      "export_excel": "Xuất Excel",
+      "export_pdf": "Xuất PDF",
+      "retry": "Thử lại",
+      "add_first": "Thêm khoa đầu tiên"
+    },
+    "loading": "Đang tải dữ liệu...",
+    "error": {
+      "load_failed": "Có lỗi xảy ra khi tải dữ liệu"
+    },
+    "empty": {
+      "title": "Không có khoa nào",
+      "filter_no_results": "Không tìm thấy khoa nào phù hợp với bộ lọc hiện tại",
+      "no_items": "Chưa có khoa nào được tạo trong hệ thống"
+    },
+    "columns": {
+      "stt": "STT",
+      "code": "Mã khoa",
+      "title": "Tên khoa",
+      "status": "Trạng thái",
+      "description": "Mô tả",
+      "note": "Ghi chú",
+      "office_location": "Địa điểm văn phòng",
+      "major_related": "Số ngành trực thuộc",
+      "subject_related": "Số bộ môn trực thuộc",
+      "established_date": "Ngày tạo",
+      "updated_at": "Ngày cập nhật",
+      "detail": "Chi tiết",
+      "edit": "Chỉnh sửa",
+      "delete": "Xóa"
+    },
+    "selected_rows": {
+      "selected_count": "Đã chọn {{count}}",
+      "in_total": "trong {{total}} khoa",
+      "delete": "Xóa",
+      "confirm": {
+        "bulk_delete": {
+          "pending": {
+            "title": "Xác nhận xóa nhiều khoa",
+            "description": "Bạn có chắc chắn muốn xóa {{count}} khoa đã chọn? Sau khi xóa sẽ không thể khôi phục.",
+            "action": "Xóa {{count}} khoa"
+          },
+          "success": {
+            "title": "Đã xóa các khoa thành công",
+            "action": "Hoàn tất"
+          },
+          "error": {
+            "title": "Xóa các khoa thất bại",
+            "description": "Có lỗi xảy ra khi xóa {{count}} khoa. Vui lòng kiểm tra kết nối mạng và thử lại.",
+            "action": "Thử lại"
+          }
+        },
+        "cancel": "Hủy"
+      }
+    },
+    "actions": {
+      "view": "Xem",
+      "edit_title": "Chỉnh sửa",
+      "delete_title": "Xóa"
+    },
+    "description_empty": "Chưa có mô tả",
+    "delete_confirm": {
+      "single": {
+        "pending": {
+          "title": "Xác nhận xóa khoa",
+          "description": "Bạn có chắc chắn muốn xóa khoa này? Sau khi xóa sẽ không thể khôi phục.",
+          "action": "Xóa khoa"
+        },
+        "success": {
+          "title": "Đã xóa khoa thành công",
+          "description": "Khoa đã được xóa khỏi hệ thống thành công.",
+          "action": "Hoàn tất"
+        },
+        "error": {
+          "title": "Xóa khoa thất bại",
+          "description": "Có lỗi xảy ra khi xóa khoa. Vui lòng kiểm tra kết nối mạng và thử lại.",
+          "action": "Thử lại"
+        },
+        "cancel": "Hủy"
+      }
+    },
+    "add_modal": {
+      "title": "Thêm Khoa Mới",
+      "cancel": "Hủy",
+      "submit": {
+        "uploading": "Đang upload...",
+        "creating": "Đang tạo...",
+        "create": "Thêm khoa mới"
+      },
+      "form": {
+        "title": {
+          "label": "Tên khoa",
+          "placeholder": "Nhập tên khoa",
+          "required": "Vui lòng nhập tên khoa"
+        },
+        "code": {
+          "label": "Mã khoa",
+          "placeholder": "Nhập mã khoa",
+          "required": "Vui lòng nhập mã khoa"
+        },
+        "description": {
+          "label": "Mô tả khoa",
+          "placeholder": "Nhập mô tả về khoa"
+        },
+        "status": {
+          "label": "Trạng thái hoạt động",
+          "placeholder": "Chọn trạng thái",
+          "active": "Hoạt động",
+          "inactive": "Tạm nghỉ"
+        },
+        "dean": {
+          "label": "Trưởng khoa",
+          "placeholder": "Chọn trưởng khoa"
+        },
+        "established_date": {
+          "label": "Ngày thành lập",
+          "placeholder": "DD-MM-YYYY"
+        },
+        "phone": {
+          "label": "Điện thoại khoa",
+          "placeholder": "Nhập số điện thoại của khoa"
+        },
+        "email": {
+          "label": "Email khoa",
+          "placeholder": "Nhập email liên hệ của khoa"
+        },
+        "office_location": {
+          "label": "Địa chỉ khoa",
+          "placeholder": "Nhập địa chỉ văn phòng khoa"
+        },
+        "major_related": {
+          "label": "Số ngành trực thuộc",
+          "placeholder": "Nhập số ngành trực thuộc"
+        },
+        "subject_related": {
+          "label": "Số bộ môn trực thuộc",
+          "placeholder": "Nhập số bộ môn trực thuộc"
+        },
+        "note": {
+          "label": "Ghi chú",
+          "placeholder": "Thêm ghi chú (nếu có)"
+        }
+      },
+      "upload": {
+        "section_title": "Logo Khoa",
+        "drop_or_click": "Kéo thả hoặc Chọn file",
+        "hint": "JPG, PNG tối đa 800x400, 2MB",
+        "file_name": "Tên file:",
+        "file_size": "Kích thước:",
+        "file_type": "Loại:",
+        "note": "💡 Lưu ý: File sẽ được upload lên AWS S3 khi bấm \"Thêm khoa mới\""
+      },
+      "toast": {
+        "create_success": "Thêm khoa thành công!",
+        "create_error": "Không thể tạo khoa. Vui lòng thử lại!",
+        "presigned_busy": "Hệ thống đang bận. Vui lòng đợi trong giây lát.",
+        "system_busy": "Hệ thống đang bận. Vui lòng kiểm tra lại.",
+        "upload_failed": "Tải file thất bại. Vui lòng thực hiện lại.",
+        "type_invalid": "Chỉ chấp nhận file JPG, PNG",
+        "size_invalid": "File không được vượt quá 2MB",
+        "upload_failed_with_msg": "Upload thất bại: {{message}}"
+      }
+    },
+    "edit_modal": {
+      "title": "Chỉnh Sửa Khoa",
+      "cancel": "Hủy",
+      "submit": {
+        "uploading": "Đang upload...",
+        "updating": "Đang cập nhật...",
+        "update": "Cập nhật khoa"
+      },
+      "form": {
+        "title": {
+          "label": "Tên khoa",
+          "placeholder": "Nhập tên khoa",
+          "required": "Vui lòng nhập tên khoa"
+        },
+        "code": {
+          "label": "Mã khoa",
+          "placeholder": "Nhập mã khoa",
+          "required": "Vui lòng nhập mã khoa"
+        },
+        "description": {
+          "label": "Mô tả khoa",
+          "placeholder": "Nhập mô tả về khoa"
+        },
+        "status": {
+          "label": "Trạng thái hoạt động",
+          "placeholder": "Chọn trạng thái",
+          "active": "Hoạt động",
+          "inactive": "Tạm nghỉ"
+        },
+        "dean": {
+          "label": "Trưởng khoa",
+          "placeholder": "Chọn trưởng khoa"
+        },
+        "established_date": {
+          "label": "Ngày thành lập",
+          "placeholder": "DD-MM-YYYY"
+        },
+        "phone": {
+          "label": "Điện thoại khoa",
+          "placeholder": "Nhập số điện thoại của khoa"
+        },
+        "email": {
+          "label": "Email khoa",
+          "placeholder": "Nhập email liên hệ của khoa"
+        },
+        "office_location": {
+          "label": "Địa chỉ khoa",
+          "placeholder": "Nhập địa chỉ văn phòng khoa"
+        },
+        "major_related": {
+          "label": "Số ngành trực thuộc",
+          "placeholder": "Nhập số ngành trực thuộc"
+        },
+        "subject_related": {
+          "label": "Số bộ môn trực thuộc",
+          "placeholder": "Nhập số bộ môn trực thuộc"
+        },
+        "note": {
+          "label": "Ghi chú",
+          "placeholder": "Thêm ghi chú (nếu có)"
+        }
+      },
+      "toast": {
+        "update_success": "Cập nhật khoa thành công!",
+        "update_error": "Không thể cập nhật khoa. Vui lòng thử lại!",
+        "upload_failed_with_msg": "Upload thất bại: {{message}}"
+      },
+      "upload_note": "💡 Lưu ý: File sẽ được upload lên AWS S3 khi bấm \"Cập nhật khoa\""
+    }
+  },
+  "majors_page": {
+    "title": "Quản lý ngành đào tạo",
+    "subtitle": {
+      "empty_all": "Chưa có ngành đào tạo nào trong hệ thống",
+      "no_match": "Không tìm thấy ngành phù hợp ({{count}} ngành có sẵn)",
+      "list_summary": "Hiển thị {{majors}} ngành đào tạo"
+    },
+    "search_placeholder": "Tìm kiếm theo tên ngành",
+    "status_placeholder": "Chọn trạng thái",
+    "faculty_placeholder": "Chọn khoa",
+    "status": {
+      "active": "Hoạt động",
+      "inactive": "Không hoạt động"
+    },
+    "faculty": {
+      "all": "Tất cả các khoa"
+    },
+    "actions": {
+      "view": "Xem",
+      "edit_title": "Chỉnh sửa ngành",
+      "delete_title": "Xóa ngành"
+    },
+    "confirm": {
+      "delete": {
+        "pending": {
+          "title": "Xóa ngành đào tạo?",
+          "description": "Hành động này không thể hoàn tác.",
+          "action": "Xóa"
+        },
+        "success": {
+          "title": "Đã xóa thành công",
+          "action": "Đóng"
+        },
+        "error": {
+          "title": "Xóa thất bại",
+          "description": "Vui lòng thử lại.",
+          "action": "Thử lại"
+        }
+      }
+    },
+    "buttons": {
+      "add_new": "Thêm ngành mới",
+      "add_from_file": "Thêm từ file",
+      "download_template": "Tải mẫu",
+      "export_excel": "Xuất Excel",
+      "export_pdf": "Xuất PDF",
+      "retry": "Thử lại",
+      "add_first": "Thêm ngành đầu tiên"
+    },
+    "loading": "Đang tải...",
+    "error": {
+      "load_failed": "Tải dữ liệu thất bại"
+    },
+    "empty": {
+      "title": "Không có ngành đào tạo",
+      "filter_no_results": "Không tìm thấy kết quả phù hợp với bộ lọc hiện tại",
+      "no_items": "Chưa có ngành đào tạo nào được tạo"
+    },
+    "columns": {
+      "stt": "STT",
+      "code": "Mã ngành",
+      "title": "Tên ngành",
+      "status": "Trạng thái",
+      "faculty": "Khoa",
+      "number_of_programs": "Số chương trình đào tạo",
+      "detail": "Chi tiết",
+      "edit": "Chỉnh sửa",
+      "delete": "Xóa"
+    },
+    "selected_rows": {
+      "selected_count": "Đã chọn {{count}}",
+      "in_total": "trong {{total}} ngành",
+      "delete": "Xóa",
+      "confirm": {
+        "title": "Xác nhận xóa",
+        "message": "Bạn có chắc chắn muốn xóa {{count}} ngành đã chọn?",
+        "cancel": "Hủy",
+        "confirm": "Xóa"
+      }
+    },
+    "toast": {
+      "delete_success": "Xóa ngành đào tạo thành công",
+      "delete_error": "Xóa ngành đào tạo thất bại",
+      "bulk_delete_success": "Đã xóa các ngành đào tạo đã chọn",
+      "bulk_delete_error": "Xóa nhiều ngành đào tạo thất bại",
+      "create_success": "Tạo ngành đào tạo thành công",
+      "create_error": "Tạo ngành đào tạo thất bại",
+      "update_success": "Cập nhật ngành đào tạo thành công",
+      "update_error": "Cập nhật ngành đào tạo thất bại"
+    },
+    "form": {
+      "title": "Tên ngành",
+      "code": "Mã ngành",
+      "english_title": "Tên tiếng Anh",
+      "description": "Mô tả",
+      "faculty": "Khoa",
+      "number_of_programs": "Số chương trình đào tạo",
+      "status": "Trạng thái",
+      "required": "Trường này là bắt buộc",
+      "save": "Lưu",
+      "cancel": "Hủy",
+      "create": "Tạo mới",
+      "update": "Cập nhật"
+    },
+    "modal": {
+      "add_title": "Thêm ngành đào tạo mới",
+      "edit_title": "Chỉnh sửa ngành đào tạo",
+      "exit_warning": "Bạn có chắc chắn muốn thoát? Dữ liệu chưa được lưu sẽ bị mất."
+    }
+  },
+  "programs_page": {
+    "title": "Quản lý chương trình đào tạo",
+    "subtitle": {
+      "empty_all": "Chưa có chương trình đào tạo nào trong hệ thống",
+      "no_match": "Không tìm thấy chương trình phù hợp ({{count}} chương trình có sẵn)",
+      "list_summary": "Hiển thị {{programs}} chương trình đào tạo"
+    },
+    "detail": {
+      "title": "Chi tiết chương trình đào tạo",
+      "back_to_list": "Quay lại danh sách chương trình đào tạo"
+    },
+    "tabs": {
+      "overview": "Tổng quan",
+      "curriculum": "Khung chương trình",
+      "curriculum_content": "Thông tin khung chương trình đào tạo sẽ được hiển thị tại đây",
+      "subjects": "Môn học",
+      "subjects_content": "Danh sách môn học trong chương trình đào tạo",
+      "students": "Sinh viên",
+      "students_content": "Danh sách sinh viên theo học chương trình này",
+      "curriculum_empty": "Chưa có học phần nào trong khung chương trình",
+      "subjects_empty": "Chưa có môn học nào trong chương trình",
+      "students_empty": "Chưa có sinh viên nào trong chương trình này",
+      "semester": "Học kỳ",
+      "required": "Bắt buộc",
+      "elective": "Tự chọn",
+      "subject_code": "Mã học phần",
+      "subject_name": "Tên học phần",
+      "credits": "Số tín chỉ",
+      "elective_group": "Nhóm tự chọn",
+      "student_code": "Mã sinh viên",
+      "student_name": "Họ và tên",
+      "class": "Lớp",
+      "gpa": "GPA",
+      "academic_status": "Tình trạng học vụ",
+      "enrollment_date": "Ngày nhập học"
+    },
+    "years": "năm",
+    "no_data": "Chưa có thông tin",
+    "search_placeholder": "Tìm kiếm theo tên hoặc mã chương trình",
+    "status_placeholder": "Chọn trạng thái",
+    "major_placeholder": "Chọn ngành",
+    "faculty_placeholder": "Tất cả các khoa",
+    "filters": {
+      "status": "Tất cả trạng thái",
+      "faculty": "Tất cả các khoa",
+      "major": "Tất cả các ngành",
+      "program_type": "Tất cả loại chương trình",
+      "level": "Tất cả trình độ",
+      "education_system": "Tất cả hệ đào tạo",
+      "delivery_type": "Tất cả hình thức đào tạo",
+      "degree_type": "Tất cả văn bằng",
+      "academic_year": "Tất cả niên khóa",
+      "training_structure": "Tất cả cấu trúc đào tạo",
+      "education_mode": "Tất cả hệ số năm đào tạo"
+    },
+    "status": {
+      "active": "Hoạt động",
+      "inactive": "Không hoạt động"
+    },
+    "major": {
+      "all": "Tất cả các ngành"
+    },
+    "actions": {
+      "view": "Xem",
+      "edit_title": "Chỉnh sửa chương trình",
+      "delete_title": "Xóa chương trình"
+    },
+    "confirm": {
+      "delete": {
+        "pending": {
+          "title": "Xóa chương trình đào tạo?",
+          "description": "Hành động này không thể hoàn tác.",
+          "action": "Xóa"
+        },
+        "success": {
+          "title": "Đã xóa thành công",
+          "description": "Chương trình đào tạo đã được xóa khỏi hệ thống.",
+          "action": "Đóng"
+        },
+        "error": {
+          "title": "Xóa thất bại",
+          "description": "Vui lòng thử lại.",
+          "action": "Thử lại"
+        },
+        "cancel": "Hủy"
+      }
+    },
+    "buttons": {
+      "add_new": "Thêm chương trình mới",
+      "add_from_file": "Thêm từ file",
+      "download_template": "Tải mẫu",
+      "export_excel": "Xuất Excel",
+      "export_pdf": "Xuất PDF",
+      "retry": "Thử lại",
+      "add_first": "Thêm chương trình đầu tiên"
+    },
+    "loading": "Đang tải...",
+    "error": {
+      "load_failed": "Tải dữ liệu thất bại"
+    },
+    "empty": {
+      "title": "Không có chương trình đào tạo",
+      "filter_no_results": "Không tìm thấy kết quả phù hợp với bộ lọc hiện tại",
+      "no_items": "Chưa có chương trình đào tạo nào được tạo",
+      "no_data": "Chưa có dữ liệu"
+    },
+    "columns": {
+      "stt": "STT",
+      "program_id": "Mã chương trình",
+      "program_name": "Tên chương trình",
+      "faculty_name": "Khoa",
+      "major_name": "Ngành",
+      "major": "Ngành",
+      "training_structure": "Cấu trúc đào tạo",
+      "credits": "Số tín chỉ yêu cầu để tốt nghiệp (Nếu có)",
+      "credits_total": "Tổng số tín chỉ",
+      "duration": "Thời gian (năm)",
+      "duration_years": "Thời gian (năm)",
+      "level": "Trình độ",
+      "program_type": "Loại chương trình",
+      "degree_type": "Văn bằng",
+      "education_system": "Hệ đào tạo",
+      "delivery_type": "Hình thức đào tạo",
+      "status": "Trạng thái",
+      "detail": "Chi tiết",
+      "edit": "Chỉnh sửa",
+      "delete": "Xóa",
+      "updated_at": "Ngày cập nhật",
+      "description": "Mô tả"
+    },
+    "selected_rows": {
+      "selected_count": "Đã chọn {{count}}",
+      "in_total": "trong {{total}} chương trình",
+      "delete": "Xóa",
+      "confirm": {
+        "title": "Xác nhận xóa",
+        "message": "Bạn có chắc chắn muốn xóa {{count}} chương trình đã chọn?",
+        "cancel": "Hủy",
+        "confirm": "Xóa"
+      }
+    },
+    "toast": {
+      "delete_success": "Xóa chương trình đào tạo thành công",
+      "delete_error": "Xóa chương trình đào tạo thất bại",
+      "bulk_delete_success": "Đã xóa các chương trình đào tạo đã chọn",
+      "bulk_delete_error": "Xóa nhiều chương trình đào tạo thất bại",
+      "create_success": "Tạo chương trình đào tạo thành công",
+      "create_error": "Tạo chương trình đào tạo thất bại",
+      "update_success": "Cập nhật chương trình đào tạo thành công",
+      "update_error": "Cập nhật chương trình đào tạo thất bại"
+    },
+    "form": {
+      "program_id": {
+        "label": "Mã chương trình",
+        "placeholder": "Nhập mã chương trình",
+        "required": "Mã chương trình là bắt buộc"
+      },
+      "program_name": {
+        "label": "Tên chương trình",
+        "placeholder": "Nhập tên chương trình",
+        "required": "Tên chương trình là bắt buộc"
+      },
+      "faculty": {
+        "label": "Khoa",
+        "placeholder": "Chọn khoa",
+        "required": "Vui lòng chọn khoa"
+      },
+      "major": {
+        "label": "Ngành",
+        "placeholder": "Chọn ngành",
+        "required": "Vui lòng chọn ngành"
+      },
+      "training_structure": {
+        "label": "Cấu trúc đào tạo",
+        "placeholder": "Chọn cấu trúc đào tạo",
+        "module": "Theo niên chế",
+        "credit": "Theo tín chỉ"
+      },
+      "credits_total": {
+        "label": "Số tín chỉ yêu cầu để tốt nghiệp (Nếu có)",
+        "placeholder": "Nhập số tín chỉ"
+      },
+      "duration_years": {
+        "label": "Thời gian đào tạo (năm)",
+        "placeholder": "Nhập thời gian đào tạo",
+        "required": "Thời gian đào tạo là bắt buộc",
+        "min": "Thời gian đào tạo phải lớn hơn 0"
+      },
+      "level": {
+        "label": "Trình độ",
+        "placeholder": "Chọn trình độ",
+        "trung_cap": "Trung cấp",
+        "cao_dang": "Cao đẳng",
+        "dai_hoc": "Đại học",
+        "thac_si": "Thạc sĩ",
+        "tien_si": "Tiến sĩ"
+      },
+      "degree_type": {
+        "label": "Loại bằng cấp",
+        "placeholder": "Chọn loại bằng cấp",
+        "trung_cap": "Trung cấp",
+        "cao_dang": "Cao đẳng",
+        "cu_nhan": "Cử nhân",
+        "ky_su": "Kỹ sư",
+        "thac_si": "Thạc sĩ",
+        "tien_si": "Tiến sĩ"
+      },
+      "program_type": {
+        "label": "Loại chương trình",
+        "placeholder": "Chọn loại chương trình",
+        "dai_tra": "Đại trà",
+        "chat_luong_cao": "Chất lượng cao",
+        "quoc_te": "Quốc tế"
+      },
+      "education_system": {
+        "label": "Hệ đào tạo",
+        "placeholder": "Chọn hệ đào tạo",
+        "chinh_quy": "Chính quy",
+        "lien_thong": "Liên thông",
+        "vua_hoc_vua_lam": "Vừa học vừa làm",
+        "tu_xa": "Từ xa",
+        "lien_ket_quoc_te": "Liên kết quốc tế"
+      },
+      "delivery_type": {
+        "label": "Hình thức đào tạo",
+        "placeholder": "Chọn hình thức đào tạo",
+        "tap_trung": "Tập trung",
+        "truc_tuyen": "Trực tuyến",
+        "ket_hop": "Kết hợp",
+        "tu_xa": "Từ xa"
+      },
+      "education_mode": {
+        "2_nam": "2 năm",
+        "3_nam": "3 năm",
+        "4_nam": "4 năm",
+        "5_nam": "5 năm",
+        "6_nam": "6 năm"
+      },
+      "description": {
+        "label": "Mô tả",
+        "placeholder": "Nhập mô tả chương trình"
+      },
+      "cancel": "Hủy",
+      "update": "Cập nhật"
+    },
+    "modal": {
+      "add_title": "Thêm chương trình đào tạo mới",
+      "edit_title": "Chỉnh sửa chương trình đào tạo",
+      "toast": {
+        "create_success": "Tạo chương trình đào tạo thành công",
+        "create_error": "Tạo chương trình đào tạo thất bại",
+        "update_success": "Cập nhật chương trình đào tạo thành công",
+        "update_error": "Cập nhật chương trình đào tạo thất bại"
+      }
+    },
+    "add_modal": {
+      "cancel": "Hủy",
+      "submit": {
+        "creating": "Đang tạo...",
+        "create": "Thêm chương trình mới"
+      },
+      "form": {
+        "program_id": {
+          "label": "Mã chương trình",
+          "placeholder": "Nhập mã chương trình",
+          "required": "Mã chương trình là bắt buộc"
+        },
+        "program_name": {
+          "label": "Tên chương trình",
+          "placeholder": "Nhập tên chương trình",
+          "required": "Tên chương trình là bắt buộc"
+        },
+        "faculty": {
+          "label": "Khoa",
+          "placeholder": "Chọn khoa",
+          "required": "Vui lòng chọn khoa"
+        },
+        "major": {
+          "label": "Ngành",
+          "placeholder": "Chọn ngành",
+          "required": "Vui lòng chọn ngành"
+        },
+        "training_structure": {
+          "label": "Cấu trúc đào tạo",
+          "placeholder": "Chọn cấu trúc đào tạo",
+          "module": "Theo niên chế",
+          "credit": "Theo tín chỉ"
+        },
+        "credits_total": {
+          "label": "Số tín chỉ yêu cầu để tốt nghiệp (Nếu có)",
+          "placeholder": "Nhập số tín chỉ"
+        },
+        "duration_years": {
+          "label": "Thời gian đào tạo (năm)",
+          "placeholder": "Nhập thời gian đào tạo",
+          "required": "Thời gian đào tạo là bắt buộc",
+          "min": "Thời gian đào tạo phải lớn hơn 0"
+        },
+        "level": {
+          "label": "Trình độ",
+          "placeholder": "Chọn trình độ",
+          "trung_cap": "Trung cấp",
+          "cao_dang": "Cao đẳng",
+          "dai_hoc": "Đại học",
+          "thac_si": "Thạc sĩ",
+          "tien_si": "Tiến sĩ"
+        },
+        "degree_type": {
+          "label": "Loại bằng cấp",
+          "placeholder": "Chọn loại bằng cấp",
+          "trung_cap": "Trung cấp",
+          "cao_dang": "Cao đẳng",
+          "cu_nhan": "Cử nhân",
+          "ky_su": "Kỹ sư",
+          "thac_si": "Thạc sĩ",
+          "tien_si": "Tiến sĩ"
+        },
+        "program_type": {
+          "label": "Loại chương trình",
+          "placeholder": "Chọn loại chương trình",
+          "dai_tra": "Đại trà",
+          "chat_luong_cao": "Chất lượng cao",
+          "quoc_te": "Quốc tế"
+        },
+        "education_system": {
+          "label": "Hệ đào tạo",
+          "placeholder": "Chọn hệ đào tạo",
+          "chinh_quy": "Chính quy",
+          "lien_thong": "Liên thông",
+          "vua_hoc_vua_lam": "Vừa học vừa làm",
+          "tu_xa": "Từ xa",
+          "lien_ket_quoc_te": "Liên kết quốc tế"
+        },
+        "delivery_type": {
+          "label": "Hình thức đào tạo",
+          "placeholder": "Chọn hình thức đào tạo",
+          "tap_trung": "Tập trung",
+          "truc_tuyen": "Trực tuyến",
+          "ket_hop": "Kết hợp",
+          "tu_xa": "Từ xa"
+        },
+        "description": {
+          "label": "Mô tả",
+          "placeholder": "Nhập mô tả về chương trình đào tạo"
+        }
+      }
+    }
+  },
+  "faculty_detail": {
+    "loading": "Đang tải thông tin khoa...",
+    "loading_data": "Đang tải...",
+    "not_found": "Không tìm thấy thông tin khoa.",
+    "back_to_list": "Quay lại danh sách khoa",
+    "retry": "Thử lại",
+    "error": {
+      "label": "Lỗi:",
+      "load_failed": "Không thể tải thông tin khoa"
+    },
+    "tabs": {
+      "overview": "Tổng quan",
+      "majors": "Ngành",
+      "majors_content": "Danh sách ngành đào tạo của khoa",
+      "programs": "CTĐT",
+      "programs_content": "Chương trình đào tạo",
+      "departments": "Bộ môn",
+      "departments_content": "Danh sách bộ môn",
+      "subjects": "Môn học phần",
+      "subjects_content": "Danh sách môn học phần",
+      "lecturers": "Giảng viên",
+      "lecturers_content": "Danh sách giảng viên",
+      "students": "Sinh viên",
+      "students_content": "Danh sách sinh viên"
+    },
+    "overview": {
+      "faculty_code": "Mã khoa:",
+      "status": "Trạng thái:",
+      "status_active": "Hoạt động",
+      "status_inactive": "Tạm nghỉ",
+      "dean": "Trưởng khoa:",
+      "established_date": "Ngày thành lập:",
+      "phone": "Điện thoại khoa:",
+      "email": "Email khoa:",
+      "office_location": "Văn phòng khoa:",
+      "major_related": "Số ngành trực thuộc",
+      "subject_related": "Số bộ môn trực thuộc",
+      "created_date": "Ngày tạo:",
+      "updated_date": "Ngày cập nhật:",
+      "note": "Ghi chú:",
+      "introduction": "Giới thiệu",
+      "no_data": "Chưa có",
+      "no_info": "Chưa có thông tin",
+      "no_description": "Chưa có mô tả cho khoa này."
+    }
+  },
+  "departments_page": {
+    "title": "Quản lý bộ môn",
+    "subtitle": {
+      "empty_all": "Chưa có bộ môn nào trong hệ thống",
+      "no_match": "Không tìm thấy bộ môn phù hợp ({{count}} bộ môn có sẵn)",
+      "list_summary": "Danh sách các bộ môn ({{departments}} bộ môn)"
+    },
+    "search_placeholder": "Tìm kiếm theo tên hoặc mã bộ môn",
+    "status_placeholder": "Chọn trạng thái",
+    "status": {
+      "all": "Tất cả",
+      "active": "Hoạt động",
+      "inactive": "Tạm nghỉ"
+    },
+    "faculty": {
+      "all": "Tất cả các khoa"
+    },
+    "confirm": {
+      "delete": {
+        "pending": {
+          "title": "Xóa bộ môn?",
+          "description": "Hành động này không thể hoàn tác.",
+          "action": "Xóa"
+        },
+        "success": {
+          "title": "Đã xóa thành công",
+          "description": "Bộ môn đã được xóa khỏi hệ thống.",
+          "action": "Đóng"
+        },
+        "error": {
+          "title": "Xóa thất bại",
+          "description": "Vui lòng thử lại.",
+          "action": "Thử lại"
+        },
+        "cancel": "Hủy"
+      }
+    },
+    "add_modal": {
+      "cancel": "Hủy",
+      "submit": {
+        "creating": "Đang tạo...",
+        "create": "Thêm bộ môn mới"
+      },
+      "form": {
+        "code": {
+          "label": "Mã bộ môn",
+          "placeholder": "Nhập mã bộ môn",
+          "required": "Mã bộ môn là bắt buộc"
+        },
+        "title": {
+          "label": "Tên bộ môn",
+          "placeholder": "Nhập tên bộ môn",
+          "required": "Tên bộ môn là bắt buộc"
+        },
+        "head": {
+          "label": "Trưởng bộ môn",
+          "placeholder": "Chọn trưởng bộ môn"
+        },
+        "faculty": {
+          "label": "Thuộc khoa",
+          "placeholder": "Chọn khoa",
+          "required": "Vui lòng chọn khoa"
+        },
+        "status": {
+          "label": "Trạng thái",
+          "placeholder": "Chọn trạng thái",
+          "active": "Hoạt động",
+          "inactive": "Không hoạt động"
+        },
+        "description": {
+          "label": "Mô tả",
+          "placeholder": "Nhập mô tả về bộ môn"
+        },
+        "note": {
+          "label": "Ghi chú",
+          "placeholder": "Thêm ghi chú (nếu có)"
+        }
+      }
+    },
+    "loading": "Đang tải dữ liệu...",
+    "loading_data": "Đang tải...",
+    "error": {
+      "load_failed": "Có lỗi xảy ra khi tải dữ liệu"
+    },
+    "empty": {
+      "title": "Không có bộ môn nào",
+      "filter_no_results": "Không tìm thấy bộ môn nào phù hợp với bộ lọc hiện tại",
+      "no_items": "Chưa có bộ môn nào được tạo trong hệ thống"
+    },
+    "detail": {
+      "title": "Bộ môn",
+      "back_to_list": "Quay lại danh sách"
+    },
+    "tabs": {
+      "overview": "Tổng quan",
+      "subjects": "Môn học phần",
+      "subjects_content": "Nội dung môn học phần",
+      "lecturers": "Giảng viên",
+      "lecturers_content": "Danh sách giảng viên"
+    },
+    "retry": "Thử lại",
+    "table": {
+      "columns": {
+        "name": "Tên bộ môn",
+        "code": "Mã bộ môn",
+        "status": "Trạng thái",
+        "leader": "Trưởng bộ môn"
+      }
+    },
+    "columns": {
+      "stt": "STT",
+      "code": "Mã bộ môn",
+      "title": "Tên bộ môn",
+      "status": "Trạng thái",
+      "description": "Mô tả",
+      "note": "Ghi chú",
+      "head_of_department": "Trưởng bộ môn",
+      "updated_at": "Ngày cập nhật",
+      "detail": "Chi tiết",
+      "edit": "Sửa",
+      "delete": "Xóa"
+    },
+    "actions": {
+      "view": "Xem",
+      "edit": "Sửa",
+      "delete": "Xóa",
+      "delete_selected": "Xóa đã chọn"
+    },
+    "selected_rows": {
+      "selected_count": "Đã chọn {{count}}",
+      "in_total": "trong tổng số {{total}}",
+      "delete": "Xóa",
+      "confirm": {
+        "bulk_delete": {
+          "pending": {
+            "title": "Xóa {{count}} bộ môn?",
+            "description": "Bạn có chắc muốn xóa {{count}} bộ môn đã chọn? Hành động này không thể hoàn tác.",
+            "action": "Xóa {{count}} mục"
+          },
+          "success": {
+            "title": "Đã xóa thành công",
+            "action": "Đóng"
+          },
+          "error": {
+            "title": "Xóa thất bại",
+            "description": "Không thể xóa {{count}} bộ môn. Vui lòng thử lại.",
+            "action": "Thử lại"
+          }
+        },
+        "cancel": "Hủy"
+      }
+    },
+    "buttons": {
+      "add_new": "Thêm bộ môn mới",
+      "add_from_file": "Thêm mới bằng file",
+      "download_template": "Tải xuống file mẫu",
+      "export_excel": "Xuất Excel",
+      "export_pdf": "Xuất PDF",
+      "retry": "Thử lại",
+      "add_first": "Thêm bộ môn đầu tiên"
+    },
+    "toast": {
+      "delete_success": "Xóa bộ môn thành công",
+      "delete_error": "Xóa bộ môn thất bại",
+      "bulk_delete_success": "Đã xóa các bộ môn đã chọn",
+      "bulk_delete_error": "Xóa nhiều bộ môn thất bại",
+      "create_success": "Tạo bộ môn thành công",
+      "create_error": "Tạo bộ môn thất bại",
+      "update_success": "Cập nhật bộ môn thành công",
+      "update_error": "Cập nhật bộ môn thất bại"
+    },
+    "form": {
+      "title": "Tên bộ môn",
+      "code": "Mã bộ môn",
+      "description": "Mô tả",
+      "note": "Ghi chú",
+      "faculty": "Khoa",
+      "head": "Trưởng bộ môn",
+      "status": "Trạng thái",
+      "required": "Trường này là bắt buộc",
+      "save": "Lưu",
+      "cancel": "Hủy",
+      "create": "Tạo mới",
+      "update": "Cập nhật"
+    },
+    "modal": {
+      "add_title": "Thêm bộ môn mới",
+      "edit_title": "Chỉnh sửa bộ môn",
+      "exit_warning": "Bạn có chắc chắn muốn thoát? Dữ liệu chưa được lưu sẽ bị mất."
+    },
+    "no_data": "Chưa có"
+  },
+  "pagination": {
+    "records": "Bản ghi",
+    "per_page": "/ trang",
+    "showing_records": "{{start}} - {{end}} trong tổng số {{total}} bản ghi"
+  },
+  "footer": {
+    "setdc": {
+      "line1": "TRUNG TÂM PHÁT TRIỂN GDĐT PHÍA NAM",
+      "line2": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+      "partner_line1": "ĐỐI TÁC NGHIÊN CỨU, ỨNG DỤNG KHCN",
+      "partner_line2": "VÀ CHUYỂN ĐỔI SỐ"
+    },
+    "bktech": {
+      "title": "TẬP ĐOÀN KHOA HỌC CÔNG NGHỆ BÁCH KHOA",
+      "headquarters": "Trụ sở chính",
+      "hcm_address": "Số 3 Công Trường Quốc Tế, TP.HCM",
+      "hanoi_branch": "CN Hà Nội"
+    },
+    "stb": {
+      "line1": "CÔNG TY CỔ PHẦN",
+      "line2": "SÁCH VÀ THIẾT BỊ TRƯỜNG HỌC TPHCM",
+      "provider": "ĐƠN VỊ CUNG CẤP HỌC LIỆU SỐ BẢN QUYỀN"
+    },
+    "phone": "Điện thoại",
+    "copyright": {
+      "line1": "Copyright ©2025 - Bản quyền thuộc",
+      "line2_part1": "Công Ty Cổ Phần Tập Đoàn",
+      "line2_part2": "Khoa Học Công Nghệ Bách Khoa"
+    },
+    "sections": {
+      "ai": {
+        "title": "ỨNG DỤNG TRÍ TUỆ NHÂN TẠO (AI)"
+      },
+      "digital_transformation": {
+        "title": "CHUYỂN ĐỔI SỐ TRONG DẠY, HỌC VÀ KIỂM TRA ĐÁNH GIÁ",
+        "title_line1": "CHUYỂN ĐỔI SỐ TRONG DẠY, HỌC",
+        "title_line2": "VÀ KIỂM TRA ĐÁNH GIÁ"
+      },
+      "digital_resources": {
+        "title": "TÀI NGUYÊN SỐ"
+      },
+      "other_services": {
+        "title": "DỊCH VỤ KHÁC"
+      },
+      "management_operations": {
+        "title": "CHUYỂN ĐỔI SỐ TRONG QUẢN LÝ, VẬN HÀNH"
+      },
+      "bachkhoa_tech": {
+        "title": "BACH KHOA TECH GROUP"
+      }
+    },
+    "items": {
+      "ai_attendance": "Điểm danh thông minh, nhận diện gương mặt bằng AI",
+      "ai_attendance_line1": "Điểm danh thông minh,",
+      "ai_attendance_line2": "nhận diện gương mặt bằng AI",
+      "ai_learning_materials": "Xây dựng học liệu số bằng AI (BK360 AI)",
+      "chat360_ai": "Trợ lý ảo Chat360 AI",
+      "lms360_elearning": "Hệ thống Quản lý học tập trực tuyến LMS360 e-Learning",
+      "lms360_elearning_line1": "Hệ thống Quản lý học tập trực tuyến",
+      "lms360_elearning_line2": "LMS360 e-Learning",
+      "lcms_system": "Hệ thống quản lý và soạn giảng nội dung tương tác (LCMS)",
+      "lcms_system_line1": "Hệ thống quản lý và soạn giảng",
+      "lcms_system_line2": "nội dung tương tác (LCMS)",
+      "test360_system": "Hệ thống kiểm tra đánh giá trực tuyến TEST360",
+      "exam_bank_management": "Quản lý ngân hàng đề thi",
+      "language_assessment": "Hệ thống khảo sát năng lực ngoại ngữ (nghe-nói-đọc-viết)",
+      "language_assessment_line1": "Hệ thống khảo sát năng lực ngoại ngữ",
+      "language_assessment_line2": "(nghe-nói-đọc-viết)",
+      "ielts_practice": "Thi thử IELTS",
+      "shared_digital_materials": "Ngân hàng học liệu số chia sẻ dùng chung",
+      "copyright_materials_2018": "Học liệu số bản quyền theo CT GDPT 2018",
+      "summer_training_materials": "Học liệu số tập huấn chuyên môn hè",
+      "school_level_materials": "Ngân hàng học liệu số cấp trường",
+      "ai_built_materials": "Ngân hàng học liệu số xây dựng bằng AI",
+      "virtual_lab": "Phòng thí nghiệm mô phỏng",
+      "teaching_method_training": "Đào tạo chuyển đổi phương pháp giảng dạy",
+      "ai_teaching_training": "Đào tạo ứng dụng AI trong dạy và học",
+      "online_assessment_training": "Đào tạo tổ chức kiểm tra đánh giá trực tuyến",
+      "digital_skills_training": "Đào tạo kỹ năng số, công dân số",
+      "elearning_design_training": "Đào tạo thiết kế bài giảng e-Learning",
+      "elearning_standards_training": "Đào tạo về tiêu chuẩn, tiêu chí học liệu số e-Learning",
+      "digital_school_standards_training": "Đào tạo tiêu chuẩn, xây dựng & vận hành trường học số",
+      "digital_school_standards_training_line1": "Đào tạo tiêu chuẩn, xây dựng & vận hành",
+      "digital_school_standards_training_line2": "trường học số",
+      "digital_devices": "Thiết bị số",
+      "smart_school": "Trường học thông minh",
+      "cloud_storage": "Dịch vụ lưu trữ đám mây (Cloud)",
+      "stem_steam_robotic": "STEM, STEAM, ROBOTIC",
+      "antivirus_software": "Phần mềm diệt virus bản quyền",
+      "maintenance_service": "Dịch vụ bảo dưỡng, bảo trì thiết bị, cơ sở vật chất",
+      "sms360_system": "Hệ thống quản lý trường học SMS360",
+      "timetable_software": "Phần mềm sắp xếp thời khóa biểu",
+      "electronic_contact_book": "Sổ liên lạc điện tử",
+      "attendance_leave_reports": "Báo cáo chuyên cần, xin phép, duyệt phép trực tuyến",
+      "mobile_smart_attendance": "Điểm danh thông minh trên ứng dụng di động",
+      "teacher_attendance_software": "Phần mềm điểm danh giáo viên",
+      "blockchain_transcript": "Học bạ số với công nghệ Blockchain",
+      "internal_communication_app": "Ứng dụng truyền thông nội bộ",
+      "digital_signature": "Chữ ký số",
+      "school_health": "Y tế học đường",
+      "competition_awards": "Thi đua khen thưởng",
+      "evaluation_self_evaluation": "Hệ thống đánh giá và tự đánh giá",
+      "education_quality_accreditation": "Phần mềm kiểm định chất lượng giáo dục",
+      "about": "Giới thiệu",
+      "vision_mission": "Tầm nhìn - Sứ mệnh",
+      "featured_clients": "Khách hàng tiêu biểu",
+      "news": "Tin tức",
+      "careers": "Tuyển dụng",
+      "product_distribution": "Phân phối sản phẩm",
+      "contact_support": "Liên hệ hỗ trợ",
+      "privacy_policy": "Chính sách bảo mật",
+      "terms_of_use": "Điều khoản sử dụng"
+    },
+    "minimal": {
+      "copyright": "Công ty Cổ phần Tập đoàn Học Công nghệ Bách Khoa"
+    }
+  },
+  "management_user_page": {
+    "account": {
+      "title": "Quản lý tài khoản",
+      "count": "tài khoản",
+      "account_teacher": "Tài khoản giảng viên",
+      "account_student": "Tài khoản sinh viên",
+      "account": "Tài khoản",
+      "all_value": "Tất cả {value}",
+      "search_placeholder": "Tìm kiếm theo tên giảng viên",
+      "is_active": "Đang hoạt động",
+      "list_account_teacher": "Danh sách tài khoản giảng viên",
+      "result": "Kết quả",
+      "no": "STT",
+      "block_login": "Khóa đăng nhập",
+      "reset_password": "Đặt lại mật khẩu",
+      "username": "Tên đăng nhập",
+      "full_name": "Họ và tên",
+      "status": "Trạng thái tài khoản",
+      "role": "Phân quyền vai trò",
+      "birth_date": "Ngày sinh",
+      "cccd": "CCCD",
+      "phone": "Số điện thoại",
+      "email": "Email",
+      "lecturer_id": "Mã giảng viên",
+      "department": "Thuộc bộ môn",
+      "faculty": "Thuộc khoa",
+      "actions": "Thông tin chi tiết",
+      "edit": "Chỉnh sửa",
+      "account_students": "Danh sách tài khoản sinh viên",
+      "account_teachers": "Danh sách tài khoản giảng viên",
+      "filters": {
+        "status": "Trạng thái",
+        "all_status": "Tất cả trạng thái",
+        "all_position": "Tất cả chức vụ",
+        "all_faculty": "Tất cả khoa",
+        "all_major": "Tất cả ngành"
+      }
+    },
+    "teacher": {
+      "delete_failed": "Xóa giảng viên thất bại",
+      "delete_multiple_failed": "Xóa các giảng viên thất bại",
+      "delete_success": "Xóa giảng viên thành công",
+      "delete_multiple_success": "Xóa các giảng viên thành công",
+      "title": "Quản lý giảng viên",
+      "subtitle": "Cập nhật thông tin giảng viên",
+      "information": "Thông tin giảng viên",
+      "tabs": {
+        "overview": "Tổng quan",
+        "by_department": "Xem danh sách GV theo bộ môn trực thuộc cụ thể"
+      },
+      "overview": {
+        "title": "Tổng quan giảng viên",
+        "description": "Quản lý và theo dõi thông tin giảng viên trong hệ thống"
+      },
+      "choose_to_continue": "Chọn để tiếp tục",
+      "choose_faculty": "Chọn khoa",
+      "choose_department": "Chọn bộ môn",
+      "choose_faculty_required": "Vui lòng chọn khoa",
+      "choose_department_required": "Vui lòng chọn bộ môn",
+      "show_list": "Hiện danh sách",
+      "teacher_list": "Danh sách giảng viên",
+      "no_lecturers_found": "Không tìm thấy giảng viên nào",
+      "filters": {
+        "all_faculty": "Tất cả khoa",
+        "all_major": "Tất cả ngành",
+        "all_position": "Tất cả chức vụ",
+        "all_work_status": "Tất cả trạng thái làm việc",
+        "all_gender": "Tất cả giới tính",
+        "all_academic_degree": "Tất cả trình độ học vấn",
+        "all_employment_type": "Tất cả loại hợp đồng",
+        "search_by_lecturer_name": "Tìm kiếm theo tên giảng viên"
+      },
+      "columns": {
+        "stt": "STT",
+        "fullname": "Họ và tên",
+        "email": "Email",
+        "account_status": "Cấp tài khoản",
+        "employee_code": "Mã giảng viên",
+        "phone": "Số điện thoại",
+        "birthday": "Ngày sinh",
+        "gender": "Giới tính",
+        "address": "Địa chỉ",
+        "faculty": "Khoa",
+        "major": "Ngành",
+        "position": "Chức vụ",
+        "academic_title": "Học hàm",
+        "academic_degree": "Học vị",
+        "employment_type": "Loại hợp đồng",
+        "specialization": "Chuyên ngành",
+        "hire_date": "Ngày tuyển dụng",
+        "teaching_experience": "Kinh nghiệm giảng dạy",
+        "certificates": "Chứng chỉ",
+        "notes": "Ghi chú",
+        "status": "Trạng thái",
+        "created_at": "Ngày tạo",
+        "updated_at": "Ngày cập nhật",
+        "detail": "Chi tiết",
+        "edit": "Sửa",
+        "delete": "Xóa"
+      },
+      "table": {
+        "employee_code": "Mã nhân viên",
+        "name": "Họ tên",
+        "position": "Chức vụ",
+        "faculty": "Khoa",
+        "academic_title": "Học hàm",
+        "status": "Trạng thái"
+      },
+      "confirm_delete": {
+        "title_pending": "Xác nhận xóa giảng viên",
+        "description_pending": "Bạn có chắc chắn muốn xóa {{count}} giảng viên đã chọn? Hành động này không thể hoàn tác.",
+        "action_pending": "Xóa",
+        "title_success": "Đã xóa thành công",
+        "description_success": "Đã xóa thành công {{count}} giảng viên.",
+        "action_success": "Hoàn thành",
+        "title_error": "Xóa thất bại",
+        "description_error": "Có lỗi xảy ra khi xóa giảng viên. Vui lòng thử lại.",
+        "action_error": "Thử lại"
+      },
+      "confirm_single_delete": {
+        "title_pending": "Xác nhận xóa giảng viên",
+        "description_pending": "Bạn có chắc chắn muốn xóa giảng viên {{name}}? Hành động này không thể hoàn tác.",
+        "action_pending": "Xóa",
+        "title_success": "Đã xóa thành công",
+        "description_success": "Đã xóa thành công giảng viên {{name}}.",
+        "action_success": "Hoàn thành",
+        "title_error": "Xóa thất bại",
+        "description_error": "Có lỗi xảy ra khi xóa giảng viên. Vui lòng thử lại.",
+        "action_error": "Thử lại"
+      },
+      "selected_rows": {
+        "selected_count": "Đã chọn {{count}}",
+        "in_total": "trong {{total}} giảng viên",
+        "delete": "Xóa",
+        "confirm": {
+          "title": "Xác nhận xóa",
+          "message": "Bạn có chắc chắn muốn xóa {{count}} giảng viên đã chọn?",
+          "cancel": "Hủy",
+          "confirm": "Xóa"
+        }
+      },
+      "toast": {
+        "bulk_delete_success": "Xóa giảng viên thành công",
+        "bulk_delete_error": "Xóa giảng viên thất bại"
+      },
+      "all_lecturers": "Danh sách tất cả giảng viên",
+      "add_lecturer": "Thêm giảng viên mới",
+      "add_lecturer_by_file": "Thêm mới bằng file",
+      "download_template": "Tải xuống file mẫu",
+      "export_excel": "Xuất Excel",
+      "export_pdf": "Xuất PDF",
+      "add_modal": {
+        "title": "Thêm giảng viên mới",
+        "title_section_account": "Thông tin tài khoản",
+        "username": "Tên đăng nhập",
+        "input_username": "Nhập tên đăng nhập",
+        "required_username": "Tên đăng nhập là bắt buộc",
+        "password": "Mật khẩu",
+        "input_password": "Nhập mật khẩu",
+        "required_password": "Mật khẩu là bắt buộc",
+        "role": "Phân quyền vai trò",
+        "account_status": "Trạng thái tài khoản",
+        "title_section_personal": "Thông tin cá nhân",
+        "title_section_academic": "Thông tin học vấn",
+        "title_section_notes": "Ghi chú",
+        "normal_teacher": "Giảng viên thường",
+        "head_teacher": "Trưởng khoa",
+        "vice_head": "Phó khoa",
+        "fullname": "Họ và tên",
+        "input_fullname": "Nhập họ và tên",
+        "required_fullname": "Họ và tên là bắt buộc",
+        "date_of_birth": "Ngày sinh",
+        "required_date_of_birth": "Ngày sinh là bắt buộc",
+        "employee_code": "Mã số giảng viên",
+        "input_employee_code": "Nhập MSGV",
+        "ministry_id": "Mã định danh Bộ GD & ĐT",
+        "input_ministry_id": "Nhập mã định danh của Bộ",
+        "identity_card": "Số CCCD",
+        "input_identity_card": "Nhập số CCCD",
+        "required_identity_card": "Số CCCD là bắt buộc",
+        "gender": "Giới tính",
+        "identity_card_issue_date": "Ngày cấp CCCD (nếu có)",
+        "identity_card_issue_place": "Nơi cấp CCCD (nếu có)",
+        "input_identity_card_issue_place": "Nhập nơi cấp CCCD (nếu có)",
+        "phone": "Số điện thoại",
+        "input_phone": "Nhập số điện thoại",
+        "email": "Email",
+        "input_email": "Nhập email",
+        "email_invalid": "Email không hợp lệ",
+        "working_status": "Trạng thái làm việc",
+        "ethnicity": "Dân tộc",
+        "nationality": "Quốc tịch",
+        "religion": "Tôn giáo",
+        "address": "Địa chỉ",
+        "input_address": "Nhập địa chỉ",
+        "ward": "Xã/ Phường",
+        "choose_ward": "Chọn xã/ phường",
+        "province": "Tỉnh/ Thành phố",
+        "choose_province": "Chọn tỉnh/ thành phố",
+        "description": "Mô tả",
+        "input_description": "Nhập mô tả",
+        "academic_information": "Thông tin học vấn",
+        "lecturer_of_faculty": "Giảng viên thuộc khoa",
+        "choose_faculty": "Chọn khoa",
+        "lecturer_of_major": "Giảng viên thuộc ngành",
+        "choose_major": "Chọn ngành",
+        "specialization": "Chuyên môn chính",
+        "input_specialization": "Nhập chuyên môn chính",
+        "position": "Chức vụ",
+        "input_position": "Nhập chức vụ",
+        "academic_degree": "Trình độ học vấn",
+        "choose_academic_degree": "Chọn trình độ học vấn",
+        "employment_type": "Loại hợp đồng",
+        "hire_date": "Ngày vào trường",
+        "teaching_experience": "Thâm niên giảng dạy",
+        "input_teaching_experience": "Nhập thâm niên giảng dạy",
+        "certificates": "Chứng chỉ nghề nghiệp (nếu có)",
+        "input_certificates": "Nhập chứng chỉ nghề nghiệp (nếu có)",
+        "subjects_taught": "Môn giảng dạy",
+        "lecturer_of_faculty_required": "Giảng viên thuộc khoa là bắt buộc",
+        "notes": "Ghi chú",
+        "input_notes": "Nhập ghi chú",
+        "create_lecturer_success": "Thêm giảng viên thành công",
+        "create_lecturer_failed": "Thêm giảng viên thất bại"
+      }
+    },
+    "student": {
+      "title": "Quản lý sinh viên",
+      "subtitle": "Cập nhật thông tin sinh viên",
+      "all_students": "Danh sách tất cả sinh viên",
+      "student_list": "Danh sách sinh viên",
+      "information": "Thông tin sinh viên",
+      "tabs": {
+        "overview": "Tổng quan",
+        "by_class": "Xem danh sách SV theo lớp danh nghĩa cụ thể"
+      },
+      "overview": {
+        "title": "Tổng quan sinh viên",
+        "description": "Quản lý và theo dõi thông tin sinh viên trong hệ thống"
+      },
+      "choose_to_continue": "Chọn để tiếp tục",
+      "choose_faculty": "Chọn khoa",
+      "choose_major": "Chọn ngành",
+      "choose_training_program": "Chọn Chương trình đào tạo",
+      "choose_academic_year": "Chọn Niên khóa",
+      "choose_nominal_class": "Chọn Lớp danh nghĩa",
+      "show_list": "Hiện danh sách",
+      "add_student": "Thêm sinh viên mới",
+      "add_student_by_file": "Thêm mới bằng file",
+      "download_template": "Tải xuống file mẫu",
+      "export_excel": "Xuất Excel",
+      "export_pdf": "Xuất PDF",
+      "columns": {
+        "stt": "STT",
+        "fullname": "Họ và tên",
+        "email": "Email",
+        "account_status": "Cấp tài khoản",
+        "student_code": "Mã sinh viên",
+        "phone": "Số điện thoại",
+        "birthday": "Ngày sinh",
+        "gender": "Giới tính",
+        "cccd": "CCCD",
+        "ministry_id": "Mã định danh BGD&ĐT",
+        "address": "Địa chỉ",
+        "faculty": "Khoa",
+        "major": "Ngành",
+        "nominal_class": "Lớp danh nghĩa",
+        "academic_status": "Trạng thái học tập",
+        "student_type": "Loại sinh viên",
+        "enrollment_date": "Ngày nhập học",
+        "expected_graduation_date": "Ngày dự kiến tốt nghiệp",
+        "gpa": "Điểm TB",
+        "credits_earned": "Tín chỉ đã tích lũy",
+        "credits_required": "Tín chỉ yêu cầu",
+        "father_name": "Tên cha",
+        "father_phone": "SĐT cha",
+        "mother_name": "Tên mẹ",
+        "mother_phone": "SĐT mẹ",
+        "guardian_name": "Tên người giám hộ",
+        "guardian_phone": "SĐT người giám hộ",
+        "notes": "Ghi chú",
+        "status": "Trạng thái",
+        "created_at": "Ngày tạo",
+        "updated_at": "Ngày cập nhật",
+        "detail": "Chi tiết",
+        "edit": "Sửa",
+        "delete": "Xóa"
+      },
+      "add_modal": {
+        "title": "Thêm sinh viên mới",
+        "title_section_account": "Thông tin tài khoản",
+        "title_section_personal": "Thông tin cá nhân",
+        "title_section_guardian": "Thông tin người giám hộ",
+        "title_section_notes": "Ghi chú",
+        "academic_status": "Trạng thái học tập",
+        "choose_academic_status": "Chọn trạng thái học tập",
+        "username": "Tên đăng nhập",
+        "input_username": "Nhập tên đăng nhập",
+        "required_username": "Tên đăng nhập là bắt buộc",
+        "password": "Mật khẩu",
+        "input_password": "Nhập mật khẩu",
+        "required_password": "Mật khẩu là bắt buộc",
+        "role": "Phân quyền vai trò",
+        "account_status": "Trạng thái tài khoản",
+        "student": "Sinh viên",
+        "fullname": "Họ và tên",
+        "input_fullname": "Nhập họ và tên",
+        "required_fullname": "Họ và tên là bắt buộc",
+        "date_of_birth": "Ngày sinh",
+        "required_date_of_birth": "Ngày sinh là bắt buộc",
+        "student_code": "Mã sinh viên",
+        "input_student_code": "Nhập mã sinh viên",
+        "required_student_code": "Mã sinh viên là bắt buộc",
+        "ministry_id": "Mã định danh Bộ GD & ĐT",
+        "input_ministry_id": "Nhập mã định danh của Bộ",
+        "identity_card": "Số CCCD",
+        "input_identity_card": "Nhập số CCCD",
+        "required_identity_card": "Số CCCD là bắt buộc",
+        "gender": "Giới tính",
+        "identity_card_issue_date": "Ngày cấp CCCD (nếu có)",
+        "identity_card_issue_place": "Nơi cấp CCCD (nếu có)",
+        "phone": "Số điện thoại",
+        "input_phone": "Nhập số điện thoại",
+        "required_phone": "Số điện thoại là bắt buộc",
+        "email": "Email",
+        "input_email": "Nhập email",
+        "required_email": "Email là bắt buộc",
+        "email_invalid": "Email không hợp lệ",
+        "ethnicity": "Dân tộc",
+        "nationality": "Quốc tịch",
+        "religion": "Tôn giáo",
+        "input_religion": "Nhập tôn giáo",
+        "address": "Địa chỉ",
+        "input_address": "Nhập địa chỉ",
+        "required_address": "Địa chỉ là bắt buộc",
+        "ward": "Xã/ Phường",
+        "choose_ward": "Chọn xã/ phường",
+        "province": "Tỉnh/ Thành phố",
+        "choose_province": "Chọn tỉnh/ thành phố",
+        "description": "Mô tả",
+        "input_description": "Nhập mô tả",
+        "guardian_name": "Họv và tên",
+        "input_guardian_name": "Nhập họ và tên đầy đủ",
+        "guardian_phone": "Số điện thoại",
+        "input_guardian_phone": "Nhập số điện thoại",
+        "notes": "Ghi chú",
+        "input_notes": "Nhập ghi chú",
+        "title_section_academic": "Thông tin học tập",
+        "faculty": "Sinh viên thuộc khoa",
+        "choose_faculty": "Chọn khoa",
+        "required_faculty": "Khoa là bắt buộc",
+        "major": "Sinh viên thuộc ngành",
+        "choose_major": "Chọn ngành",
+        "required_major": "Ngành là bắt buộc",
+        "training_program": "Sinh viên thuộc CTĐT",
+        "choose_training_program": "Chọn chương trình đào tạo",
+        "required_training_program": "Chương trình đào tạo là bắt buộc",
+        "nominal_class": "Lớp danh nghĩa",
+        "choose_nominal_class": "Chọn lớp danh nghĩa",
+        "required_nominal_class": "Lớp danh nghĩa là bắt buộc",
+        "enrollment_date": "Ngày nhập học",
+        "required_enrollment_date": "Ngày nhập học là bắt buộc",
+        "expected_graduation_date": "Ngày tốt nghiệp (dự kiến)",
+        "training_duration": "Hệ số năm đào tạo",
+        "admission_course": "Khóa nhập học",
+        "training_structure": "Cấu trúc đào tạo",
+        "training_form": "Hình thức đào tạo",
+        "program_type": "Loại hình chương trình",
+        "academic_year": "Niên khóa",
+        "course_name": "Tên khóa",
+        "homeroom_teacher": "Giảng viên chủ nhiệm",
+        "training_level": "Trình độ đào tạo",
+        "training_system": "Hệ đào tạo",
+        "degree": "Văn bằng",
+        "total_credits_required": "Tổng số tín chỉ yêu cầu để tốt nghiệp (nếu có)",
+        "according_to_program": "Theo CTĐT",
+        "according_to_year": "Theo niên khóa",
+        "according_to_class": "Theo lớp danh nghĩa",
+        "choose_academic_year": "Chọn niên khóa",
+        "required_academic_year": "Niên khóa là bắt buộc",
+        "identity_card_exists": "Số CCCD đã tồn tại",
+        "create_student_success": "Thêm sinh viên thành công",
+        "create_student_failed": "Thêm sinh viên thất bại",
+        "cannot_create_student": "Không thể thêm sinh viên"
+      },
+      "selected_rows": {
+        "selected_count": "Đã chọn {{count}}",
+        "in_total": "trong {{total}} sinh viên",
+        "delete": "Xóa",
+        "confirm": {
+          "title": "Xác nhận xóa",
+          "message": "Bạn có chắc chắn muốn xóa {{count}} sinh viên đã chọn?",
+          "cancel": "Hủy",
+          "confirm": "Xóa"
+        }
+      },
+      "toast": {
+        "bulk_delete_success": "Xóa sinh viên thành công",
+        "bulk_delete_error": "Xóa sinh viên thất bại",
+        "delete_success": "Xóa sinh viên thành công",
+        "delete_error": "Xóa sinh viên thất bại",
+        "update_success": "Cập nhật sinh viên thành công",
+        "update_error": "Cập nhật sinh viên thất bại"
+      },
+      "delete_confirm": {
+        "title": "Xác nhận xóa",
+        "message": "Bạn có chắc chắn muốn xóa {{count}} sinh viên này?",
+        "action": "Xóa",
+        "cancel": "Hủy"
+      },
+      "confirm_single_delete": {
+        "title_pending": "Xác nhận xóa sinh viên",
+        "description_pending": "Bạn có chắc chắn muốn xóa sinh viên {{name}}? Hành động này không thể hoàn tác.",
+        "action_pending": "Xóa",
+        "title_success": "Đã xóa thành công",
+        "description_success": "Đã xóa thành công sinh viên {{name}}.",
+        "action_success": "Hoàn thành",
+        "title_error": "Xóa thất bại",
+        "description_error": "Có lỗi xảy ra khi xóa sinh viên. Vui lòng thử lại.",
+        "action_error": "Thử lại"
+      },
+      "delete_success": {
+        "title": "Đã xóa sinh viên thành công",
+        "description": "Đã xóa {{count}} sinh viên thành công.",
+        "action": "Hoàn tất"
+      },
+      "delete_error": {
+        "title": "Xóa sinh viên thất bại",
+        "description": "Có lỗi xảy ra khi xóa sinh viên. Vui lòng thử lại.",
+        "action": "Thử lại"
+      },
+      "delete_cancel": "Hủy"
+    }
+  },
+  "train_ops": {
+    "nominal_class": {
+      "title": "Lớp danh nghĩa",
+      "list_nominal_class": "Danh sách lớp danh nghĩa",
+      "create_nominal_class_success": "Thêm lớp danh nghĩa thành công",
+      "create_nominal_class_failed": "Thêm lớp danh nghĩa thất bại",
+      "edit_nominal_class_success": "Chỉnh sửa lớp danh nghĩa thành công",
+      "edit_nominal_class_failed": "Chỉnh sửa lớp danh nghĩa thất bại",
+      "get_detail_failed": "Lấy thông tin chi tiết thất bại",
+      "loading_detail": "Đang tải thông tin chi tiết...",
+      "filters": {
+        "status": "Trạng thái",
+        "all_status": "Tất cả trạng thái",
+        "major_id": "Tất cả ngành",
+        "faculty_id": "Tất cả khoa",
+        "program_id": "Tất cả chương trình",
+        "academic_year_id": "Tất cả niên khóa",
+        "keyword": "Tìm kiếm theo tên lớp danh nghĩa",
+        "all_major": "Tất cả ngành",
+        "all_faculty": "Tất cả khoa",
+        "all_program": "Tất cả chương trình",
+        "all_academic_year": "Tất cả niên khóa"
+      },
+      "actions": {
+        "add_nominal_class": "Thêm lớp danh nghĩa",
+        "add_nominal_class_by_file": "Thêm mới bằng file",
+        "download_template": "Tải xuống file mẫu",
+        "export_excel": "Xuất Excel",
+        "export_pdf": "Xuất PDF",
+        "delete": "Xóa",
+        "view": "Xem",
+        "edit_title": "Chỉnh sửa lớp danh nghĩa",
+        "delete_title": "Xóa lớp danh nghĩa"
+      },
+      "confirm": {
+        "delete": {
+          "pending": {
+            "title": "Xóa lớp danh nghĩa?",
+            "description": "Hành động này không thể hoàn tác.",
+            "action": "Xóa"
+          },
+          "success": {
+            "title": "Đã xóa thành công",
+            "action": "Đóng"
+          },
+          "error": {
+            "title": "Xóa thất bại",
+            "description": "Vui lòng thử lại.",
+            "action": "Thử lại"
+          }
+        }
+      },
+      "selected_rows": {
+        "selected_count": "Đã chọn {{count}}",
+        "in_total": "trong {{total}} lớp danh nghĩa",
+        "delete": "Xóa",
+        "confirm": {
+          "title": "Xác nhận xóa",
+          "message": "Bạn có chắc chắn muốn xóa các lớp danh nghĩa đã chọn?",
+          "success_title": "Đã xóa thành công",
+          "error_title": "Xóa thất bại",
+          "cancel": "Hủy",
+          "confirm": "Xóa"
+        }
+      },
+      "toast": {
+        "delete_success": "Xóa lớp danh nghĩa thành công",
+        "delete_error": "Xóa lớp danh nghĩa thất bại",
+        "bulk_delete_success": "Đã xóa các lớp danh nghĩa đã chọn",
+        "bulk_delete_error": "Xóa nhiều lớp danh nghĩa thất bại"
+      },
+      "detail": {
+        "tabs": {
+          "overview": "Tổng quan",
+          "student_list": "Danh sách sinh viên",
+          "instructor_in_charge": "Giảng viên phụ trách",
+          "course": "Lớp học phần",
+          "schedule": "Lịch học",
+          "training_progress": "Tiến độ đào tạo",
+          "general_activity": "Hoạt động chung của lớp",
+          "notification_and_interaction": "Thông báo & tương tác",
+          "report_and_statistics": "Báo cáo & Thống kê",
+          "program_name": "Chương trình đào tạo",
+          "homeroom_teacher": "Giáo viên chủ nhiệm",
+          "class_size": "Sĩ số",
+          "major": "Thuộc ngành",
+          "faculty": "Thuộc khoa",
+          "program_type": "Loại hình chương trình",
+          "admission_year": "Khóa nhập học",
+          "academic_year": "Niên khóa",
+          "course_name": "Tên khóa",
+          "current_school_year": "Năm học hiện tại",
+          "training_structure": "Cấu trúc đào tạo",
+          "training_year_coefficient": "Hệ số năm đào tạo",
+          "max_duration": "Thời gian tối đa cho phép",
+          "training_system": "Hệ đào tạo",
+          "training_level": "Trình độ đào tạo",
+          "degree": "Văn bằng",
+          "training_method": "Hình thức đào tạo",
+          "enrollment_date": "Ngày nhập học",
+          "expected_graduation_date": "Ngày tốt nghiệp dự kiến",
+          "total_credits_required": "Tổng số tín chỉ yêu cầu để tốt nghiệp (nếu có)",
+          "note": "Ghi chú",
+          "created_at": "Ngày tạo",
+          "updated_at": "Ngày cập nhật",
+          "updated_by": "Người cập nhật"
+        }
+      },
+      "modal": {
+        "add_title": "Thêm Lớp Danh Nghĩa Mới",
+        "edit_title": "Chỉnh Sửa Lớp Danh Nghĩa",
+        "fields": {
+          "code": "Mã lớp danh nghĩa",
+          "code_placeholder": "Nhập mã lớp danh nghĩa",
+          "code_required": "Mã lớp danh nghĩa là bắt buộc",
+          "title": "Tên lớp danh nghĩa (nếu có)",
+          "title_placeholder": "Nhập tên lớp danh nghĩa",
+          "faculty": "Thuộc khoa",
+          "faculty_placeholder": "Chọn khoa",
+          "faculty_required": "Thuộc khoa là bắt buộc",
+          "major": "Thuộc ngành",
+          "major_placeholder": "Chọn ngành",
+          "major_required": "Thuộc ngành là bắt buộc",
+          "program": "Thuộc chương trình đào tạo",
+          "program_placeholder": "Chọn chương trình đào tạo",
+          "program_required": "Thuộc chương trình đào tạo là bắt buộc",
+          "program_details": "Thông tin chương trình đào tạo",
+          "program_type": "Loại hình chương trình",
+          "training_structure": "Cấu trúc đào tạo",
+          "training_level": "Trình độ đào tạo",
+          "training_system": "Hệ đào tạo",
+          "training_method": "Hình thức đào tạo",
+          "degree": "Văn bằng",
+          "total_credits": "Tổng số tín chỉ yêu cầu để tốt nghiệp (nếu có)",
+          "application_period": "Thời gian áp dụng CTĐT",
+          "from_academic_year": "Từ năm học",
+          "to_academic_year": "Đến năm học",
+          "training_year_coefficient": "Hệ số năm đào tạo",
+          "training_year_coefficient_placeholder": "Số năm đào tạo của CTĐT",
+          "training_year_coefficient_required": "Hệ số năm đào tạo là bắt buộc",
+          "academic_year": "Chọn niên khóa",
+          "academic_year_placeholder": "YYYY-YYYY",
+          "academic_year_required": "Chọn niên khóa là bắt buộc",
+          "admission_year": "Khóa nhập học",
+          "admission_year_placeholder": "Theo niên khóa",
+          "course_name": "Tên/Mã khóa (nếu có)",
+          "course_name_placeholder": "Nhập tên khóa. VD: K66",
+          "homeroom_teacher": "Giảng viên chủ nhiệm",
+          "homeroom_teacher_placeholder": "Chọn giảng viên",
+          "homeroom_teacher_required": "Giảng viên chủ nhiệm là bắt buộc",
+          "expected_graduation_date": "Ngày tốt nghiệp dự kiến",
+          "expected_graduation_date_placeholder": "DD/MM/YYYY",
+          "status": "Trạng thái",
+          "status_placeholder": "Chọn trạng thái",
+          "status_required": "Trạng thái là bắt buộc",
+          "description": "Ghi chú",
+          "description_placeholder": "Thêm ghi chú (nếu có)"
+        },
+        "buttons": {
+          "cancel": "Hủy",
+          "add": "Thêm lớp danh nghĩa mới",
+          "update": "Cập nhật",
+          "processing": "Đang xử lý..."
+        },
+        "options": {
+          "status": {
+            "active": "Hoạt động",
+            "inactive": "Không hoạt động"
+          }
+        }
+      }
+    }
+  },
+  "course_structure": {
+    "title": "Cấu trúc khóa học",
+    "tabs": {
+      "overview": "Tổng quan",
+      "content_manager": "Quản lý nội dung",
+      "learning_structure": "Cấu trúc học tập"
+    }
+  },
+  "classsection_course": {
+    "my_courses": {
+      "my_course": "Khoá học của tôi",
+      "add_new_course": "Thêm khoá học mới",
+      "chuong_trinh_chinh_khoa": "Chương trình chính khoá",
+      "chuong_trinh_mo_rong_tu_do": "Chương trình mở rộng tự do",
+      "course_name": "Tên khoá học",
+      "course_name_placeholder": "Nhập tên khoá học",
+      "course_name_required": "Tên khoá học là bắt buộc",
+      "course_code": "Mã khoá học",
+      "course_code_placeholder": "Nhập mã khoá học",
+      "course_code_required": "Mã khoá học là bắt buộc",
+      "description": "Mô tả khoá học",
+      "description_placeholder": "Nhập mô tả khoá học",
+      "image": "Ảnh đại diện khoá học(nếu có)",
+      "program_type": "Loại hình chương trình",
+      "program_type_placeholder": "Chọn loại hình chương trình",
+      "field": "Lĩnh vực thuộc về",
+      "field_placeholder": "Chọn lĩnh vực thuộc về",
+      "field_required": "Lĩnh vực thuộc về là bắt buộc",
+      "faculty": "Thuộc khoa",
+      "faculty_placeholder": "Chọn khoa",
+      "faculty_required": "Khoa là bắt buộc",
+      "department": "Thuộc bộ môn",
+      "department_placeholder": "Chọn bộ môn",
+      "department_required": "Bộ môn là bắt buộc",
+      "subject": "Thuộc môn học",
+      "subject_placeholder": "Chọn môn học",
+      "subject_required": "Môn học là bắt buộc",
+      "lecturer": "Giảng viên",
+      "published_date": "Đăng ngày",
+      "semester": "Học kỳ",
+      "all_semesters": "Tất cả học kỳ",
+      "class_code": "Mã lớp",
+      "enrolled": "Sĩ số",
+      "opening_materials": "Đang mở học liệu...",
+      "no_sections": "Chưa có lớp học phần nào",
+      "no_courses": "Chưa có khoá học mở rộng nào",
+      "no_courses_hint": "Nhấn \"Thêm khoá học mới\" để tạo khoá học đầu tiên.",
+      "coming_soon": "Tính năng đang được phát triển",
+      "course_created_success": "Thêm khoá học thành công",
+      "course_created_error": "Thêm khoá học thất bại"
+    }
+  },
+  "academic_ops": {
+    "common": {
+      "loading": "Đang tải...",
+      "load_error": "Không thể tải dữ liệu",
+      "retry": "Thử lại",
+      "confirm": "Xác nhận",
+      "cancel": "Hủy",
+      "close": "Đóng",
+      "yes": "Có",
+      "no": "Không",
+      "edit": "Sửa",
+      "delete": "Xóa",
+      "delete_success": "Xóa thành công",
+      "delete_error": "Xóa thất bại",
+      "status_active": "Hoạt động",
+      "status_inactive": "Ngừng",
+      "columns": {
+        "edit": "Sửa",
+        "delete": "Xóa"
+      },
+      "actions": "Thao tác",
+      "add_new": "Thêm mới",
+      "create": "Tạo mới",
+      "create_success": "Tạo thành công",
+      "delete_failed": "Xóa thất bại",
+      "deleted": "Đã xóa",
+      "done": "Hoàn thành",
+      "failed": "Thất bại",
+      "filter_all": "Tất cả",
+      "filter_status": "Trạng thái",
+      "no_data": "Không tìm thấy kết quả",
+      "save": "Lưu",
+      "saving": "Đang lưu...",
+      "update_success": "Cập nhật thành công",
+      "search_placeholder": "Tìm kiếm...",
+      "delete_confirm": "Bạn có chắc muốn xóa mục này?",
+      "back": "Quay lại",
+      "detail": "Chi tiết",
+      "materials": "Học liệu",
+      "materials_resolving": "Đang mở học liệu...",
+      "go_learn": "Vào học"
+    },
+    "credit_transfers": {
+      "page": {
+        "title": "Công nhận tín chỉ",
+        "subtitle": "Chọn sinh viên để xem danh sách công nhận tín chỉ",
+        "subtitle_student": "Sinh viên: {{name}}",
+        "select_student": "Chọn sinh viên",
+        "search_student": "Tìm sinh viên theo tên...",
+        "student_placeholder": "-- Chọn sinh viên --",
+        "no_student_selected": "Vui lòng chọn sinh viên để hiển thị dữ liệu",
+        "btn_add": "Thêm công nhận"
+      },
+      "columns": {
+        "stt": "STT",
+        "subject": "Môn học",
+        "source_desc": "Nguồn công nhận",
+        "credits": "Số tín chỉ",
+        "decision_no": "Số quyết định",
+        "note": "Ghi chú",
+        "created_at": "Ngày tạo"
+      },
+      "add_modal": {
+        "title": "Thêm công nhận tín chỉ",
+        "cancel": "Hủy",
+        "submit": {
+          "creating": "Đang thêm...",
+          "create": "Thêm"
+        }
+      },
+      "fields": {
+        "subject_id": "Môn học",
+        "subject_placeholder": "Chọn môn học",
+        "source_desc": "Nơi công nhận / Nguồn gốc",
+        "source_desc_placeholder": "VD: Trường Đại học ABC",
+        "credits_recognized": "Số tín chỉ công nhận",
+        "decision_no": "Số quyết định",
+        "decision_no_placeholder": "VD: QĐ-123/2024",
+        "note": "Ghi chú",
+        "note_placeholder": "Ghi chú thêm (nếu có)"
+      },
+      "validation": {
+        "subject_required": "Vui lòng chọn môn học",
+        "source_required": "Vui lòng nhập nơi công nhận",
+        "credits_required": "Vui lòng nhập số tín chỉ",
+        "credits_min": "Số tín chỉ phải lớn hơn 0",
+        "decision_required": "Vui lòng nhập số quyết định"
+      },
+      "delete_confirm": {
+        "title": "Xóa công nhận tín chỉ",
+        "description": "Bạn có chắc muốn xóa mục này?"
+      },
+      "toast": {
+        "create_success": "Thêm công nhận tín chỉ thành công",
+        "create_error": "Thêm công nhận tín chỉ thất bại"
+      },
+      "empty": "Chưa có công nhận tín chỉ nào"
+    },
+    "grade_appeals": {
+      "page": {
+        "title": "Phúc khảo điểm",
+        "subtitle": "Quản lý yêu cầu phúc khảo điểm của sinh viên"
+      },
+      "columns": {
+        "stt": "STT",
+        "student": "Sinh viên",
+        "subject": "Môn học",
+        "reason": "Lý do phúc khảo",
+        "status": "Trạng thái",
+        "new_score": "Điểm mới",
+        "created_at": "Ngày nộp",
+        "actions": "Thao tác"
+      },
+      "status": {
+        "pending": "Chờ xử lý",
+        "approved": "Đã chấp nhận",
+        "rejected": "Đã từ chối"
+      },
+      "filter": {
+        "status": "Lọc theo trạng thái"
+      },
+      "btn_submit": "Nộp phúc khảo",
+      "btn_review": "Xử lý",
+      "submit_modal": {
+        "title": "Nộp phúc khảo điểm",
+        "cancel": "Hủy",
+        "submitting": "Đang nộp...",
+        "submit": "Nộp phúc khảo"
+      },
+      "review_modal": {
+        "title": "Xử lý phúc khảo",
+        "cancel": "Hủy",
+        "processing": "Đang xử lý...",
+        "confirm": "Xác nhận",
+        "appeal_reason": "Lý do phúc khảo:"
+      },
+      "fields": {
+        "enrollment_id": "Mã đăng ký học phần (enrollment_id)",
+        "reason": "Lý do phúc khảo",
+        "reason_placeholder": "Nhập lý do phúc khảo...",
+        "decision": "Quyết định",
+        "decision_placeholder": "Chọn quyết định",
+        "approve": "Chấp nhận",
+        "reject": "Từ chối",
+        "new_score": "Điểm mới (nếu có)",
+        "note": "Ghi chú xử lý",
+        "note_placeholder": "Ghi chú (nếu có)"
+      },
+      "validation": {
+        "enrollment_required": "Vui lòng nhập mã đăng ký học phần",
+        "reason_required": "Vui lòng nhập lý do phúc khảo",
+        "score_min": "Điểm phải từ 0",
+        "score_max": "Điểm tối đa là 10"
+      },
+      "toast": {
+        "submit_success": "Nộp phúc khảo thành công",
+        "submit_error": "Nộp phúc khảo thất bại",
+        "review_success": "Xử lý phúc khảo thành công",
+        "review_error": "Xử lý phúc khảo thất bại"
+      },
+      "empty": "Chưa có phúc khảo nào",
+      "empty_text": "Chưa có yêu cầu phúc khảo điểm nào được gửi"
+    },
+    "conduct_scores": {
+      "page": {
+        "title": "Điểm rèn luyện",
+        "subtitle": "Chọn sinh viên để xem và nhập điểm rèn luyện",
+        "subtitle_student": "Sinh viên: {{name}}",
+        "select_student": "Chọn sinh viên",
+        "search_student": "Tìm sinh viên theo tên...",
+        "student_placeholder": "-- Chọn sinh viên --",
+        "no_student_selected": "Vui lòng chọn sinh viên để hiển thị dữ liệu",
+        "btn_enter": "Nhập điểm"
+      },
+      "columns": {
+        "stt": "STT",
+        "semester": "Học kỳ",
+        "score": "Điểm rèn luyện",
+        "status": "Trạng thái",
+        "note": "Ghi chú",
+        "updated_at": "Cập nhật",
+        "actions": "Duyệt"
+      },
+      "status": {
+        "draft": "Chờ duyệt",
+        "approved": "Đã duyệt"
+      },
+      "btn_approve": "Duyệt",
+      "upsert_modal": {
+        "title": "Nhập điểm rèn luyện",
+        "cancel": "Hủy",
+        "saving": "Đang lưu...",
+        "save": "Lưu điểm"
+      },
+      "fields": {
+        "semester": "Học kỳ",
+        "semester_placeholder": "Chọn học kỳ",
+        "score": "Điểm rèn luyện (0–100)",
+        "note": "Ghi chú",
+        "note_placeholder": "Ghi chú (nếu có)"
+      },
+      "validation": {
+        "semester_required": "Vui lòng chọn học kỳ",
+        "score_required": "Vui lòng nhập điểm",
+        "score_min": "Điểm tối thiểu là 0",
+        "score_max": "Điểm tối đa là 100"
+      },
+      "toast": {
+        "upsert_success": "Nhập điểm rèn luyện thành công",
+        "upsert_error": "Nhập điểm rèn luyện thất bại",
+        "approve_success": "Duyệt điểm thành công",
+        "approve_error": "Duyệt điểm thất bại"
+      },
+      "empty": "Chưa có điểm rèn luyện nào"
+    },
+    "program_history": {
+      "page": {
+        "title": "Lịch sử chuyển ngành",
+        "subtitle": "Chọn sinh viên để xem lịch sử chuyển ngành",
+        "subtitle_student": "Sinh viên: {{name}}",
+        "select_student": "Chọn sinh viên",
+        "search_student": "Tìm sinh viên theo tên...",
+        "student_placeholder": "-- Chọn sinh viên --",
+        "no_student_selected": "Vui lòng chọn sinh viên để hiển thị dữ liệu",
+        "btn_transfer": "Chuyển ngành"
+      },
+      "columns": {
+        "stt": "STT",
+        "from_program": "Ngành cũ",
+        "to_program": "Ngành mới",
+        "to_class": "Lớp danh nghĩa mới",
+        "effective_date": "Ngày hiệu lực",
+        "decision_no": "Số quyết định",
+        "reason": "Lý do",
+        "created_at": "Ngày tạo"
+      },
+      "transfer_modal": {
+        "title": "Chuyển ngành học",
+        "cancel": "Hủy",
+        "transferring": "Đang xử lý...",
+        "confirm": "Xác nhận chuyển ngành"
+      },
+      "fields": {
+        "to_program": "Chương trình đào tạo mới",
+        "program_placeholder": "Chọn chương trình đào tạo",
+        "to_nominal_class": "Lớp danh nghĩa mới",
+        "class_placeholder": "Chọn lớp danh nghĩa",
+        "effective_date": "Ngày hiệu lực",
+        "date_placeholder": "Chọn ngày hiệu lực",
+        "decision_no": "Số quyết định",
+        "decision_no_placeholder": "VD: QĐ-456/2024",
+        "reason": "Lý do chuyển ngành",
+        "reason_placeholder": "Nhập lý do chuyển ngành..."
+      },
+      "validation": {
+        "program_required": "Vui lòng chọn chương trình đào tạo",
+        "class_required": "Vui lòng chọn lớp danh nghĩa",
+        "date_required": "Vui lòng chọn ngày hiệu lực",
+        "decision_required": "Vui lòng nhập số quyết định",
+        "reason_required": "Vui lòng nhập lý do"
+      },
+      "toast": {
+        "transfer_success": "Chuyển ngành thành công",
+        "transfer_error": "Chuyển ngành thất bại"
+      },
+      "empty": "Chưa có lịch sử chuyển ngành"
+    },
+    "grade_scales": {
+      "title": "Quản lý thang điểm",
+      "subtitle": "Cấu hình thang điểm và quy đổi chữ cái ({{count}} mục)",
+      "search_placeholder": "Tìm kiếm theo xếp loại...",
+      "pass": "Đạt",
+      "fail": "Trượt",
+      "buttons": {
+        "add_new": "Thêm thang điểm"
+      },
+      "columns": {
+        "stt": "STT",
+        "order_no": "Thứ tự",
+        "letter": "Xếp loại",
+        "min_score": "Điểm tối thiểu",
+        "max_score": "Điểm tối đa",
+        "grade_point": "Điểm hệ 4",
+        "is_pass": "Đạt/Trượt",
+        "counts_gpa": "Tính GPA"
+      },
+      "form": {
+        "letter": {
+          "label": "Xếp loại (A, B, C...)",
+          "required": "Vui lòng nhập xếp loại",
+          "max": "Tối đa 5 ký tự"
+        },
+        "order_no": {
+          "label": "Thứ tự",
+          "required": "Vui lòng nhập thứ tự"
+        },
+        "min_score": {
+          "label": "Điểm tối thiểu",
+          "required": "Vui lòng nhập điểm tối thiểu"
+        },
+        "max_score": {
+          "label": "Điểm tối đa",
+          "required": "Vui lòng nhập điểm tối đa"
+        },
+        "grade_point": {
+          "label": "Điểm hệ 4",
+          "required": "Vui lòng nhập điểm hệ 4"
+        },
+        "is_pass": {
+          "label": "Đạt / Trượt",
+          "placeholder": "Chọn"
+        },
+        "counts_gpa": {
+          "label": "Tính GPA",
+          "placeholder": "Chọn"
+        }
+      },
+      "add_modal": {
+        "title": "Thêm thang điểm"
+      },
+      "edit_modal": {
+        "title": "Chỉnh sửa thang điểm"
+      },
+      "delete_confirm": {
+        "title": "Xóa thang điểm",
+        "description": "Bạn có chắc muốn xóa thang điểm này?"
+      },
+      "bulk_delete": {
+        "title": "Xóa các thang điểm đã chọn",
+        "description": "Bạn có chắc muốn xóa các thang điểm đã chọn?"
+      },
+      "toast": {
+        "create_success": "Thêm thang điểm thành công",
+        "create_error": "Thêm thang điểm thất bại",
+        "update_success": "Cập nhật thang điểm thành công",
+        "update_error": "Cập nhật thất bại"
+      },
+      "convert": {
+        "title": "Thử quy đổi điểm",
+        "score_label": "Điểm số (0-10)",
+        "button": "Quy đổi",
+        "loading": "Đang tính...",
+        "result_label": "Kết quả:",
+        "invalid_score": "Vui lòng nhập điểm hợp lệ",
+        "error": "Không thể quy đổi điểm"
+      }
+    },
+    "transcript": {
+      "title": "Bảng điểm & GPA sinh viên",
+      "subtitle": "Xem bảng điểm và GPA theo từng kỳ học",
+      "select_student": "Chọn sinh viên",
+      "student_placeholder": "Tìm và chọn sinh viên...",
+      "select_student_hint": "Vui lòng chọn sinh viên để xem bảng điểm",
+      "recompute_button": "Tính lại GPA",
+      "recompute_success": "Đã tính lại GPA thành công",
+      "recompute_error": "Tính lại GPA thất bại",
+      "term_gpa": "GPA kỳ:",
+      "cumulative_gpa": "GPA tích lũy:",
+      "credits_earned": "TC tích lũy:",
+      "total_credits": "Tổng TC tích lũy",
+      "num_terms": "Số kỳ học",
+      "no_terms": "Không có dữ liệu bảng điểm",
+      "columns": {
+        "subject_code": "Mã môn",
+        "subject_name": "Tên môn",
+        "credits": "TC",
+        "score": "Điểm",
+        "letter_grade": "Xếp loại",
+        "grade_point": "Điểm hệ 4",
+        "is_pass": "Kết quả"
+      }
+    },
+    "academic_warnings": {
+      "title": "Cảnh báo học vụ",
+      "subtitle": "Có {{count}} sinh viên bị cảnh báo",
+      "subtitle_empty": "Không có sinh viên bị cảnh báo",
+      "all_semesters": "Tất cả học kỳ",
+      "semester_placeholder": "Chọn học kỳ",
+      "search_placeholder": "Tìm kiếm theo tên hoặc MSSV...",
+      "students": "sinh viên",
+      "level_1": "Cảnh báo lần 1",
+      "level_2": "Cảnh báo lần 2",
+      "level_3": "Buộc thôi học",
+      "columns": {
+        "stt": "STT",
+        "student_code": "MSSV",
+        "student_name": "Họ tên",
+        "semester": "Học kỳ",
+        "warning_level": "Mức cảnh báo",
+        "cumulative_gpa": "GPA tích lũy",
+        "credits_earned": "TC tích lũy",
+        "note": "Ghi chú"
+      },
+      "empty_title": "Không có cảnh báo",
+      "empty_text": "Không có sinh viên nào bị cảnh báo học vụ trong kỳ này"
+    },
+    "graduation": {
+      "title": "Xét tốt nghiệp",
+      "subtitle": "{{count}} sinh viên đủ điều kiện xét tốt nghiệp",
+      "search_placeholder": "Tìm kiếm theo tên, MSSV, khoa, ngành...",
+      "no_eligible": "Không có sinh viên đủ điều kiện tốt nghiệp",
+      "status": {
+        "pending": "Chờ xét duyệt",
+        "reviewed": "Đã xét duyệt",
+        "confirmed": "Đã xác nhận"
+      },
+      "columns": {
+        "stt": "STT",
+        "student_code": "MSSV",
+        "student_name": "Họ tên",
+        "faculty": "Khoa",
+        "major": "Ngành",
+        "gpa": "GPA",
+        "credits": "TC",
+        "status": "Trạng thái",
+        "action": "Hành động"
+      },
+      "buttons": {
+        "review": "Xét duyệt",
+        "review_short": "Xét duyệt",
+        "confirm": "Xác nhận tốt nghiệp",
+        "confirm_short": "Xác nhận",
+        "view": "Xem"
+      },
+      "detail_modal": {
+        "title": "Xét tốt nghiệp",
+        "student_info": "Thông tin sinh viên",
+        "review_status": "Trạng thái xét duyệt",
+        "note": "Ghi chú xét duyệt",
+        "note_label": "Ghi chú:",
+        "note_placeholder": "Nhập ghi chú (nếu có)..."
+      },
+      "toast": {
+        "review_success": "Xét tốt nghiệp thành công",
+        "review_error": "Xét tốt nghiệp thất bại",
+        "confirm_success": "Xác nhận tốt nghiệp thành công",
+        "confirm_error": "Xác nhận thất bại"
+      },
+      "empty_title": "Chưa có sinh viên đủ điều kiện",
+      "empty_search_title": "Không tìm thấy kết quả",
+      "empty_search_text": "Thử thay đổi từ khóa tìm kiếm để xem kết quả khác"
+    },
+    "academic_years": {
+      "add_modal": {
+        "title": "Thêm niên khóa"
+      },
+      "bulk_delete": {
+        "description": "Bạn có chắc muốn xóa các niên khóa đã chọn?",
+        "title": "Xóa các niên khóa đã chọn"
+      },
+      "columns": {
+        "code": "Mã",
+        "end_date": "Ngày kết thúc",
+        "is_current": "Hiện tại",
+        "name": "Tên niên khóa",
+        "start_date": "Ngày bắt đầu",
+        "status": "Trạng thái",
+        "stt": "STT"
+      },
+      "delete_confirm": {
+        "description": "Bạn có chắc muốn xóa niên khóa này?",
+        "title": "Xóa niên khóa"
+      },
+      "edit_modal": {
+        "title": "Cập nhật niên khóa"
+      },
+      "empty": "Chưa có niên khóa nào",
+      "form": {
+        "code": {
+          "label": "Mã niên khóa",
+          "placeholder": "VD: 2024-2025",
+          "required": "Vui lòng nhập mã niên khóa"
+        },
+        "end_date": {
+          "label": "Ngày kết thúc"
+        },
+        "is_current": {
+          "label": "Năm hiện tại",
+          "placeholder": "Chọn"
+        },
+        "name": {
+          "label": "Tên niên khóa",
+          "placeholder": "VD: Năm học 2024-2025"
+        },
+        "start_date": {
+          "label": "Ngày bắt đầu"
+        },
+        "status": {
+          "label": "Trạng thái",
+          "placeholder": "Chọn trạng thái"
+        }
+      },
+      "page_title": "Niên khóa",
+      "search_placeholder": "Tìm theo mã, tên..."
+    },
+    "course_sections": {
+      "add_modal": {
+        "title": "Thêm lớp học phần"
+      },
+      "columns": {
+        "code": "Mã lớp",
+        "lecturer_id": "GV",
+        "max_capacity": "Sĩ số",
+        "semester": "Học kỳ",
+        "status": "Trạng thái",
+        "subject": "Học phần"
+      },
+      "delete": {
+        "desc": "Bạn có chắc chắn muốn xóa lớp học phần này?",
+        "title": "Xóa lớp học phần"
+      },
+      "edit_modal": {
+        "title": "Sửa lớp học phần"
+      },
+      "errors": {
+        "code_required": "Mã lớp không được trống",
+        "semester_required": "Chọn học kỳ",
+        "subject_required": "Chọn học phần"
+      },
+      "fields": {
+        "code": "Mã lớp học phần",
+        "code_placeholder": "VD: CS101-01",
+        "lecturer_id": "Mã giảng viên",
+        "lecturer_id_placeholder": "ID giảng viên",
+        "max_capacity": "Sĩ số tối đa",
+        "max_capacity_placeholder": "VD: 40",
+        "semester": "Học kỳ",
+        "semester_placeholder": "Chọn học kỳ",
+        "status": "Trạng thái",
+        "status_placeholder": "Chọn trạng thái",
+        "subject": "Học phần",
+        "subject_placeholder": "Chọn học phần"
+      },
+      "page": {
+        "add_btn": "Thêm lớp học phần",
+        "search_placeholder": "Tìm theo mã lớp...",
+        "subtitle": "Quản lý lớp học phần trong học kỳ",
+        "title": "Lớp học phần"
+      },
+      "status": {
+        "cancelled": "Đã hủy",
+        "closed": "Đã đóng",
+        "open": "Đang mở",
+        "all": "Tất cả"
+      },
+      "detail": {
+        "page_title": "Chi tiết lớp học phần",
+        "page_subtitle": "Thông tin, sinh viên và điểm của lớp học phần",
+        "tab_info": "Thông tin"
+      },
+      "filter": {
+        "status": "Lọc theo trạng thái"
+      }
+    },
+    "courses": {
+      "add_modal": {
+        "title": "Thêm môn học"
+      },
+      "bulk_delete": {
+        "description": "Bạn có chắc muốn xóa các môn học đã chọn?",
+        "title": "Xóa các môn học đã chọn"
+      },
+      "columns": {
+        "code": "Mã môn",
+        "department_id": "Bộ môn",
+        "english_name": "Tên tiếng Anh",
+        "faculty_id": "Khoa",
+        "name": "Tên môn học",
+        "status": "Trạng thái",
+        "stt": "STT"
+      },
+      "delete_confirm": {
+        "description": "Bạn có chắc muốn xóa môn học này?",
+        "title": "Xóa môn học"
+      },
+      "edit_modal": {
+        "title": "Cập nhật môn học"
+      },
+      "empty": "Chưa có môn học nào",
+      "form": {
+        "code": {
+          "label": "Mã môn học",
+          "placeholder": "VD: MATH101",
+          "required": "Vui lòng nhập mã môn học"
+        },
+        "department_id": {
+          "label": "ID Bộ môn",
+          "placeholder": "Nhập ID bộ môn"
+        },
+        "english_name": {
+          "label": "Tên tiếng Anh",
+          "placeholder": "VD: Advanced Mathematics"
+        },
+        "faculty_id": {
+          "label": "ID Khoa",
+          "placeholder": "Nhập ID khoa"
+        },
+        "name": {
+          "label": "Tên môn học",
+          "placeholder": "VD: Toán cao cấp",
+          "required": "Vui lòng nhập tên môn học"
+        },
+        "status": {
+          "label": "Trạng thái",
+          "placeholder": "Chọn trạng thái"
+        }
+      },
+      "page_title": "Môn học",
+      "search_placeholder": "Tìm theo mã, tên môn học..."
+    },
+    "elective_groups": {
+      "add_btn": "Thêm nhóm tự chọn",
+      "add_modal": {
+        "description": "Mô tả",
+        "description_placeholder": "Mô tả ngắn về nhóm tự chọn",
+        "group_code": "Mã nhóm",
+        "group_code_placeholder": "Ví dụ: TC01",
+        "group_code_required": "Vui lòng nhập mã nhóm",
+        "min_credits": "Tín chỉ tối thiểu",
+        "min_credits_min": "Số tín chỉ phải >= 0",
+        "min_credits_placeholder": "Ví dụ: 6",
+        "min_credits_required": "Vui lòng nhập số tín chỉ",
+        "name": "Tên nhóm tự chọn",
+        "name_placeholder": "Ví dụ: Nhóm tự chọn Kỹ thuật",
+        "name_required": "Vui lòng nhập tên nhóm",
+        "title": "Thêm nhóm tự chọn"
+      },
+      "columns": {
+        "description": "Mô tả",
+        "group_code": "Mã nhóm",
+        "min_credits": "Tín chỉ tối thiểu",
+        "name": "Tên nhóm tự chọn",
+        "stt": "STT"
+      },
+      "delete_confirm": {
+        "description": "Bạn có chắc muốn xóa nhóm tự chọn này?",
+        "title": "Xóa nhóm tự chọn"
+      },
+      "edit_modal": {
+        "title": "Cập nhật nhóm tự chọn"
+      },
+      "empty": "Chưa có nhóm tự chọn nào",
+      "page_subtitle": "Quản lý nhóm tự chọn trong từng chương trình đào tạo",
+      "page_title": "Nhóm tự chọn",
+      "search_placeholder": "Tìm nhóm tự chọn...",
+      "select_program_hint": "Vui lòng chọn chương trình đào tạo để xem danh sách nhóm tự chọn",
+      "select_program_placeholder": "-- Chọn chương trình đào tạo --",
+      "tab_title": "Nhóm tự chọn"
+    },
+    "enrollments": {
+      "actions": {
+        "withdraw": "Rút đăng ký"
+      },
+      "add_modal": {
+        "submit": "Đăng ký",
+        "title": "Đăng ký học phần cho sinh viên"
+      },
+      "columns": {
+        "created_at": "Ngày đăng ký",
+        "status": "Trạng thái",
+        "student_id": "Mã SV"
+      },
+      "errors": {
+        "student_required": "Nhập mã sinh viên"
+      },
+      "fields": {
+        "student_id": "Mã sinh viên (ID)",
+        "student_id_placeholder": "Nhập ID sinh viên"
+      },
+      "page": {
+        "add_btn": "Đăng ký",
+        "search_placeholder": "Tìm theo mã SV...",
+        "section_placeholder": "Chọn lớp...",
+        "select_section": "Chọn lớp học phần",
+        "subtitle": "Quản lý sinh viên đăng ký lớp học phần",
+        "title": "Đăng ký học phần"
+      },
+      "toast": {
+        "enroll_success": "Đăng ký thành công",
+        "withdraw_success": "Rút đăng ký thành công"
+      },
+      "withdraw": {
+        "confirm": "Rút",
+        "desc": "Xác nhận rút đăng ký của sinh viên này?",
+        "title": "Rút đăng ký"
+      },
+      "tab_title": "Sinh viên"
+    },
+    "equivalences": {
+      "add_btn": "Thêm tương đương",
+      "add_modal": {
+        "direction": "Chiều tương đương",
+        "direction_required": "Vui lòng chọn chiều",
+        "equivalent_subject": "Học phần tương đương",
+        "equivalent_subject_placeholder": "Chọn học phần",
+        "equivalent_subject_required": "Vui lòng chọn học phần tương đương",
+        "note": "Ghi chú",
+        "note_placeholder": "Ghi chú thêm (nếu có)",
+        "title": "Thêm học phần tương đương"
+      },
+      "columns": {
+        "direction": "Chiều",
+        "equivalent_subject_code": "Mã HP tương đương",
+        "equivalent_subject_name": "Tên HP tương đương",
+        "note": "Ghi chú",
+        "stt": "STT"
+      },
+      "delete_confirm": {
+        "description": "Bạn có chắc muốn xóa liên kết tương đương này?",
+        "title": "Xóa học phần tương đương"
+      },
+      "direction": {
+        "one_way": "Một chiều",
+        "two_way": "Hai chiều"
+      },
+      "edit_modal": {
+        "subject_label": "HP tương đương",
+        "title": "Cập nhật học phần tương đương"
+      },
+      "empty": "Chưa có học phần tương đương nào",
+      "page_subtitle": "Quản lý học phần tương đương giữa các học phần",
+      "page_title": "Học phần tương đương",
+      "search_placeholder": "Tìm học phần tương đương...",
+      "select_subject_hint": "Vui lòng chọn học phần để xem danh sách học phần tương đương",
+      "select_subject_placeholder": "-- Chọn học phần --",
+      "tab_title": "Học phần tương đương"
+    },
+    "grade_entry": {
+      "actions": {
+        "lock": "Khóa điểm"
+      },
+      "columns": {
+        "student_id": "Mã SV"
+      },
+      "hint": "Nhập điểm vào ô rồi bấm Tab/Enter để lưu. Sau khi khóa điểm hệ thống sẽ tính tổng kết.",
+      "lock": {
+        "confirm": "Khóa điểm",
+        "desc": "Sau khi khóa, điểm sẽ không thể chỉnh sửa và hệ thống sẽ tính điểm tổng kết. Xác nhận?",
+        "success": "Đã khóa điểm",
+        "title": "Khóa điểm"
+      },
+      "no_components": "Chưa có đầu điểm — vui lòng cấu hình trước",
+      "no_enrollments": "Chưa có sinh viên đăng ký",
+      "page": {
+        "section_placeholder": "Chọn lớp...",
+        "select_section": "Chọn lớp học phần",
+        "subtitle": "Nhập và khóa điểm từng đầu điểm cho sinh viên",
+        "title": "Nhập điểm sinh viên"
+      },
+      "toast": {
+        "lock_success": "Khóa điểm thành công",
+        "save_success": "Lưu điểm thành công"
+      },
+      "tab_title": "Nhập điểm"
+    },
+    "prerequisites": {
+      "add_btn": "Thêm điều kiện",
+      "add_modal": {
+        "relation": "Quan hệ",
+        "relation_required": "Vui lòng chọn quan hệ",
+        "required_subject": "Học phần điều kiện",
+        "required_subject_placeholder": "Chọn học phần",
+        "required_subject_required": "Vui lòng chọn học phần điều kiện",
+        "title": "Thêm điều kiện tiên quyết"
+      },
+      "columns": {
+        "relation": "Quan hệ",
+        "required_subject_code": "Mã HP điều kiện",
+        "required_subject_name": "Tên HP điều kiện",
+        "stt": "STT"
+      },
+      "delete_confirm": {
+        "description": "Bạn có chắc muốn xóa điều kiện này?",
+        "title": "Xóa điều kiện tiên quyết"
+      },
+      "edit_modal": {
+        "subject_label": "HP điều kiện",
+        "title": "Cập nhật điều kiện tiên quyết"
+      },
+      "empty": "Chưa có điều kiện tiên quyết nào",
+      "page_subtitle": "Quản lý điều kiện tiên quyết của học phần",
+      "page_title": "Điều kiện tiên quyết",
+      "relation": {
+        "corequisite": "Song hành",
+        "prerequisite": "Tiên quyết",
+        "previous": "Học trước"
+      },
+      "search_placeholder": "Tìm điều kiện...",
+      "select_subject_hint": "Vui lòng chọn học phần để xem danh sách điều kiện tiên quyết",
+      "select_subject_placeholder": "-- Chọn học phần --",
+      "tab_title": "Điều kiện tiên quyết"
+    },
+    "program_subjects": {
+      "add_btn": "Thêm học phần",
+      "add_modal": {
+        "elective_group": "Nhóm tự chọn",
+        "elective_group_placeholder": "Không thuộc nhóm nào",
+        "is_required": "Loại học phần",
+        "semester_no": "Học kỳ",
+        "semester_placeholder": "Chọn học kỳ",
+        "semester_required": "Vui lòng chọn học kỳ",
+        "subject": "Học phần",
+        "subject_placeholder": "Chọn học phần",
+        "subject_required": "Vui lòng chọn học phần",
+        "title": "Thêm học phần vào CTĐT"
+      },
+      "columns": {
+        "credits": "Số tín chỉ",
+        "elective_group": "Nhóm tự chọn",
+        "is_required": "Loại",
+        "semester_no": "Học kỳ",
+        "stt": "STT",
+        "subject_code": "Mã học phần",
+        "subject_name": "Tên học phần"
+      },
+      "delete_confirm": {
+        "description": "Bạn có chắc muốn xóa học phần này khỏi chương trình đào tạo?",
+        "title": "Xóa học phần khỏi CTĐT"
+      },
+      "edit_modal": {
+        "subject_label": "Học phần",
+        "title": "Cập nhật học phần trong CTĐT"
+      },
+      "elective": "Tự chọn",
+      "empty": "Chưa có học phần nào trong chương trình",
+      "no_group": "Không có nhóm",
+      "page_subtitle": "Quản lý học phần trong từng chương trình đào tạo",
+      "page_title": "Khung CTĐT — Học phần",
+      "required": "Bắt buộc",
+      "search_placeholder": "Tìm học phần...",
+      "select_program_hint": "Vui lòng chọn chương trình đào tạo để xem danh sách học phần",
+      "select_program_placeholder": "-- Chọn chương trình đào tạo --",
+      "semester_label": "Học kỳ {{n}}",
+      "detail": {
+        "page_title": "Khung chương trình đào tạo",
+        "page_subtitle": "Học phần và nhóm tự chọn của chương trình"
+      },
+      "tab_title": "Học phần bắt buộc",
+      "open_detail": "Chi tiết khung CTĐT",
+      "empty_title": "Chưa chọn chương trình",
+      "add_program_btn": "Thêm khung CTĐT"
+    },
+    "score_components": {
+      "add_modal": {
+        "title": "Thêm đầu điểm"
+      },
+      "columns": {
+        "code": "Mã",
+        "floor_score": "Điểm sàn",
+        "is_final": "Thi kết thúc",
+        "max_score": "Điểm tối đa",
+        "name": "Tên đầu điểm",
+        "weight": "Trọng số (%)"
+      },
+      "delete": {
+        "desc": "Xác nhận xóa đầu điểm này?",
+        "title": "Xóa đầu điểm"
+      },
+      "edit_modal": {
+        "title": "Sửa đầu điểm"
+      },
+      "errors": {
+        "code_required": "Mã không được trống",
+        "max_score_required": "Nhập điểm tối đa",
+        "name_required": "Tên không được trống",
+        "weight_required": "Nhập trọng số"
+      },
+      "fields": {
+        "code": "Mã đầu điểm",
+        "floor_score": "Điểm sàn",
+        "is_final": "Là điểm thi kết thúc học phần",
+        "max_score": "Điểm tối đa",
+        "name": "Tên đầu điểm",
+        "name_placeholder": "VD: Điểm quá trình",
+        "weight": "Trọng số (%)"
+      },
+      "page": {
+        "add_btn": "Thêm đầu điểm",
+        "section_placeholder": "Chọn lớp...",
+        "select_section": "Chọn lớp học phần",
+        "subtitle": "Cấu hình thành phần điểm cho từng lớp học phần",
+        "title": "Đầu điểm lớp học phần"
+      },
+      "tab_title": "Đầu điểm"
+    },
+    "semesters": {
+      "add_modal": {
+        "title": "Thêm học kỳ"
+      },
+      "bulk_delete": {
+        "description": "Bạn có chắc muốn xóa các học kỳ đã chọn?",
+        "title": "Xóa các học kỳ đã chọn"
+      },
+      "columns": {
+        "code": "Mã",
+        "is_current": "Hiện tại",
+        "name": "Tên học kỳ",
+        "order_no": "Thứ tự",
+        "status": "Trạng thái",
+        "stt": "STT",
+        "term_type": "Loại kỳ"
+      },
+      "delete_confirm": {
+        "description": "Bạn có chắc muốn xóa học kỳ này?",
+        "title": "Xóa học kỳ"
+      },
+      "edit_modal": {
+        "title": "Cập nhật học kỳ"
+      },
+      "empty": "Chưa có học kỳ nào",
+      "form": {
+        "academic_year_id": {
+          "label": "Niên khóa",
+          "placeholder": "Chọn niên khóa",
+          "required": "Vui lòng chọn niên khóa"
+        },
+        "code": {
+          "label": "Mã học kỳ",
+          "placeholder": "VD: HK1-2024",
+          "required": "Vui lòng nhập mã học kỳ"
+        },
+        "is_current": {
+          "label": "Học kỳ hiện tại",
+          "placeholder": "Chọn"
+        },
+        "name": {
+          "label": "Tên học kỳ",
+          "placeholder": "VD: Học kỳ 1 năm 2024-2025"
+        },
+        "order_no": {
+          "label": "Thứ tự"
+        },
+        "status": {
+          "label": "Trạng thái",
+          "placeholder": "Chọn trạng thái"
+        },
+        "term_type": {
+          "label": "Loại kỳ",
+          "placeholder": "Chọn loại kỳ"
+        }
+      },
+      "page_title": "Học kỳ",
+      "search_placeholder": "Tìm theo mã, tên...",
+      "term_type": {
+        "main": "Kỳ chính",
+        "summer": "Kỳ hè",
+        "supplementary": "Kỳ bổ sung"
+      }
+    },
+    "subjects": {
+      "add_modal": {
+        "title": "Thêm học phần"
+      },
+      "bulk_delete": {
+        "description": "Bạn có chắc muốn xóa các học phần đã chọn?",
+        "title": "Xóa các học phần đã chọn"
+      },
+      "columns": {
+        "code": "Mã HP",
+        "credits": "Số TC",
+        "english_name": "Tên tiếng Anh",
+        "grade_kind": "Hình thức đánh giá",
+        "name": "Tên học phần",
+        "practice_hours": "Tiết TH",
+        "status": "Trạng thái",
+        "stt": "STT",
+        "subject_type": "Loại HP",
+        "theory_hours": "Tiết LT"
+      },
+      "delete_confirm": {
+        "description": "Bạn có chắc muốn xóa học phần này?",
+        "title": "Xóa học phần"
+      },
+      "edit_modal": {
+        "title": "Cập nhật học phần"
+      },
+      "empty": "Chưa có học phần nào",
+      "form": {
+        "code": {
+          "label": "Mã học phần",
+          "placeholder": "VD: HP-MATH101-01",
+          "required": "Vui lòng nhập mã học phần"
+        },
+        "course_id": {
+          "label": "Môn học",
+          "placeholder": "Chọn môn học"
+        },
+        "credits": {
+          "label": "Số tín chỉ"
+        },
+        "department_id": {
+          "label": "ID Bộ môn",
+          "placeholder": "Nhập ID bộ môn"
+        },
+        "english_name": {
+          "label": "Tên tiếng Anh",
+          "placeholder": "VD: Advanced Mathematics A1"
+        },
+        "grade_kind": {
+          "label": "Hình thức đánh giá",
+          "placeholder": "Chọn hình thức"
+        },
+        "name": {
+          "label": "Tên học phần",
+          "placeholder": "VD: Toán cao cấp A1",
+          "required": "Vui lòng nhập tên học phần"
+        },
+        "practice_hours": {
+          "label": "Tiết thực hành"
+        },
+        "status": {
+          "label": "Trạng thái",
+          "placeholder": "Chọn trạng thái"
+        },
+        "subject_type": {
+          "label": "Loại học phần",
+          "placeholder": "Chọn loại"
+        },
+        "theory_hours": {
+          "label": "Tiết lý thuyết"
+        }
+      },
+      "grade_kind": {
+        "exempt": "Miễn",
+        "numeric": "Điểm số",
+        "pass_fail": "Đạt/Không đạt"
+      },
+      "page_title": "Học phần",
+      "search_placeholder": "Tìm theo mã, tên học phần...",
+      "subject_type": {
+        "elective": "Tự chọn",
+        "general": "Đại cương",
+        "required": "Bắt buộc"
+      },
+      "detail": {
+        "page_title": "Chi tiết học phần",
+        "page_subtitle": "Thông tin và quan hệ học phần",
+        "tab_info": "Thông tin"
+      }
+    }
+  },
+  "dashboard": {
+    "page_title": "Trang chủ",
+    "role_wip": "Dashboard cho vai trò này đang được phát triển",
+    "quick_access": "Truy cập nhanh",
+    "welcome": {
+      "greeting": "Xin chào, {{name}}",
+      "guest": "Quản trị viên"
+    },
+    "context": {
+      "year": "Niên khóa {{year}}",
+      "semester": "Học kỳ {{semester}}"
+    },
+    "common": {
+      "no_data": "Chưa có dữ liệu",
+      "view_all": "Xem tất cả"
+    },
+    "status": {
+      "active": "Hoạt động",
+      "inactive": "Ngừng",
+      "pending": "Chờ xử lý",
+      "eligible": "Đủ ĐK"
+    },
+    "stats": {
+      "students": "Tổng sinh viên",
+      "lecturers": "Tổng giảng viên",
+      "subjects": "Học phần",
+      "sections": "Lớp học phần",
+      "training_programs": "Chương trình đào tạo",
+      "warnings": "SV cảnh báo học vụ",
+      "appeals_pending": "Phúc khảo chờ xử lý",
+      "eligible_graduates": "SV đủ ĐK tốt nghiệp"
+    },
+    "charts": {
+      "subject_status": "Phân bố học phần theo trạng thái",
+      "sections_by_semester": "Lớp học phần theo học kỳ"
+    },
+    "lists": {
+      "pending_appeals": "Phúc khảo chờ xử lý",
+      "no_appeals": "Không có phúc khảo chờ xử lý",
+      "eligible_graduates": "SV đủ điều kiện tốt nghiệp",
+      "no_graduates": "Chưa có SV đủ điều kiện"
+    },
+    "quick_actions": {
+      "title": "Truy cập nhanh",
+      "grade_entry": "Nhập điểm",
+      "add_section": "Thêm lớp HP",
+      "graduation": "Xét tốt nghiệp",
+      "users": "Quản lý người dùng"
+    }
+  },
+  "soan_giang": {
+    "add_lesson": "Thêm bài giảng tương tác",
+    "new_content_title": "Bài giảng mới",
+    "dropdown": {
+      "add_interaction": "Thêm tương tác mới",
+      "new_interactive_lesson": "Bài giảng tương tác mới",
+      "upload_local": "Tải lên từ máy (HTML, SCORM)",
+      "add_from_my_interactions": "Thêm từ kho bài tương tác của tôi",
+      "add_material": "Thêm tài liệu",
+      "upload_material_local": "Tải lên từ máy",
+      "add_from_my_materials": "Thêm từ kho tài liệu của tôi"
+    },
+    "picker": {
+      "title": "Chọn loại bài giảng",
+      "title_theory": "Chọn loại tài liệu (Lý thuyết)",
+      "title_exercise": "Chọn loại bài tập",
+      "search_placeholder": "Tìm loại bài giảng…",
+      "no_result": "Không tìm thấy loại bài giảng phù hợp.",
+      "not_installed": "Chưa cài trên máy chủ H5P"
+    },
+    "content_picker": {
+      "coming_soon": "Sắp có",
+      "coming_soon_hint": "Loại này chưa được cài trên máy chủ nội dung"
+    },
+    "groups": {
+      "video": "Video tương tác",
+      "quiz": "Câu hỏi & Trắc nghiệm",
+      "presentation": "Trình chiếu & Sách",
+      "document": "Tài liệu & Trình bày",
+      "game": "Trò chơi học tập",
+      "other": "Khác"
+    },
+    "actions": {
+      "save": "Lưu",
+      "cancel": "Hủy",
+      "preview": "Xem trước",
+      "close_preview": "Đóng xem trước",
+      "edit": "Chỉnh sửa",
+      "delete": "Xoá",
+      "download": "Tải xuống",
+      "retry": "Thử lại"
+    },
+    "states": {
+      "loading_editor": "Đang tải trình soạn thảo…",
+      "loading_player": "Đang tải nội dung…",
+      "loading_structure": "Đang tải học liệu…"
+    },
+    "errors": {
+      "server_unreachable": "Không kết nối được máy chủ H5P. Vui lòng thử lại.",
+      "save_failed": "Lưu bài giảng thất bại. Vui lòng thử lại.",
+      "missing_course": "Không tìm thấy khóa học. Vui lòng kiểm tra lại đường dẫn.",
+      "load_structure_failed": "Không tải được học liệu. Vui lòng thử lại."
+    },
+    "toasts": {
+      "create_success": "Tạo bài giảng tương tác thành công",
+      "create_failed": "Tạo bài giảng tương tác thất bại"
+    },
+    "types": {
+      "interactive_video": {
+        "label": "Video tương tác",
+        "desc": "Chèn câu hỏi, ghi chú vào video bài giảng"
+      },
+      "question_set": {
+        "label": "Bộ câu hỏi (Quiz)",
+        "desc": "Gộp nhiều câu hỏi thành một bài kiểm tra ngắn"
+      },
+      "single_choice_set": {
+        "label": "Trắc nghiệm 1 đáp án",
+        "desc": "Câu hỏi chỉ chọn duy nhất một đáp án đúng"
+      },
+      "multi_choice": {
+        "label": "Trắc nghiệm nhiều đáp án",
+        "desc": "Câu hỏi cho phép chọn nhiều đáp án"
+      },
+      "blanks": {
+        "label": "Điền vào chỗ trống",
+        "desc": "Hoàn thành câu bằng từ khóa còn thiếu"
+      },
+      "drag_text": {
+        "label": "Kéo-thả từ",
+        "desc": "Kéo các từ vào đúng vị trí trong đoạn văn"
+      },
+      "true_false": {
+        "label": "Đúng / Sai",
+        "desc": "Câu hỏi nhận định đúng hay sai"
+      },
+      "essay": {
+        "label": "Tự luận",
+        "desc": "Câu hỏi mở, giảng viên chấm tay"
+      },
+      "mark_the_words": {
+        "label": "Chọn từ phù hợp",
+        "desc": "Nhấp chọn các từ đúng trong đoạn văn"
+      },
+      "drag_question": {
+        "label": "Kéo-thả đáp án",
+        "desc": "Ghép cặp hoặc sắp xếp bằng kéo-thả"
+      },
+      "summary": {
+        "label": "Tổng kết (chọn ý đúng)",
+        "desc": "Củng cố sau bài bằng cách chọn phương án đúng nhất"
+      },
+      "dictation": {
+        "label": "Chính tả",
+        "desc": "Nghe và gõ lại nội dung để luyện chính tả"
+      },
+      "guess_the_answer": {
+        "label": "Đoán đáp án",
+        "desc": "Hiển thị gợi ý rồi tiết lộ đáp án"
+      },
+      "questionnaire": {
+        "label": "Bảng câu hỏi",
+        "desc": "Thu thập ý kiến qua bộ câu hỏi khảo sát"
+      },
+      "personality_quiz": {
+        "label": "Trắc nghiệm tính cách",
+        "desc": "Bài trắc nghiệm phân loại theo lựa chọn"
+      },
+      "multi_media_choice": {
+        "label": "Trắc nghiệm hình ảnh",
+        "desc": "Chọn đáp án đúng dưới dạng hình ảnh/đa phương tiện"
+      },
+      "sort_paragraphs": {
+        "label": "Sắp xếp đoạn văn",
+        "desc": "Sắp xếp các đoạn văn theo đúng trình tự"
+      },
+      "course_presentation": {
+        "label": "Trình chiếu tương tác",
+        "desc": "Bài giảng dạng slide có chèn tương tác, quiz"
+      },
+      "interactive_book": {
+        "label": "Sách tương tác",
+        "desc": "Gộp nhiều trang và loại nội dung thành chương sách"
+      },
+      "column": {
+        "label": "Cột nội dung",
+        "desc": "Xếp nhiều nội dung tương tác theo cột dọc"
+      },
+      "branching_scenario": {
+        "label": "Kịch bản phân nhánh",
+        "desc": "Lộ trình học rẽ nhánh theo lựa chọn của người học"
+      },
+      "accordion": {
+        "label": "Accordion (thu gọn)",
+        "desc": "Trình bày khái niệm theo các mục đóng/mở"
+      },
+      "dialog_cards": {
+        "label": "Thẻ hội thoại",
+        "desc": "Thẻ hai mặt để luyện ghi nhớ thuật ngữ"
+      },
+      "flashcards": {
+        "label": "Thẻ ghi nhớ",
+        "desc": "Bộ thẻ flashcard luyện từ vựng, khái niệm"
+      },
+      "documentation_tool": {
+        "label": "Công cụ tài liệu",
+        "desc": "Hướng dẫn người học hoàn thành tài liệu theo bước"
+      },
+      "cornell": {
+        "label": "Ghi chú Cornell",
+        "desc": "Mẫu ghi chú Cornell cho người học"
+      },
+      "structure_strip": {
+        "label": "Dải cấu trúc bài viết",
+        "desc": "Hỗ trợ viết đoạn theo bố cục định sẵn"
+      },
+      "timeline": {
+        "label": "Mốc thời gian",
+        "desc": "Trình bày sự kiện theo dòng thời gian"
+      },
+      "chart": {
+        "label": "Biểu đồ",
+        "desc": "Hiển thị dữ liệu bằng biểu đồ cột hoặc tròn"
+      },
+      "memory_game": {
+        "label": "Trò chơi trí nhớ",
+        "desc": "Lật và ghép các cặp thẻ giống nhau"
+      },
+      "crossword": {
+        "label": "Ô chữ",
+        "desc": "Trò chơi giải ô chữ theo gợi ý"
+      },
+      "find_the_words": {
+        "label": "Tìm từ",
+        "desc": "Tìm các từ ẩn trong bảng chữ cái"
+      },
+      "image_pair": {
+        "label": "Nối hình ảnh",
+        "desc": "Ghép các cặp hình ảnh tương ứng"
+      },
+      "image_sequencing": {
+        "label": "Sắp xếp hình ảnh",
+        "desc": "Sắp xếp các hình ảnh theo đúng trình tự"
+      },
+      "arithmetic_quiz": {
+        "label": "Tính nhanh",
+        "desc": "Bài luyện tính toán theo thời gian"
+      },
+      "image_hotspots": {
+        "label": "Điểm nóng trên ảnh",
+        "desc": "Chú thích tương tác trên hình ảnh, sơ đồ"
+      },
+      "image_hotspot_question": {
+        "label": "Tìm điểm trên ảnh",
+        "desc": "Câu hỏi yêu cầu nhấp đúng điểm trên ảnh"
+      },
+      "image_multiple_hotspot_question": {
+        "label": "Tìm nhiều điểm trên ảnh",
+        "desc": "Câu hỏi yêu cầu nhấp nhiều điểm đúng trên ảnh"
+      },
+      "image_slider": {
+        "label": "Trình chiếu ảnh",
+        "desc": "Thanh trượt lướt qua nhiều hình ảnh"
+      },
+      "image_juxtaposition": {
+        "label": "So sánh hai ảnh",
+        "desc": "Kéo thanh trượt so sánh hai phiên bản ảnh"
+      },
+      "agamotto": {
+        "label": "Chuỗi ảnh biến đổi",
+        "desc": "Lướt qua chuỗi ảnh thể hiện sự thay đổi"
+      },
+      "collage": {
+        "label": "Ảnh ghép",
+        "desc": "Ghép nhiều ảnh thành một bố cục"
+      },
+      "three_image": {
+        "label": "Tham quan ảo 360°",
+        "desc": "Tạo chuyến tham quan ảo bằng ảnh 360 độ"
+      },
+      "audio": {
+        "label": "Âm thanh",
+        "desc": "Chèn đoạn âm thanh vào bài giảng"
+      },
+      "audio_recorder": {
+        "label": "Ghi âm",
+        "desc": "Cho phép người học tự ghi âm câu trả lời"
+      },
+      "speak_the_words": {
+        "label": "Nói câu trả lời",
+        "desc": "Người học trả lời bằng giọng nói"
+      },
+      "speak_the_words_set": {
+        "label": "Bộ nói câu trả lời",
+        "desc": "Nhiều câu hỏi trả lời bằng giọng nói"
+      },
+      "iframe_embed": {
+        "label": "Nhúng iframe",
+        "desc": "Nhúng nội dung web bên ngoài vào bài giảng"
+      },
+      "kewar_code": {
+        "label": "Mã QR",
+        "desc": "Tạo mã QR cho liên kết hoặc thông tin"
+      },
+      "advent_calendar": {
+        "label": "Lịch sự kiện",
+        "desc": "Lịch mở từng ô tiết lộ nội dung theo ngày"
+      },
+      "ar_scavenger": {
+        "label": "Truy tìm AR",
+        "desc": "Trò chơi truy tìm sử dụng thực tế tăng cường"
+      },
+      "twitter_user_feed": {
+        "label": "Dòng Twitter",
+        "desc": "Hiển thị dòng bài đăng từ một tài khoản Twitter"
+      }
+    },
+    "structure": {
+      "toc": "MỤC LỤC NỘI DUNG",
+      "add_chapter": "Thêm chương",
+      "add_lesson": "Thêm bài học",
+      "empty": "Chưa có chương nào. Hãy bấm \"Thêm chương\" để bắt đầu.",
+      "empty_lessons": "Chương này chưa có bài học",
+      "lessons_in_chapter": "Các bài học trong chương",
+      "delete_title": "Xác nhận xóa cấu trúc",
+      "delete_message": "Bạn có chắc chắn muốn xóa \"{{name}}\"? Hành động này không thể hoàn tác.",
+      "delete_success": "Xóa cấu trúc thành công",
+      "delete_failed": "Xóa cấu trúc thất bại"
+    },
+    "content": {
+      "add_h5p": "Thêm bài giảng",
+      "list_title": "Danh sách nội dung ({{count}})",
+      "empty_lesson": "Bài học này chưa có nội dung",
+      "empty_lesson_hint": "Bấm \"Thêm bài giảng\" để tạo nội dung mới cho bài học",
+      "select_lesson_prompt": "Chọn một bài học ở bên trái để xem và thêm nội dung",
+      "select_lesson_hint": "Hãy chọn một bài học để thêm nội dung",
+      "type_exercise": "Bài tập",
+      "type_lesson": "Bài giảng",
+      "section_theory": "📘 Lý thuyết (Học)",
+      "section_exercise": "📝 Bài tập & Đánh giá",
+      "add_to_section": "Thêm",
+      "empty_section": "Chưa có nội dung. Bấm \"Thêm\" để tạo mới.",
+      "learn_then_practice": "Học phần Lý thuyết trước, sau đó làm Bài tập.",
+      "kind_theory": "Lý thuyết",
+      "kind_exercise": "Bài tập",
+      "play": "Phát",
+      "back_to_list": "Quay lại danh sách",
+      "untitled": "Nội dung không có tiêu đề",
+      "view_detail": "Xem chi tiết →",
+      "drag_hint": "Kéo-thả để sắp xếp thứ tự",
+      "reorder_success": "Đã cập nhật thứ tự.",
+      "reorder_failed": "Cập nhật thứ tự thất bại.",
+      "delete_title": "Xóa bài giảng",
+      "delete_message": "Bạn có chắc muốn xóa bài giảng \"{{name}}\"?",
+      "delete_success": "Đã xóa bài giảng.",
+      "delete_failed": "Xóa bài giảng thất bại.",
+      "delete_h5p_warning": "Đã gỡ khỏi danh sách, nhưng nội dung gốc có thể vẫn còn trên máy chủ."
+    },
+    "publish": {
+      "badge_draft": "Nháp",
+      "badge_published": "Đã công bố",
+      "publish_btn": "Công bố",
+      "unpublish_btn": "Chuyển về nháp",
+      "content_published": "Đã công bố bài giảng.",
+      "content_unpublished": "Đã chuyển bài giảng về nháp.",
+      "toggle_failed": "Cập nhật trạng thái xuất bản thất bại."
+    },
+    "docs": {
+      "section_title": "Tài liệu",
+      "add": "+ Thêm",
+      "view": "Xem/Tải",
+      "loading": "Đang tải danh sách tài liệu…",
+      "empty": "Chưa có tài liệu nào.",
+      "delete_title": "Xóa tài liệu",
+      "delete_message": "Bạn có chắc muốn xóa tài liệu \"{{name}}\"?",
+      "course_section_title": "Tài liệu khóa học",
+      "modal": {
+        "title": "Thêm học liệu",
+        "tab_interactive": "Tạo bài giảng tương tác",
+        "tab_doc": "Tải tài liệu số",
+        "interactive_hint": "Tạo bài giảng tương tác H5P (video tương tác, trình chiếu, câu hỏi…).",
+        "interactive_cta": "Chọn loại bài giảng"
+      },
+      "upload": {
+        "subtitle": "Chọn tải lên tài liệu cho khóa học",
+        "choose_prompt": "Kéo-thả hoặc bấm để chọn file",
+        "choose_file": "CHỌN FILE",
+        "upload_btn": "UPLOAD",
+        "uploading": "Đang tải lên…",
+        "no_file": "Chưa có file nào được chọn"
+      },
+      "toasts": {
+        "upload_success": "Đã tải lên {{count}} tài liệu.",
+        "delete_success": "Đã xóa tài liệu.",
+        "delete_failed": "Xóa tài liệu thất bại."
+      }
+    },
+    "progress": {
+      "summary": "Hoàn thành {{completed}}/{{total}} bài ({{percent}}%)",
+      "completed_badge": "Đã hoàn thành",
+      "mark_btn": "Hoàn thành",
+      "unmark_btn": "Học lại",
+      "marked": "Đã đánh dấu hoàn thành bài học.",
+      "unmarked": "Đã bỏ đánh dấu hoàn thành.",
+      "toggle_failed": "Cập nhật tiến độ thất bại. Vui lòng thử lại."
+    }
+  },
+  "hoc_tap": {
+    "page_title": "Học liệu lớp học phần",
+    "toc": "Nội dung khóa học",
+    "states": {
+      "loading": "Đang tải học liệu...",
+      "resolving": "Đang mở học liệu lớp..."
+    },
+    "errors": {
+      "missing_course": "Thiếu mã lớp học phần.",
+      "resolve_failed": "Không mở được học liệu của lớp. Vui lòng thử lại.",
+      "load_failed": "Tải nội dung học thất bại."
+    },
+    "actions": {
+      "retry": "Thử lại",
+      "back": "Quay lại"
+    },
+    "structure": {
+      "empty": "Lớp chưa có nội dung học được công bố.",
+      "empty_lessons": "Chương này chưa có bài học công bố."
+    },
+    "content": {
+      "select_lesson_prompt": "Chọn một bài học bên trái để bắt đầu.",
+      "lesson_contents": "Bài giảng",
+      "empty_section": "Bài học này chưa có bài giảng được công bố.",
+      "play": "Xem"
+    },
+    "progress": {
+      "summary": "Hoàn thành {{completed}}/{{total}} bài ({{percent}}%)",
+      "completed_badge": "Đã hoàn thành",
+      "mark_btn": "Đã hoàn thành bài học",
+      "unmark_btn": "Bỏ đánh dấu",
+      "marked": "Đã đánh dấu hoàn thành bài học.",
+      "unmarked": "Đã bỏ đánh dấu hoàn thành.",
+      "toggle_failed": "Cập nhật tiến độ thất bại. Vui lòng thử lại."
+    },
+    "class_progress": {
+      "tab_title": "Tiến độ học",
+      "title": "Tiến độ học của lớp",
+      "subtitle": "Số bài hoàn thành / tổng số bài đã công bố theo từng sinh viên.",
+      "col_index": "#",
+      "col_student": "Sinh viên",
+      "col_completed": "Đã hoàn thành",
+      "col_percent": "Tỷ lệ",
+      "loading": "Đang tải tiến độ...",
+      "empty": "Lớp chưa có sinh viên ghi danh.",
+      "error": "Không tải được tiến độ lớp. Vui lòng thử lại.",
+      "retry": "Thử lại",
+      "be_todo": "Chưa có API tổng hợp tiến độ theo lớp cho giảng viên. Bảng dưới chỉ liệt kê sinh viên ghi danh; cột tiến độ chờ backend bổ sung endpoint trả tiến độ theo từng sinh viên (vd: GET /gd/v3/course_sections/{section_id}/progress)."
+    }
+  },
+  "super_admin_page": {
+    "title": "Quản lý Hệ thống SaaS",
+    "subtitle": "{{count}} trường (tenant)",
+    "loading": "Đang tải danh sách trường...",
+    "search_placeholder": "Tìm theo tên hoặc mã trường...",
+    "count": "{{count}} trường",
+    "columns": {
+      "stt": "STT",
+      "name": "Tên trường",
+      "code": "Mã",
+      "status": "Trạng thái",
+      "subscription_plan": "Gói thuê bao",
+      "max_users": "Số user tối đa",
+      "trial_ends_at": "Hạn dùng thử",
+      "created_at": "Ngày tạo",
+      "actions": "Thao tác"
+    },
+    "status": {
+      "active": "Đang hoạt động",
+      "trial": "Dùng thử",
+      "suspended": "Tạm khoá"
+    },
+    "buttons": {
+      "add_new": "Thêm trường",
+      "retry": "Thử lại"
+    },
+    "empty": {
+      "no_items": "Chưa có trường nào"
+    },
+    "error": {
+      "load_failed": "Tải danh sách trường thất bại"
+    },
+    "toast": {
+      "create_success": "Tạo trường thành công",
+      "update_success": "Cập nhật trường thành công",
+      "save_error": "Lưu trường thất bại"
+    },
+    "form": {
+      "add_title": "Thêm trường",
+      "edit_title": "Cập nhật trường",
+      "save": "Lưu",
+      "saving": "Đang lưu...",
+      "cancel": "Huỷ",
+      "name": {
+        "label": "Tên trường",
+        "placeholder": "Nhập tên trường",
+        "required": "Vui lòng nhập tên trường"
+      },
+      "code": {
+        "label": "Mã trường",
+        "placeholder": "Nhập mã trường",
+        "required": "Vui lòng nhập mã trường"
+      },
+      "status": {
+        "label": "Trạng thái",
+        "placeholder": "Chọn trạng thái",
+        "required": "Vui lòng chọn trạng thái"
+      },
+      "subscription_plan": {
+        "label": "Gói thuê bao",
+        "placeholder": "VD: free, standard, premium"
+      },
+      "max_users": {
+        "label": "Số user tối đa",
+        "placeholder": "Nhập số user tối đa",
+        "invalid": "Số user phải là số không âm"
+      },
+      "trial_ends_at": {
+        "label": "Hạn dùng thử",
+        "placeholder": "Chọn ngày"
+      },
+      "is_active": {
+        "label": "Kích hoạt",
+        "active": "Đang kích hoạt",
+        "inactive": "Vô hiệu hoá"
+      }
+    }
+  }
+}

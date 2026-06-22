@@ -1,0 +1,26 @@
+{
+  "errors": {
+    "generic": "An error occurred",
+    "token_expired_exception": "Your session has expired, please log in again",
+    "invalid_credential_exception": "Invalid username or password",
+    "required_change_password_exception": "Please change your password before continuing",
+    "access_denied_exception": "You do not have permission to perform this action",
+    "resource_forbidden_exception": "You do not have access to this resource",
+    "invalid_parameter_exception": "Invalid input data",
+    "request_not_found_exception": "Request not found",
+    "user_not_found_exception": "User not found",
+    "client_not_found_exception": "Client not found",
+    "image_not_found_exception": "Image not found",
+    "file_not_found_exception": "File not found",
+    "access_key_not_found_exception": "Access key not found",
+    "image_too_large_exception": "Image is too large, please choose a smaller image",
+    "file_too_large_exception": "File is too large, please choose a smaller file",
+    "invalid_image_format_exception": "Unsupported image format",
+    "invalid_file_format_exception": "Unsupported file format",
+    "exam_submitted_exception": "Exam has already been submitted",
+    "exam_rule_violated_exception": "Exam rules have been violated",
+    "exam_rule_open_from_exception": "Exam is not open yet",
+    "request_timeout_exception": "Request timed out, please try again",
+    "internal_server_error": "A server error occurred, please try again later"
+  }
+}

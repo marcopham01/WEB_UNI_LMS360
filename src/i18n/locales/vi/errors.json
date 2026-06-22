@@ -1,0 +1,26 @@
+{
+  "errors": {
+    "generic": "Có lỗi xảy ra",
+    "token_expired_exception": "Phiên đăng nhập đã hết hạn, vui lòng đăng nhập lại",
+    "invalid_credential_exception": "Tên đăng nhập hoặc mật khẩu không đúng",
+    "required_change_password_exception": "Vui lòng đổi mật khẩu trước khi tiếp tục",
+    "access_denied_exception": "Bạn không có quyền thực hiện thao tác này",
+    "resource_forbidden_exception": "Bạn không có quyền truy cập tài nguyên này",
+    "invalid_parameter_exception": "Dữ liệu đầu vào không hợp lệ",
+    "request_not_found_exception": "Yêu cầu không tồn tại",
+    "user_not_found_exception": "Người dùng không tồn tại",
+    "client_not_found_exception": "Khách hàng không tồn tại",
+    "image_not_found_exception": "Ảnh không tồn tại",
+    "file_not_found_exception": "Tệp không tồn tại",
+    "access_key_not_found_exception": "Khóa truy cập không tồn tại",
+    "image_too_large_exception": "Ảnh quá lớn, vui lòng chọn ảnh nhỏ hơn",
+    "file_too_large_exception": "Tệp quá lớn, vui lòng chọn tệp nhỏ hơn",
+    "invalid_image_format_exception": "Định dạng ảnh không được hỗ trợ",
+    "invalid_file_format_exception": "Định dạng tệp không được hỗ trợ",
+    "exam_submitted_exception": "Bài thi đã được nộp",
+    "exam_rule_violated_exception": "Vi phạm quy định của bài thi",
+    "exam_rule_open_from_exception": "Bài thi chưa được mở",
+    "request_timeout_exception": "Yêu cầu quá thời gian, vui lòng thử lại",
+    "internal_server_error": "Lỗi hệ thống, vui lòng thử lại sau"
+  }
+}

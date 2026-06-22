@@ -1,0 +1,285 @@
+name: CD - Devlocal Branch (Test Deployment)
+
+on:
+  push:
+    branches: [devlocal]
+  workflow_dispatch:
+    inputs:
+      debug_mode:
+        description: "Enable extended debugging"
+        required: false
+        default: false
+        type: boolean
+
+# Only one deployment at a time
+concurrency:
+  group: uat-deployment
+  cancel-in-progress: false
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+          run_install: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: ".nvmrc" # ví dụ 20.9.0
+          check-latest: true
+          cache: "pnpm"
+          cache-dependency-path: "pnpm-lock.yaml"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build application for production
+        run: pnpm build --mode uat
+        env:
+          NODE_OPTIONS: "--max-old-space-size=4096"
+
+      - name: Verify build output
+        run: |
+          echo "Verifying production build..."
+          if [ -d "build" ] && [ "$(find build -type f | wc -l)" -gt 0 ]; then
+            echo "Build successful - $(find build -type f | wc -l) files generated"
+            echo "Build size: $(du -sh build | cut -f1)"
+            if [ -f "build/index.html" ]; then
+              echo "index.html found"
+            else
+              echo "index.html missing"
+              exit 1
+            fi
+          else
+            echo "Build failed - no output files found"
+            exit 1
+          fi
+
+      - name: Setup deployment variables
+        id: setup
+        run: |
+          DEPLOY_BASE="${{ secrets.TEST_DEPLOY_PATH }}"
+          STAGING_DIR="$DEPLOY_BASE/../releases-staging"
+          BACKUP_DIR="$DEPLOY_BASE/../releases-backup"
+          RELEASE_TIMESTAMP=$(date '+%Y%m%d_%H%M%S')
+
+          echo "deploy_base=$DEPLOY_BASE" >> $GITHUB_OUTPUT
+          echo "staging_dir=$STAGING_DIR" >> $GITHUB_OUTPUT
+          echo "backup_dir=$BACKUP_DIR" >> $GITHUB_OUTPUT
+          echo "release_timestamp=$RELEASE_TIMESTAMP" >> $GITHUB_OUTPUT
+
+          echo "Production Deployment Summary"
+          echo "-----------------------------------------------"
+          echo "Commit: ${{ github.sha }}"
+          echo "Fresh build from current commit (no cache)"
+          echo "Build files: $(find build -type f | wc -l)"
+          echo "Build size: $(du -sh build | cut -f1)"
+          echo "Deploy target: $DEPLOY_BASE"
+
+      - name: Setup SSH agent
+        uses: webfactory/ssh-agent@v0.5.4
+        with:
+          ssh-private-key: ${{ secrets.TEST_SSH_PRIVATE_KEY }}
+
+      - name: Staging-Backup Deploy
+        id: deploy
+        run: |
+          set -e
+          DEPLOY_BASE="${{ steps.setup.outputs.deploy_base }}"
+          STAGING_DIR="${{ steps.setup.outputs.staging_dir }}"
+          BACKUP_DIR="${{ steps.setup.outputs.backup_dir }}"
+
+          echo "Step 1: Cleanup and prepare on remote..."
+          ssh -o StrictHostKeyChecking=no ${{ secrets.TEST_SSH_USER }}@${{ secrets.TEST_SSH_DEPLOY_HOST }} "
+            PARENT_DIR=\$(dirname '$DEPLOY_BASE')
+
+            rm -rf '$STAGING_DIR' '$BACKUP_DIR'
+            find '\$PARENT_DIR' -name 'releases-backup*' -type d -exec rm -rf {} + 2>/dev/null || true
+            find '\$PARENT_DIR' -name 'releases-staging*' -type d -exec rm -rf {} + 2>/dev/null || true
+            find '\$PARENT_DIR' -name 'releases[0-9]*' -type d -exec rm -rf {} + 2>/dev/null || true
+
+            find '\$PARENT_DIR' -name '*.tmp' -type f -delete 2>/dev/null || true
+            find '\$PARENT_DIR' -name '.DS_Store' -type f -delete 2>/dev/null || true
+            find '\$PARENT_DIR' -name 'node_modules' -type d -exec rm -rf {} + 2>/dev/null || true
+
+            if [ -d '$DEPLOY_BASE' ] && [ ! -z \"\$(ls -A '$DEPLOY_BASE' 2>/dev/null)\" ]; then
+              CURRENT_SIZE=\$(du -sm '$DEPLOY_BASE' | cut -f1)
+              if [ \$CURRENT_SIZE -lt 500 ]; then
+                cp -r '$DEPLOY_BASE' '$BACKUP_DIR'
+                echo \"Current deployment backed up (\${CURRENT_SIZE}MB)\"
+              else
+                echo \"WARNING: Skipping backup - current deployment too large (\${CURRENT_SIZE}MB)\"
+                mkdir -p '$BACKUP_DIR'
+                echo 'oversized_deployment_skipped' > '$BACKUP_DIR/.deployment_marker'
+              fi
+            else
+              mkdir -p '$BACKUP_DIR'
+              echo 'empty_deployment' > '$BACKUP_DIR/.deployment_marker'
+            fi
+
+            mkdir -p '$STAGING_DIR'
+            echo 'Cleanup completed, staging prepared'
+          "
+
+          echo "Step 2: Deploy to staging (dry-run preview)"
+          rsync -avz --dry-run -e "ssh -o StrictHostKeyChecking=no" build/ ${{ secrets.TEST_SSH_USER }}@${{ secrets.TEST_SSH_DEPLOY_HOST }}:$STAGING_DIR/ | head -20
+
+          echo "Step 2: Deploy to staging (actual)"
+          rsync -avz --compress --stats --delete --exclude="*.map" -e "ssh -o StrictHostKeyChecking=no" build/ ${{ secrets.TEST_SSH_USER }}@${{ secrets.TEST_SSH_DEPLOY_HOST }}:$STAGING_DIR/
+
+          echo "Step 3: Validate staging"
+          ssh -o StrictHostKeyChecking=no ${{ secrets.TEST_SSH_USER }}@${{ secrets.TEST_SSH_DEPLOY_HOST }} "
+            cd '$STAGING_DIR' && [ -f index.html ] && echo 'Files validated'
+            FILE_COUNT=\$(find . -type f | wc -l)
+            STAGING_SIZE=\$(du -sm . | cut -f1)
+
+            if [ \$FILE_COUNT -lt 1 ]; then
+              echo 'ERROR: Staging empty!'
+              exit 1
+            fi
+
+            if [ \$STAGING_SIZE -gt 200 ]; then
+              echo 'WARNING: Staging unusually large (\${STAGING_SIZE}MB)'
+              echo 'Top 10 largest files:'
+              find . -type f -exec du -h {} + | sort -rh | head -10
+            fi
+
+            echo \"Staging ready (\$FILE_COUNT files, \${STAGING_SIZE}MB)\"
+          "
+
+      - name: Apply staging to production
+        id: apply_staging
+        run: |
+          STAGING_DIR="${{ steps.setup.outputs.staging_dir }}"
+          DEPLOY_BASE="${{ steps.setup.outputs.deploy_base }}"
+
+          echo "Step 4: Apply to production"
+          ssh -o StrictHostKeyChecking=no ${{ secrets.TEST_SSH_USER }}@${{ secrets.TEST_SSH_DEPLOY_HOST }} "
+            if [ ! -d '$STAGING_DIR' ] || [ \$(find '$STAGING_DIR' -type f | wc -l) -lt 1 ]; then
+              echo 'ERROR: Invalid staging!'
+              exit 1
+            fi
+
+            if [ -d '$DEPLOY_BASE' ]; then
+              find '$DEPLOY_BASE' -mindepth 1 -maxdepth 1 -exec rm -rf {} +
+            fi
+
+            mkdir -p '$DEPLOY_BASE'
+            cp -r '$STAGING_DIR'/. '$DEPLOY_BASE'/ 
+
+            find '$DEPLOY_BASE' -name '*.map' -type f -delete 2>/dev/null || true
+
+            chown -R www-data:www-data '$DEPLOY_BASE' 2>/dev/null || true
+            chmod -R 755 '$DEPLOY_BASE'
+            echo 'Production updated and cleaned'
+          "
+
+      # Health check step intentionally skipped per request
+
+      - name: Rollback on failure
+        if: failure() && steps.apply_staging.conclusion == 'success'
+        run: |
+          echo "Rolling back..."
+          BACKUP_DIR="${{ steps.setup.outputs.backup_dir }}"
+          DEPLOY_BASE="${{ steps.setup.outputs.deploy_base }}"
+
+          ssh -o StrictHostKeyChecking=no ${{ secrets.TEST_SSH_USER }}@${{ secrets.TEST_SSH_DEPLOY_HOST }} "
+            if [ -d '$BACKUP_DIR' ]; then
+              rm -rf $DEPLOY_BASE.failed
+              mv $DEPLOY_BASE $DEPLOY_BASE.failed 2:/dev/null || true
+
+              if [ -f '$BACKUP_DIR/.deployment_marker' ]; then
+                mkdir -p $DEPLOY_BASE
+                echo '<h1>Service Temporarily Unavailable</h1>' > $DEPLOY_BASE/index.html
+              else
+                mkdir -p $DEPLOY_BASE
+                cp -r $BACKUP_DIR/. $DEPLOY_BASE/
+              fi
+
+              chown -R www-data:www-data $DEPLOY_BASE 2>/dev/null || true
+              chmod -R 755 $DEPLOY_BASE
+              echo 'Rollback completed'
+            else
+              mkdir -p $DEPLOY_BASE
+              echo '<h1>Deployment Failed</h1>' > $DEPLOY_BASE/index.html
+              chown -R www-data:www-data $DEPLOY_BASE 2>/dev/null || true
+              chmod -R 755 $DEPLOY_BASE
+              echo 'Fallback created'
+            fi
+          "
+
+          sleep 10
+          if curl -f -s --max-time 30 "${{ secrets.TEST_DOMAIN_URL }}" > /dev/null; then
+            echo "Rollback verified"
+          else
+            echo "Rollback completed but verification failed"
+          fi
+
+      - name: Final cleanup
+        if: success()
+        run: |
+          echo "Final cleanup after successful deployment..."
+          STAGING_DIR="${{ steps.setup.outputs.staging_dir }}"
+          BACKUP_DIR="${{ steps.setup.outputs.backup_dir }}"
+
+          ssh -o StrictHostKeyChecking=no ${{ secrets.TEST_SSH_USER }}@${{ secrets.TEST_SSH_DEPLOY_HOST }} "
+            rm -rf '$STAGING_DIR'
+            PARENT_DIR=\$(dirname '$BACKUP_DIR')
+            find '\$PARENT_DIR' -name 'releases-backup*' -type d -mtime +1 -exec rm -rf {} + 2>/dev/null || true
+            echo 'Final cleanup completed'
+          "
+
+      - name: Deployment notification
+        if: always()
+        run: |
+          if [ "${{ job.status }}" == "success" ]; then
+            echo "Deployment successful"
+            echo "Site: ${{ secrets.TEST_DOMAIN_URL }}"
+            echo "Release: ${{ steps.setup.outputs.release_timestamp }}"
+            echo "Commit: ${{ github.sha }}"
+            echo "Fresh build - latest code"
+            echo "Temporary directories cleaned up"
+          else
+            echo "Deployment failed"
+            echo "Check logs for details"
+            echo "Commit: ${{ github.sha }}"
+          fi
+
+      - name: Debug cache key analysis
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.debug_mode == 'true'
+        run: |
+          echo "Extended Cache Key Analysis"
+          echo "-----------------------------------------------"
+          echo ""
+          echo "Commit Analysis:"
+          echo "  Current HEAD: ${{ github.sha }}"
+          echo "  Target SHA: ${{ github.sha }}"
+          echo "  Is merge: false"
+
+          echo "Cache Key Analysis:"
+          FILES_HASH="${{ hashFiles('.env.uat', 'package.json', 'pnpm-lock.yaml') }}"
+          echo "  Files hash: $FILES_HASH"
+          echo "  Primary key: build-${{ github.sha }}-$FILES_HASH"
+          echo ""
+
+          echo "Recent Commits Cache Keys:"
+          for i in {0..5}; do
+            COMMIT=$(git rev-parse HEAD~$i 2>/dev/null || echo "")
+            if [ -n "$COMMIT" ]; then
+              echo "  HEAD~$i: build-$COMMIT-$FILES_HASH"
+            fi
+          done
+          echo ""
+
+          echo "Cache Restore Status:"
+          echo "  Restored: false"
+          echo "  Source: fresh build"
+          echo "  Files: $(find build -type f | wc -l)"

@@ -1,0 +1,3451 @@
+{
+  "nav": {
+    "dashboards": {
+      "dashboards": "Dashboards",
+      "home": "Home",
+      "organization": "Organization"
+    },
+    "academic_ops": {
+      "academic_ops": "Academic Operations",
+      "credit_transfers": "Credit Transfers",
+      "grade_appeals": "Grade Appeals",
+      "conduct_scores": "Conduct Scores",
+      "program_history": "Program Transfer History",
+      "grade_scales": "Grade Scales",
+      "transcript": "Transcript & GPA",
+      "academic_warnings": "Academic Warnings",
+      "graduation": "Graduation Review",
+      "group_curriculum": "Curriculum",
+      "group_operations": "Training Organization",
+      "group_grades": "Grades & Academic Standing",
+      "group_graduation": "Graduation & Student Affairs",
+      "courses": "Courses",
+      "subjects": "Subjects",
+      "program_subjects": "Program Framework",
+      "elective_groups": "Elective Groups",
+      "prerequisites": "Prerequisites",
+      "equivalences": "Course Equivalences",
+      "academic_years": "Academic Years",
+      "semesters": "Semesters",
+      "course_sections": "Course Sections",
+      "enrollments": "Course Enrollments",
+      "score_components": "Score Components",
+      "grade_entry": "Grade Entry",
+      "group_planning": "Planning & Scheduling",
+      "group_grading": "Grade Management",
+      "group_standing": "Academic Standing & Progress",
+      "group_student_affairs": "Student Affairs"
+    },
+    "organization": {
+      "faculties": "Faculty Management",
+      "subjects": "Department Management",
+      "branches": "Major Management",
+      "programs": "Program Management",
+      "subjects_detail": "Subject Detail Management"
+    },
+    "management_user": {
+      "user": "Management User",
+      "account": "Management Account",
+      "teacher": "Management Teacher",
+      "student": "Management Student"
+    },
+    "train_ops": {
+      "train_ops": "Train Ops",
+      "nominal_class": "Nominal Class"
+    },
+    "classsection_course": {
+      "classsection_course": "Classsection/Course",
+      "my_courses": "My Courses Created"
+    },
+    "settings": {
+      "settings": "Settings",
+      "general": "General",
+      "appearance": "Appearance"
+    },
+    "search": {
+      "placeholder": "Search pages, features...",
+      "no_results": "No results found"
+    },
+    "super_admin": {
+      "title": "SaaS System Management"
+    }
+  },
+  "common": {
+    "create": "Create",
+    "creating": "Creating",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "active": "Active",
+    "inactive": "Inactive",
+    "male": "Male",
+    "female": "Female",
+    "other": "Other",
+    "working": "Working",
+    "not_working": "Not working",
+    "formal": "Formal",
+    "informal": "Informal",
+    "regular": "Regular",
+    "advanced": "Advanced",
+    "high_quality": "High Quality",
+    "credit": "Credit",
+    "course": "Course",
+    "account_granted": "Account Granted",
+    "account_not_granted": "Account Not Granted",
+    "studying": "Studying",
+    "graduated": "Graduated",
+    "suspended": "Suspended",
+    "dropped": "Dropped Out",
+    "view": "View",
+    "university": "University",
+    "college": "College",
+    "graduate": "Graduate",
+    "fulltime": "Full-time",
+    "parttime": "Part-time",
+    "blended": "Blended",
+    "transfer": "Transfer",
+    "all": "All",
+    "saving": "Saving",
+    "save": "Save",
+    "edit": "Edit",
+    "back": "Back",
+    "results": "Results",
+    "no_data": "No data",
+    "loading": "Loading...",
+    "add": "Add",
+    "selected_rows": {
+      "selected_count": "{{count}} rows selected",
+      "in_total": "of {{total}} total",
+      "delete": "Delete selected",
+      "delete_selected": "Delete selected",
+      "confirm": {
+        "title": "Delete selected items",
+        "message": "Are you sure you want to delete {{count}} selected items?",
+        "confirm": "Delete",
+        "success_title": "Deleted successfully",
+        "error_title": "Delete failed"
+      },
+      "cancel": "Cancel"
+    }
+  },
+  "auth": {
+    "login": "Login",
+    "welcome_back": "Welcome back",
+    "please_sign_in": "Please sign in to continue",
+    "username": "Username",
+    "password": "Password",
+    "login_failed": "Login failed.",
+    "invalid_response": "Invalid login response",
+    "or": "OR",
+    "google_login_failed": "Google login failed.",
+    "change_password_title": "Change password",
+    "change_password_subtitle": "Your account must change its password before continuing",
+    "new_password": "New password",
+    "confirm_new_password": "Confirm new password",
+    "password_required": "Please enter a password",
+    "password_rule": "Password must be at least 8 characters and include an uppercase letter, a lowercase letter and a digit.",
+    "password_not_match": "Passwords do not match",
+    "change_password_submit": "Change password",
+    "change_password_success": "Password changed successfully",
+    "change_password_failed": "Failed to change password.",
+    "back_to_login": "Back to login"
+  },
+  "profile": {
+    "profile": "Profile",
+    "settings": "Profile settings",
+    "settings_desc": "Your profile settings",
+    "logout": "Logout",
+    "roles": {
+      "Student": "Student",
+      "Teacher": "Teacher",
+      "School": "School",
+      "Admin": "Admin",
+      "Approver": "Approver",
+      "Uploader": "Uploader"
+    }
+  },
+  "settings_page": {
+    "general": {
+      "title": "General",
+      "subtitle": "Update account information",
+      "avatar": "Avatar",
+      "username": "Username",
+      "full_name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "cancel": "Cancel",
+      "save": "Save"
+    },
+    "theme": {
+      "title": "Theme",
+      "subtitle": "Change the theme of the application"
+    }
+  },
+  "faculties_page": {
+    "title": "Faculty Management",
+    "subtitle": {
+      "empty_all": "No faculties in the system",
+      "no_match": "No matching faculties found ({{count}} available)",
+      "list_summary": "List of faculties ({{faculties}} faculties, {{lecturers}} lecturers)"
+    },
+    "search_placeholder": "Search by faculty name",
+    "status_placeholder": "Select status",
+    "status": {
+      "all": "All",
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "buttons": {
+      "add_new": "Add new faculty",
+      "add_from_file": "Add from file",
+      "download_template": "Download template",
+      "template": "Template",
+      "export_excel": "Export Excel",
+      "export_pdf": "Export PDF",
+      "retry": "Retry",
+      "add_first": "Add the first faculty"
+    },
+    "loading": "Loading data...",
+    "error": {
+      "load_failed": "An error occurred while loading data"
+    },
+    "empty": {
+      "title": "No faculties",
+      "filter_no_results": "No faculties match the current filters",
+      "no_items": "No faculties have been created yet"
+    },
+    "columns": {
+      "stt": "No.",
+      "code": "Faculty code",
+      "title": "Faculty name",
+      "status": "Status",
+      "description": "Description",
+      "note": "Note",
+      "office_location": "Office location",
+      "major_related": "Major Related",
+      "subject_related": "Subject Related",
+      "established_date": "Created at",
+      "updated_at": "Updated at",
+      "detail": "Detail",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "selected_rows": {
+      "selected_count": "Selected {{count}}",
+      "in_total": "in {{total}} faculties",
+      "delete": "Delete",
+      "confirm": {
+        "bulk_delete": {
+          "pending": {
+            "title": "Confirm bulk delete",
+            "description": "Are you sure you want to delete {{count}} selected faculties? This action cannot be undone.",
+            "action": "Delete {{count}} faculties"
+          },
+          "success": {
+            "title": "Faculties deleted successfully",
+            "action": "Done"
+          },
+          "error": {
+            "title": "Failed to delete faculties",
+            "description": "An error occurred while deleting {{count}} faculties. Please check your network and try again.",
+            "action": "Retry"
+          }
+        },
+        "cancel": "Cancel"
+      }
+    },
+    "actions": {
+      "view": "View",
+      "edit_title": "Edit",
+      "delete_title": "Delete"
+    },
+    "description_empty": "No description",
+    "delete_confirm": {
+      "single": {
+        "pending": {
+          "title": "Confirm delete",
+          "description": "Are you sure you want to delete this faculty? This action cannot be undone.",
+          "action": "Delete faculty"
+        },
+        "success": {
+          "title": "Faculty deleted successfully",
+          "description": "The faculty has been removed from the system.",
+          "action": "Done"
+        },
+        "error": {
+          "title": "Failed to delete faculty",
+          "description": "An error occurred while deleting. Please check your network and try again.",
+          "action": "Retry"
+        },
+        "cancel": "Cancel"
+      }
+    },
+    "add_modal": {
+      "title": "Add New Faculty",
+      "cancel": "Cancel",
+      "submit": {
+        "uploading": "Uploading...",
+        "creating": "Creating...",
+        "create": "Add new faculty"
+      },
+      "form": {
+        "title": {
+          "label": "Faculty name",
+          "placeholder": "Enter faculty name",
+          "required": "Please enter faculty name"
+        },
+        "code": {
+          "label": "Faculty code",
+          "placeholder": "Enter faculty code",
+          "required": "Please enter faculty code"
+        },
+        "description": {
+          "label": "Faculty description",
+          "placeholder": "Enter faculty description"
+        },
+        "status": {
+          "label": "Status",
+          "placeholder": "Select status",
+          "active": "Active",
+          "inactive": "Inactive"
+        },
+        "dean": {
+          "label": "Dean",
+          "placeholder": "Select dean"
+        },
+        "established_date": {
+          "label": "Established date",
+          "placeholder": "DD-MM-YYYY"
+        },
+        "phone": {
+          "label": "Faculty phone",
+          "placeholder": "Enter faculty phone"
+        },
+        "email": {
+          "label": "Faculty email",
+          "placeholder": "Enter faculty email"
+        },
+        "office_location": {
+          "label": "Faculty address",
+          "placeholder": "Enter faculty office address"
+        },
+        "major_related": {
+          "label": "Major Related",
+          "placeholder": "Enter major related"
+        },
+        "subject_related": {
+          "label": "Subject Related",
+          "placeholder": "Enter subject related"
+        },
+        "note": {
+          "label": "Note",
+          "placeholder": "Add a note (optional)"
+        }
+      },
+      "upload": {
+        "section_title": "Faculty Logo",
+        "drop_or_click": "Drag & drop or Click to select",
+        "hint": "JPG, PNG up to 800x400, 2MB",
+        "file_name": "File name:",
+        "file_size": "Size:",
+        "file_type": "Type:",
+        "note": "💡 Note: The file will be uploaded to AWS S3 when clicking \"Add new faculty\""
+      },
+      "toast": {
+        "create_success": "Faculty created successfully!",
+        "create_error": "Unable to create faculty. Please try again!",
+        "presigned_busy": "System is busy. Please wait a moment.",
+        "system_busy": "System is busy. Please check again.",
+        "upload_failed": "File upload failed. Please try again.",
+        "type_invalid": "Only JPG and PNG are accepted",
+        "size_invalid": "File must not exceed 2MB",
+        "upload_failed_with_msg": "Upload failed: {{message}}"
+      }
+    },
+    "edit_modal": {
+      "title": "Edit Faculty",
+      "cancel": "Cancel",
+      "submit": {
+        "uploading": "Uploading...",
+        "updating": "Updating...",
+        "update": "Update faculty"
+      },
+      "form": {
+        "title": {
+          "label": "Faculty name",
+          "placeholder": "Enter faculty name",
+          "required": "Please enter faculty name"
+        },
+        "code": {
+          "label": "Faculty code",
+          "placeholder": "Enter faculty code",
+          "required": "Please enter faculty code"
+        },
+        "description": {
+          "label": "Faculty description",
+          "placeholder": "Enter faculty description"
+        },
+        "status": {
+          "label": "Status",
+          "placeholder": "Select status",
+          "active": "Active",
+          "inactive": "Inactive"
+        },
+        "dean": {
+          "label": "Dean",
+          "placeholder": "Select dean"
+        },
+        "established_date": {
+          "label": "Established date",
+          "placeholder": "DD-MM-YYYY"
+        },
+        "phone": {
+          "label": "Faculty phone",
+          "placeholder": "Enter faculty phone"
+        },
+        "email": {
+          "label": "Faculty email",
+          "placeholder": "Enter faculty email"
+        },
+        "office_location": {
+          "label": "Faculty address",
+          "placeholder": "Enter faculty office address"
+        },
+        "major_related": {
+          "label": "Major Related",
+          "placeholder": "Enter major related"
+        },
+        "subject_related": {
+          "label": "Subject Related",
+          "placeholder": "Enter subject related"
+        },
+        "note": {
+          "label": "Note",
+          "placeholder": "Add a note (optional)"
+        }
+      },
+      "toast": {
+        "update_success": "Faculty updated successfully!",
+        "update_error": "Unable to update faculty. Please try again!",
+        "upload_failed_with_msg": "Upload failed: {{message}}"
+      },
+      "upload_note": "💡 Note: The file will be uploaded to AWS S3 when clicking \"Update faculty\""
+    }
+  },
+  "majors_page": {
+    "title": "Major Management",
+    "subtitle": {
+      "empty_all": "No majors in the system",
+      "no_match": "No matching majors found ({{count}} available)",
+      "list_summary": "Showing {{majors}} majors"
+    },
+    "search_placeholder": "Search by major name",
+    "status_placeholder": "Select status",
+    "faculty_placeholder": "Select faculty",
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "faculty": {
+      "all": "All faculties"
+    },
+    "actions": {
+      "view": "View",
+      "edit_title": "Edit major",
+      "delete_title": "Delete major"
+    },
+    "confirm": {
+      "delete": {
+        "pending": {
+          "title": "Delete major?",
+          "description": "This action cannot be undone.",
+          "action": "Delete"
+        },
+        "success": {
+          "title": "Deleted successfully",
+          "action": "Close"
+        },
+        "error": {
+          "title": "Delete failed",
+          "description": "Please try again.",
+          "action": "Try again"
+        }
+      }
+    },
+    "buttons": {
+      "add_new": "Add new major",
+      "add_from_file": "Add from file",
+      "download_template": "Download template",
+      "export_excel": "Export Excel",
+      "export_pdf": "Export PDF",
+      "retry": "Retry",
+      "add_first": "Add the first major"
+    },
+    "loading": "Loading...",
+    "error": {
+      "load_failed": "Failed to load data"
+    },
+    "empty": {
+      "title": "No majors",
+      "filter_no_results": "No results match the current filters",
+      "no_items": "No majors have been created yet"
+    },
+    "columns": {
+      "stt": "No.",
+      "code": "Major code",
+      "title": "Major name",
+      "status": "Status",
+      "faculty": "Faculty",
+      "number_of_programs": "Number of programs",
+      "detail": "Detail",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "selected_rows": {
+      "selected_count": "Selected {{count}}",
+      "in_total": "of {{total}} majors",
+      "delete": "Delete",
+      "confirm": {
+        "title": "Confirm deletion",
+        "message": "Are you sure you want to delete {{count}} selected majors?",
+        "cancel": "Cancel",
+        "confirm": "Delete"
+      }
+    },
+    "toast": {
+      "delete_success": "Major deleted successfully",
+      "delete_error": "Failed to delete major",
+      "bulk_delete_success": "Selected majors deleted successfully",
+      "bulk_delete_error": "Failed to delete multiple majors",
+      "create_success": "Major created successfully",
+      "create_error": "Failed to create major",
+      "update_success": "Major updated successfully",
+      "update_error": "Failed to update major"
+    },
+    "form": {
+      "title": "Major name",
+      "code": "Major code",
+      "english_title": "English name",
+      "description": "Description",
+      "faculty": "Faculty",
+      "number_of_programs": "Number of programs",
+      "status": "Status",
+      "required": "This field is required",
+      "save": "Save",
+      "cancel": "Cancel",
+      "create": "Create",
+      "update": "Update"
+    },
+    "modal": {
+      "add_title": "Add new major",
+      "edit_title": "Edit major",
+      "exit_warning": "Are you sure you want to exit? Unsaved data will be lost."
+    }
+  },
+  "programs_page": {
+    "title": "Training Program Management",
+    "subtitle": {
+      "empty_all": "No training programs in the system",
+      "no_match": "No matching programs found ({{count}} available)",
+      "list_summary": "Displaying {{programs}} training programs"
+    },
+    "detail": {
+      "title": "Training Program Details",
+      "back_to_list": "Back to training programs list"
+    },
+    "tabs": {
+      "overview": "Overview",
+      "curriculum": "Curriculum",
+      "curriculum_content": "Training program curriculum information will be displayed here",
+      "subjects": "Subjects",
+      "subjects_content": "List of subjects in this training program",
+      "students": "Students",
+      "students_content": "List of students enrolled in this program"
+    },
+    "years": "years",
+    "no_data": "No information available",
+    "search_placeholder": "Search by program name or code",
+    "status_placeholder": "Select status",
+    "major_placeholder": "Select major",
+    "faculty_placeholder": "All faculties",
+    "filters": {
+      "status": "All statuses",
+      "faculty": "All faculties",
+      "major": "All majors",
+      "program_type": "All program types",
+      "level": "All levels",
+      "education_system": "All education systems",
+      "delivery_type": "All delivery modes",
+      "degree_type": "All degrees",
+      "academic_year": "All academic years",
+      "training_structure": "All training structures",
+      "education_mode": "All education year coefficients"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "major": {
+      "all": "All majors"
+    },
+    "actions": {
+      "view": "View",
+      "edit_title": "Edit program",
+      "delete_title": "Delete program"
+    },
+    "confirm": {
+      "delete": {
+        "pending": {
+          "title": "Delete training program?",
+          "description": "This action cannot be undone.",
+          "action": "Delete"
+        },
+        "success": {
+          "title": "Deleted successfully",
+          "description": "Training program has been removed from the system.",
+          "action": "Close"
+        },
+        "error": {
+          "title": "Delete failed",
+          "description": "Please try again.",
+          "action": "Try again"
+        },
+        "cancel": "Cancel"
+      }
+    },
+    "buttons": {
+      "add_new": "Add new program",
+      "add_from_file": "Add from file",
+      "download_template": "Download template",
+      "export_excel": "Export Excel",
+      "export_pdf": "Export PDF",
+      "retry": "Retry",
+      "add_first": "Add first program"
+    },
+    "loading": "Loading...",
+    "error": {
+      "load_failed": "Failed to load data"
+    },
+    "empty": {
+      "title": "No training programs",
+      "filter_no_results": "No results match the current filters",
+      "no_items": "No training programs have been created",
+      "no_data": "No data"
+    },
+    "columns": {
+      "stt": "No.",
+      "program_id": "Program Code",
+      "program_name": "Program Name",
+      "faculty_name": "Khoa",
+      "major": "Major",
+      "training_structure": "Training structure",
+      "credits": "Credits required for graduation (If any)",
+      "credits_total": "Total Credits",
+      "duration": "Duration (years)",
+      "duration_years": "Duration (years)",
+      "level": "Level",
+      "program_type": "Program Type",
+      "degree_type": "Degree",
+      "education_system": "Education System",
+      "delivery_type": "Delivery Mode",
+      "status": "Status",
+      "detail": "Detail",
+      "edit": "Edit",
+      "delete": "Delete",
+      "updated_at": "Updated Date"
+    },
+    "selected_rows": {
+      "selected_count": "{{count}} selected",
+      "in_total": "out of {{total}} programs",
+      "delete": "Delete",
+      "confirm": {
+        "title": "Confirm delete",
+        "message": "Are you sure you want to delete {{count}} selected programs?",
+        "cancel": "Cancel",
+        "confirm": "Delete"
+      }
+    },
+    "toast": {
+      "delete_success": "Training program deleted successfully",
+      "delete_error": "Failed to delete training program",
+      "bulk_delete_success": "Selected training programs deleted successfully",
+      "bulk_delete_error": "Failed to delete multiple training programs",
+      "create_success": "Training program created successfully",
+      "create_error": "Failed to create training program",
+      "update_success": "Training program updated successfully",
+      "update_error": "Failed to update training program"
+    },
+    "form": {
+      "program_id": {
+        "label": "Program Code",
+        "placeholder": "Enter program code",
+        "required": "Program code is required"
+      },
+      "program_name": {
+        "label": "Program Name",
+        "placeholder": "Enter program name",
+        "required": "Program name is required"
+      },
+      "faculty": {
+        "label": "Faculty",
+        "placeholder": "Select faculty",
+        "required": "Please select a faculty"
+      },
+      "major": {
+        "label": "Major",
+        "placeholder": "Select major",
+        "required": "Please select a major"
+      },
+      "training_structure": {
+        "label": "Training Structure",
+        "placeholder": "Select training structure",
+        "module": "Module-based",
+        "credit": "Credit-based"
+      },
+      "credits_total": {
+        "label": "Credits required for graduation (If any)",
+        "placeholder": "Enter total credits"
+      },
+      "duration_years": {
+        "label": "Duration (years)",
+        "placeholder": "Enter duration",
+        "required": "Duration is required",
+        "min": "Duration must be greater than 0"
+      },
+      "level": {
+        "label": "Level",
+        "placeholder": "Select level",
+        "trung_cap": "Intermediate",
+        "cao_dang": "College",
+        "dai_hoc": "University",
+        "thac_si": "Master",
+        "tien_si": "PhD"
+      },
+      "degree_type": {
+        "label": "Degree Type",
+        "placeholder": "Select degree type",
+        "trung_cap": "Intermediate",
+        "cao_dang": "College",
+        "cu_nhan": "Bachelor",
+        "ky_su": "Engineer",
+        "thac_si": "Master",
+        "tien_si": "PhD"
+      },
+      "program_type": {
+        "label": "Program Type",
+        "placeholder": "Select program type",
+        "dai_tra": "Regular",
+        "chat_luong_cao": "High Quality",
+        "quoc_te": "International"
+      },
+      "education_system": {
+        "label": "Education System",
+        "placeholder": "Select education system",
+        "chinh_quy": "Regular",
+        "lien_thong": "Transfer",
+        "vua_hoc_vua_lam": "Part-time",
+        "tu_xa": "Distance",
+        "lien_ket_quoc_te": "International Partnership"
+      },
+      "delivery_type": {
+        "label": "Delivery Mode",
+        "placeholder": "Select delivery mode",
+        "tap_trung": "On-campus",
+        "truc_tuyen": "Online",
+        "ket_hop": "Hybrid",
+        "tu_xa": "Distance"
+      },
+      "education_mode": {
+        "2_nam": "2 years",
+        "3_nam": "3 years",
+        "4_nam": "4 years",
+        "5_nam": "5 years",
+        "6_nam": "6 years"
+      },
+      "description": {
+        "label": "Description",
+        "placeholder": "Enter program description"
+      },
+      "cancel": "Cancel",
+      "update": "Update"
+    },
+    "modal": {
+      "add_title": "Add New Training Program",
+      "edit_title": "Edit Training Program",
+      "toast": {
+        "create_success": "Training program created successfully",
+        "create_error": "Failed to create training program",
+        "update_success": "Training program updated successfully",
+        "update_error": "Failed to update training program"
+      }
+    },
+    "add_modal": {
+      "cancel": "Cancel",
+      "submit": {
+        "creating": "Creating...",
+        "create": "Add New Program"
+      },
+      "form": {
+        "program_id": {
+          "label": "Program Code",
+          "placeholder": "Enter program code",
+          "required": "Program code is required"
+        },
+        "program_name": {
+          "label": "Program Name",
+          "placeholder": "Enter program name",
+          "required": "Program name is required"
+        },
+        "faculty": {
+          "label": "Faculty",
+          "placeholder": "Select faculty",
+          "required": "Please select a faculty"
+        },
+        "major": {
+          "label": "Major",
+          "placeholder": "Select major",
+          "required": "Please select a major"
+        },
+        "training_structure": {
+          "label": "Training Structure",
+          "placeholder": "Select training structure",
+          "module": "Module-based",
+          "credit": "Credit-based"
+        },
+        "credits_total": {
+          "label": "Credits required for graduation (If any)",
+          "placeholder": "Enter total credits"
+        },
+        "duration_years": {
+          "label": "Duration (years)",
+          "placeholder": "Enter duration",
+          "required": "Duration is required",
+          "min": "Duration must be greater than 0"
+        },
+        "level": {
+          "label": "Level",
+          "placeholder": "Select level",
+          "trung_cap": "Intermediate",
+          "cao_dang": "College",
+          "dai_hoc": "University",
+          "thac_si": "Master's",
+          "tien_si": "Doctorate"
+        },
+        "degree_type": {
+          "label": "Degree Type",
+          "placeholder": "Select degree type",
+          "trung_cap": "Intermediate",
+          "cao_dang": "College",
+          "cu_nhan": "Bachelor",
+          "ky_su": "Engineer",
+          "thac_si": "Master's",
+          "tien_si": "Doctorate"
+        },
+        "program_type": {
+          "label": "Program Type",
+          "placeholder": "Select program type",
+          "dai_tra": "Regular",
+          "chat_luong_cao": "High Quality",
+          "quoc_te": "International"
+        },
+        "education_system": {
+          "label": "Education System",
+          "placeholder": "Select education system",
+          "chinh_quy": "Formal",
+          "lien_thong": "Transfer",
+          "vua_hoc_vua_lam": "Part-time",
+          "tu_xa": "Distance",
+          "lien_ket_quoc_te": "International Partnership"
+        },
+        "delivery_type": {
+          "label": "Delivery Type",
+          "placeholder": "Select delivery type",
+          "tap_trung": "On-campus",
+          "truc_tuyen": "Online",
+          "ket_hop": "Blended",
+          "tu_xa": "Distance"
+        },
+        "description": {
+          "label": "Description",
+          "placeholder": "Enter program description"
+        }
+      }
+    }
+  },
+  "faculty_detail": {
+    "loading": "Loading faculty information...",
+    "loading_data": "Loading...",
+    "not_found": "Faculty information not found.",
+    "back_to_list": "Back to faculty list",
+    "retry": "Try again",
+    "error": {
+      "label": "Error:",
+      "load_failed": "Unable to load faculty information"
+    },
+    "tabs": {
+      "overview": "Overview",
+      "majors": "Majors",
+      "majors_content": "List of faculty majors",
+      "programs": "Programs",
+      "programs_content": "Training programs",
+      "departments": "Departments",
+      "departments_content": "List of departments",
+      "subjects": "Subjects",
+      "subjects_content": "List of subjects",
+      "lecturers": "Lecturers",
+      "lecturers_content": "List of lecturers",
+      "students": "Students",
+      "students_content": "List of students"
+    },
+    "overview": {
+      "faculty_code": "Faculty Code:",
+      "status": "Status:",
+      "status_active": "Active",
+      "status_inactive": "Inactive",
+      "dean": "Dean:",
+      "established_date": "Established Date:",
+      "phone": "Faculty Phone:",
+      "email": "Faculty Email:",
+      "office_location": "Faculty Office:",
+      "major_related": "Major Related",
+      "subject_related": "Subject Related",
+      "created_date": "Created Date:",
+      "updated_date": "Updated Date:",
+      "note": "Note:",
+      "introduction": "Introduction",
+      "no_data": "None",
+      "no_info": "No information",
+      "no_description": "No description available for this faculty."
+    }
+  },
+  "departments_page": {
+    "title": "Department Management",
+    "subtitle": {
+      "empty_all": "No departments in the system",
+      "no_match": "No matching departments found ({{count}} available)",
+      "list_summary": "List of departments ({{departments}} departments)"
+    },
+    "search_placeholder": "Search by department name or code",
+    "status_placeholder": "Select status",
+    "status": {
+      "all": "All",
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "faculty": {
+      "all": "All faculties"
+    },
+    "actions": {
+      "view": "View",
+      "edit_title": "Edit department",
+      "delete_title": "Delete department"
+    },
+    "confirm": {
+      "delete": {
+        "pending": {
+          "title": "Delete department?",
+          "description": "This action cannot be undone.",
+          "action": "Delete"
+        },
+        "success": {
+          "title": "Deleted successfully",
+          "description": "Department has been removed from the system.",
+          "action": "Close"
+        },
+        "error": {
+          "title": "Delete failed",
+          "description": "Please try again.",
+          "action": "Try again"
+        },
+        "cancel": "Cancel"
+      }
+    },
+    "add_modal": {
+      "cancel": "Cancel",
+      "submit": {
+        "creating": "Creating...",
+        "create": "Add New Department"
+      },
+      "form": {
+        "code": {
+          "label": "Department Code",
+          "placeholder": "Enter department code",
+          "required": "Department code is required"
+        },
+        "title": {
+          "label": "Department Name",
+          "placeholder": "Enter department name",
+          "required": "Department name is required"
+        },
+        "head": {
+          "label": "Head of Department",
+          "placeholder": "Select head of department"
+        },
+        "faculty": {
+          "label": "Faculty",
+          "placeholder": "Select faculty",
+          "required": "Please select a faculty"
+        },
+        "status": {
+          "label": "Status",
+          "placeholder": "Select status",
+          "active": "Active",
+          "inactive": "Inactive"
+        },
+        "description": {
+          "label": "Description",
+          "placeholder": "Enter department description"
+        },
+        "note": {
+          "label": "Note",
+          "placeholder": "Add note (if any)"
+        }
+      }
+    },
+    "buttons": {
+      "add_new": "Add new department",
+      "add_from_file": "Add from file",
+      "download_template": "Download template",
+      "export_excel": "Export Excel",
+      "export_pdf": "Export PDF",
+      "retry": "Retry",
+      "add_first": "Add the first department"
+    },
+    "toast": {
+      "delete_success": "Department deleted successfully",
+      "delete_error": "Failed to delete department",
+      "bulk_delete_success": "Selected departments deleted successfully",
+      "bulk_delete_error": "Failed to delete multiple departments",
+      "create_success": "Department created successfully",
+      "create_error": "Failed to create department",
+      "update_success": "Department updated successfully",
+      "update_error": "Failed to update department"
+    },
+    "form": {
+      "title": "Department name",
+      "code": "Department code",
+      "description": "Description",
+      "note": "Note",
+      "faculty": "Faculty",
+      "head": "Head of department",
+      "status": "Status",
+      "required": "This field is required",
+      "save": "Save",
+      "cancel": "Cancel",
+      "create": "Create",
+      "update": "Update"
+    },
+    "modal": {
+      "add_title": "Add new department",
+      "edit_title": "Edit department",
+      "exit_warning": "Are you sure you want to exit? Unsaved data will be lost."
+    },
+    "loading": "Loading data...",
+    "loading_data": "Loading...",
+    "error": {
+      "load_failed": "An error occurred while loading data"
+    },
+    "empty": {
+      "title": "No departments",
+      "filter_no_results": "No departments match the current filters",
+      "no_items": "No departments have been created yet"
+    },
+    "detail": {
+      "title": "Department",
+      "back_to_list": "Back to list"
+    },
+    "tabs": {
+      "overview": "Overview",
+      "subjects": "Subjects",
+      "subjects_content": "Subjects content",
+      "lecturers": "Lecturers",
+      "lecturers_content": "Lecturers list"
+    },
+    "retry": "Retry",
+    "columns": {
+      "faculty": "Faculty",
+      "head": "Head of Department",
+      "created_at": "Created Date",
+      "updated_at": "Updated Date"
+    },
+    "table": {
+      "columns": {
+        "name": "Department name",
+        "code": "Department code",
+        "status": "Status",
+        "leader": "Head of department"
+      }
+    },
+    "no_data": "None",
+    "selected_rows": {
+      "selected_count": "Selected {{count}}",
+      "in_total": "of {{total}}",
+      "delete": "Delete",
+      "confirm": {
+        "bulk_delete": {
+          "pending": {
+            "title": "Delete {{count}} departments?",
+            "description": "Are you sure you want to delete {{count}} selected departments? This action cannot be undone.",
+            "action": "Delete {{count}} items"
+          },
+          "success": {
+            "title": "Deleted successfully",
+            "action": "Close"
+          },
+          "error": {
+            "title": "Delete failed",
+            "description": "Could not delete {{count}} departments. Please try again.",
+            "action": "Retry"
+          }
+        },
+        "cancel": "Cancel"
+      }
+    }
+  },
+  "pagination": {
+    "records": "Show",
+    "per_page": "entries",
+    "showing_records": "{{start}} - {{end}} of {{total}} entries"
+  },
+  "footer": {
+    "setdc": {
+      "line1": "SOUTHERN CENTER FOR EDUCATION DEVELOPMENT",
+      "line2": "MINISTRY OF EDUCATION AND TRAINING",
+      "partner_line1": "RESEARCH AND TECHNOLOGY APPLICATION PARTNER",
+      "partner_line2": "AND DIGITAL TRANSFORMATION"
+    },
+    "bktech": {
+      "title": "BACH KHOA TECHNOLOGY GROUP",
+      "headquarters": "Headquarters",
+      "hcm_address": "No. 3 Cong Truong Quoc Te, Ho Chi Minh City",
+      "hanoi_branch": "Hanoi branch"
+    },
+    "stb": {
+      "line1": "HO CHI MINH CITY",
+      "line2": "SCHOOL BOOKS AND EQUIPMENT JSC",
+      "provider": "Authorized provider of digital learning materials"
+    },
+    "phone": "Phone",
+    "copyright": {
+      "line1": "Copyright ©2025 - All rights reserved",
+      "line2_part1": "Bach Khoa Technology",
+      "line2_part2": "Group Joint Stock Company"
+    },
+    "sections": {
+      "ai": {
+        "title": "ARTIFICIAL INTELLIGENCE (AI) APPLICATIONS"
+      },
+      "digital_transformation": {
+        "title": "DIGITAL TRANSFORMATION IN TEACHING, LEARNING AND ASSESSMENT",
+        "title_line1": "DIGITAL TRANSFORMATION IN TEACHING, LEARNING",
+        "title_line2": "AND ASSESSMENT"
+      },
+      "digital_resources": {
+        "title": "DIGITAL RESOURCES"
+      },
+      "other_services": {
+        "title": "OTHER SERVICES"
+      },
+      "management_operations": {
+        "title": "DIGITAL TRANSFORMATION IN MANAGEMENT & OPERATIONS"
+      },
+      "bachkhoa_tech": {
+        "title": "BACH KHOA TECH GROUP"
+      }
+    },
+    "items": {
+      "ai_attendance": "Smart attendance with AI face recognition",
+      "ai_attendance_line1": "Smart attendance with",
+      "ai_attendance_line2": "AI face recognition",
+      "ai_learning_materials": "AI-powered digital learning materials (BK360 AI)",
+      "chat360_ai": "Chat360 AI Virtual Assistant",
+      "lms360_elearning": "LMS360 e-Learning Online Learning Management System",
+      "lms360_elearning_line1": "LMS360 e-Learning Online",
+      "lms360_elearning_line2": "Learning Management System",
+      "lcms_system": "Interactive Content Management and Authoring System (LCMS)",
+      "lcms_system_line1": "Interactive Content Management",
+      "lcms_system_line2": "and Authoring System (LCMS)",
+      "test360_system": "TEST360 Online Assessment System",
+      "exam_bank_management": "Exam Bank Management",
+      "language_assessment": "Foreign Language Assessment System (listening-speaking-reading-writing)",
+      "language_assessment_line1": "Foreign Language Assessment System",
+      "language_assessment_line2": "(listening-speaking-reading-writing)",
+      "ielts_practice": "IELTS Practice Test",
+      "shared_digital_materials": "Shared Digital Learning Materials Bank",
+      "copyright_materials_2018": "Copyrighted digital materials according to 2018 curriculum",
+      "summer_training_materials": "Summer professional training materials",
+      "school_level_materials": "School-level digital materials bank",
+      "ai_built_materials": "AI-built digital materials bank",
+      "virtual_lab": "Virtual Laboratory",
+      "teaching_method_training": "Teaching method transformation training",
+      "ai_teaching_training": "AI application in teaching and learning training",
+      "online_assessment_training": "Online assessment organization training",
+      "digital_skills_training": "Digital skills and digital citizenship training",
+      "elearning_design_training": "e-Learning course design training",
+      "elearning_standards_training": "e-Learning standards and criteria training",
+      "digital_school_standards_training": "Digital school standards, construction & operation training",
+      "digital_school_standards_training_line1": "Digital school standards, construction",
+      "digital_school_standards_training_line2": "& operation training",
+      "digital_devices": "Digital Devices",
+      "smart_school": "Smart School",
+      "cloud_storage": "Cloud Storage Service",
+      "stem_steam_robotic": "STEM, STEAM, ROBOTICS",
+      "antivirus_software": "Licensed Antivirus Software",
+      "maintenance_service": "Equipment and infrastructure maintenance service",
+      "sms360_system": "SMS360 School Management System",
+      "timetable_software": "Timetable Scheduling Software",
+      "electronic_contact_book": "Electronic Contact Book",
+      "attendance_leave_reports": "Attendance, leave request and approval reports",
+      "mobile_smart_attendance": "Smart attendance on mobile application",
+      "teacher_attendance_software": "Teacher attendance software",
+      "blockchain_transcript": "Digital transcript with Blockchain technology",
+      "internal_communication_app": "Internal communication application",
+      "digital_signature": "Digital Signature",
+      "school_health": "School Health",
+      "competition_awards": "Competition and Awards",
+      "evaluation_self_evaluation": "Evaluation and Self-evaluation System",
+      "education_quality_accreditation": "Education Quality Accreditation Software",
+      "about": "About",
+      "vision_mission": "Vision - Mission",
+      "featured_clients": "Featured Clients",
+      "news": "News",
+      "careers": "Careers",
+      "product_distribution": "Product Distribution",
+      "contact_support": "Contact Support",
+      "privacy_policy": "Privacy Policy",
+      "terms_of_use": "Terms of Use"
+    },
+    "minimal": {
+      "copyright": "Bach Khoa Technology Education Group JSC"
+    }
+  },
+  "management_user_page": {
+    "account": {
+      "title": "Account Management",
+      "count": "account",
+      "account_teacher": "Teacher Account",
+      "account_student": "Student Account",
+      "account": "Account",
+      "all_value": "All {value}",
+      "search_placeholder": "Search by teacher name",
+      "is_active": "Active",
+      "list_account_teacher": "Teacher Account List",
+      "result": "Result",
+      "no": "No.",
+      "block_login": "Block Login",
+      "reset_password": "Reset Password",
+      "username": "Username",
+      "full_name": "Full Name",
+      "status": "Account Status",
+      "role": "Role Assignment",
+      "birth_date": "Date of Birth",
+      "cccd": "Citizen ID",
+      "phone": "Phone Number",
+      "email": "Email",
+      "lecturer_id": "Lecturer ID",
+      "department": "Department",
+      "faculty": "Faculty",
+      "actions": "Details",
+      "edit": "Edit",
+      "account_students": "Account Student List",
+      "account_teachers": "Account Teacher List",
+      "filters": {
+        "status": "Status",
+        "all_status": "All status",
+        "all_position": "All position",
+        "all_faculty": "All faculty",
+        "all_major": "All major"
+      }
+    },
+    "teacher": {
+      "delete_failed": "Delete lecturer failed",
+      "delete_multiple_failed": "Delete multiple lecturers failed",
+      "delete_success": "Delete lecturer successfully",
+      "delete_multiple_success": "Delete multiple lecturers successfully",
+      "title": "Faculty Management",
+      "subtitle": "Update teacher information",
+      "information": "Teacher Information",
+      "tabs": {
+        "overview": "Overview",
+        "by_department": "View faculty list by specific department"
+      },
+      "overview": {
+        "title": "Faculty Overview",
+        "description": "Manage and track faculty information in the system"
+      },
+      "choose_to_continue": "Choose to continue",
+      "choose_faculty": "Choose faculty",
+      "choose_department": "Choose department",
+      "choose_faculty_required": "Please select a faculty",
+      "choose_department_required": "Please select a department",
+      "show_list": "Show list",
+      "teacher_list": "Teacher List",
+      "no_lecturers_found": "No lecturers found",
+      "filters": {
+        "all_faculty": "All faculty",
+        "all_major": "All major",
+        "all_position": "All position",
+        "all_work_status": "All work status",
+        "all_gender": "All gender",
+        "all_academic_degree": "All academic degree",
+        "all_employment_type": "All employment type",
+        "search_by_lecturer_name": "Search by lecturer name"
+      },
+      "columns": {
+        "stt": "No.",
+        "fullname": "Full Name",
+        "email": "Email",
+        "account_status": "Account Status",
+        "employee_code": "Employee Code",
+        "phone": "Phone",
+        "birthday": "Date of Birth",
+        "gender": "Gender",
+        "address": "Address",
+        "faculty": "Faculty",
+        "major": "Major",
+        "position": "Position",
+        "academic_title": "Academic Title",
+        "academic_degree": "Academic Degree",
+        "employment_type": "Employment Type",
+        "specialization": "Specialization",
+        "hire_date": "Hire Date",
+        "teaching_experience": "Teaching Experience",
+        "certificates": "Certificates",
+        "notes": "Notes",
+        "status": "Status",
+        "created_at": "Created At",
+        "updated_at": "Updated At",
+        "detail": "Detail",
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "table": {
+        "employee_code": "Employee Code",
+        "name": "Name",
+        "position": "Position",
+        "faculty": "Faculty",
+        "academic_title": "Academic Title",
+        "status": "Status"
+      },
+      "confirm_delete": {
+        "title_pending": "Confirm delete lecturer",
+        "description_pending": "Are you sure you want to delete {{count}} selected lecturers? This action cannot be undone.",
+        "action_pending": "Delete",
+        "title_success": "Deleted successfully",
+        "description_success": "Deleted successfully {{count}} lecturers.",
+        "action_success": "Done",
+        "title_error": "Delete failed",
+        "description_error": "An error occurred while deleting lecturers. Please try again.",
+        "action_error": "Retry"
+      },
+      "confirm_single_delete": {
+        "title_pending": "Confirm delete lecturer",
+        "description_pending": "Are you sure you want to delete lecturer {{name}}? This action cannot be undone.",
+        "action_pending": "Delete",
+        "title_success": "Deleted successfully",
+        "description_success": "Deleted successfully lecturer {{name}}.",
+        "action_success": "Done",
+        "title_error": "Delete failed",
+        "description_error": "An error occurred while deleting lecturer. Please try again.",
+        "action_error": "Retry"
+      },
+      "selected_rows": {
+        "selected_count": "Selected {{count}}",
+        "in_total": "out of {{total}} lecturers",
+        "delete": "Delete",
+        "confirm": {
+          "title": "Confirm delete",
+          "message": "Are you sure you want to delete {{count}} selected lecturers?",
+          "cancel": "Cancel",
+          "confirm": "Delete"
+        }
+      },
+      "toast": {
+        "bulk_delete_success": "Lecturers deleted successfully",
+        "bulk_delete_error": "Failed to delete lecturers"
+      },
+      "all_lecturers": "All lecturers",
+      "add_lecturer": "Add lecturer",
+      "add_lecturer_by_file": "Add from file",
+      "download_template": "Download template",
+      "export_excel": "Export Excel",
+      "export_pdf": "Export PDF",
+      "add_modal": {
+        "title": "Add lecturer",
+        "title_section_account": "Account information",
+        "username": "Username",
+        "password": "Password",
+        "role": "Role assignment",
+        "account_status": "Account status",
+        "title_section_personal": "Personal information",
+        "input_username": "Enter username",
+        "required_username": "Username is required",
+        "input_password": "Enter password",
+        "required_password": "Password is required",
+        "title_section_academic": "Academic information",
+        "title_section_notes": "Notes",
+        "normal_teacher": "Normal teacher",
+        "head_teacher": "Head teacher",
+        "vice_head": "Vice head",
+        "fullname": "Full name",
+        "input_fullname": "Enter full name",
+        "required_fullname": "Full name is required",
+        "date_of_birth": "Date of birth",
+        "required_date_of_birth": "Date of birth is required",
+        "employee_code": "Employee code",
+        "input_employee_code": "Enter employee code",
+        "ministry_id": "Ministry ID",
+        "input_ministry_id": "Enter ministry ID",
+        "identity_card": "Identity card",
+        "input_identity_card": "Enter identity card",
+        "required_identity_card": "Identity card is required",
+        "gender": "Gender",
+        "identity_card_issue_date": "Identity card issue date",
+        "identity_card_issue_place": "Identity card issue place",
+        "input_identity_card_issue_place": "Enter identity card issue place",
+        "phone": "Phone number",
+        "input_phone": "Enter phone number",
+        "email": "Email",
+        "input_email": "Enter email",
+        "email_invalid": "Email is invalid",
+        "working_status": "Working status",
+        "ethnicity": "Ethnicity",
+        "nationality": "Nationality",
+        "religion": "Religion",
+        "address": "Address",
+        "input_address": "Enter address",
+        "ward": "Ward",
+        "province": "Province",
+        "description": "Description",
+        "input_description": "Enter description",
+        "choose_ward": "Choose ward",
+        "choose_province": "Choose province",
+        "academic_information": "Academic information",
+        "lecturer_of_faculty": "Lecturer of faculty",
+        "choose_faculty": "Choose faculty",
+        "lecturer_of_major": "Lecturer of major",
+        "choose_major": "Choose major",
+        "specialization": "Specialization",
+        "input_specialization": "Enter specialization",
+        "position": "Position",
+        "input_position": "Enter position",
+        "academic_degree": "Academic degree",
+        "choose_academic_degree": "Choose academic degree",
+        "employment_type": "Employment type",
+        "hire_date": "Hire date",
+        "teaching_experience": "Teaching experience",
+        "input_teaching_experience": "Enter teaching experience",
+        "certificates": "Certificates",
+        "input_certificates": "Enter certificates",
+        "subjects_taught": "Subjects taught",
+        "lecturer_of_faculty_required": "Lecturer of faculty is required",
+        "notes": "Notes",
+        "input_notes": "Enter notes",
+        "create_lecturer_success": "Create lecturer successfully",
+        "create_lecturer_failed": "Create lecturer failed"
+      }
+    },
+    "student": {
+      "title": "Student Management",
+      "subtitle": "Update student information",
+      "all_students": "All students",
+      "student_list": "Student List",
+      "information": "Student Information",
+      "tabs": {
+        "overview": "Overview",
+        "by_class": "View student list by specific nominal class"
+      },
+      "overview": {
+        "title": "Student Overview",
+        "description": "Manage and track student information in the system"
+      },
+      "choose_to_continue": "Choose to continue",
+      "choose_faculty": "Choose faculty",
+      "choose_major": "Choose major",
+      "choose_training_program": "Choose training program",
+      "choose_academic_year": "Choose academic year",
+      "choose_nominal_class": "Choose nominal class",
+      "show_list": "Show list",
+      "add_student": "Add student",
+      "add_student_by_file": "Add by file",
+      "download_template": "Download template",
+      "export_excel": "Export Excel",
+      "export_pdf": "Export PDF",
+      "columns": {
+        "stt": "No.",
+        "fullname": "Full Name",
+        "email": "Email",
+        "account_status": "Account Status",
+        "student_code": "Student Code",
+        "phone": "Phone",
+        "birthday": "Birthday",
+        "gender": "Gender",
+        "cccd": "ID Card",
+        "ministry_id": "Ministry ID",
+        "address": "Address",
+        "faculty": "Faculty",
+        "major": "Major",
+        "nominal_class": "Nominal Class",
+        "academic_status": "Academic Status",
+        "student_type": "Student Type",
+        "enrollment_date": "Enrollment Date",
+        "expected_graduation_date": "Expected Graduation Date",
+        "gpa": "GPA",
+        "credits_earned": "Credits Earned",
+        "credits_required": "Credits Required",
+        "father_name": "Father Name",
+        "father_phone": "Father Phone",
+        "mother_name": "Mother Name",
+        "mother_phone": "Mother Phone",
+        "guardian_name": "Guardian Name",
+        "guardian_phone": "Guardian Phone",
+        "notes": "Notes",
+        "status": "Status",
+        "created_at": "Created At",
+        "updated_at": "Updated At",
+        "detail": "Detail",
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "add_modal": {
+        "title": "Add student",
+        "title_section_account": "Account information",
+        "title_section_personal": "Personal information",
+        "title_section_guardian": "Guardian information",
+        "title_section_notes": "Notes",
+        "academic_status": "Academic status",
+        "choose_academic_status": "Choose academic status",
+        "username": "Username",
+        "input_username": "Enter username",
+        "required_username": "Username is required",
+        "password": "Password",
+        "input_password": "Enter password",
+        "required_password": "Password is required",
+        "role": "Role assignment",
+        "account_status": "Account status",
+        "student": "Student",
+        "fullname": "Full name",
+        "input_fullname": "Enter full name",
+        "required_fullname": "Full name is required",
+        "date_of_birth": "Date of birth",
+        "required_date_of_birth": "Date of birth is required",
+        "student_code": "Student code",
+        "input_student_code": "Enter student code",
+        "required_student_code": "Student code is required",
+        "ministry_id": "Ministry ID",
+        "input_ministry_id": "Enter ministry ID",
+        "identity_card": "Identity card",
+        "input_identity_card": "Enter identity card",
+        "required_identity_card": "Identity card is required",
+        "gender": "Gender",
+        "identity_card_issue_date": "Identity card issue date",
+        "identity_card_issue_place": "Identity card issue place",
+        "phone": "Phone number",
+        "input_phone": "Enter phone number",
+        "required_phone": "Phone number is required",
+        "email": "Email",
+        "input_email": "Enter email",
+        "required_email": "Email is required",
+        "email_invalid": "Email is invalid",
+        "ethnicity": "Ethnicity",
+        "nationality": "Nationality",
+        "religion": "Religion",
+        "input_religion": "Enter religion",
+        "address": "Address",
+        "input_address": "Enter address",
+        "required_address": "Address is required",
+        "ward": "Ward",
+        "choose_ward": "Choose ward",
+        "province": "Province",
+        "choose_province": "Choose province",
+        "description": "Description",
+        "input_description": "Enter description",
+        "guardian_name": "Guardian name",
+        "input_guardian_name": "Enter guardian name",
+        "guardian_phone": "Guardian phone",
+        "input_guardian_phone": "Enter guardian phone",
+        "notes": "Notes",
+        "input_notes": "Enter notes",
+        "title_section_academic": "Academic information",
+        "faculty": "Student faculty",
+        "choose_faculty": "Choose faculty",
+        "required_faculty": "Faculty is required",
+        "major": "Student major",
+        "choose_major": "Choose major",
+        "required_major": "Major is required",
+        "training_program": "Student training program",
+        "choose_training_program": "Choose training program",
+        "required_training_program": "Training program is required",
+        "nominal_class": "Student nominal class",
+        "choose_nominal_class": "Choose nominal class",
+        "required_nominal_class": "Nominal class is required",
+        "enrollment_date": "Enrollment date",
+        "required_enrollment_date": "Enrollment date is required",
+        "expected_graduation_date": "Expected graduation date",
+        "training_duration": "Training duration coefficient",
+        "admission_course": "Admission course",
+        "training_structure": "Training structure",
+        "training_form": "Training form",
+        "program_type": "Program type",
+        "academic_year": "Academic year",
+        "course_name": "Course name",
+        "homeroom_teacher": "Homeroom teacher",
+        "training_level": "Training level",
+        "training_system": "Training system",
+        "degree": "Degree",
+        "total_credits_required": "Total required credits for graduation",
+        "according_to_program": "According to training program",
+        "according_to_year": "According to academic year",
+        "according_to_class": "According to nominal class",
+        "choose_academic_year": "Choose academic year",
+        "required_academic_year": "Academic year is required",
+        "identity_card_exists": "Identity card already exists",
+        "create_student_success": "Create student successfully",
+        "create_student_failed": "Create student failed",
+        "cannot_create_student": "Cannot create student"
+      },
+      "selected_rows": {
+        "selected_count": "Selected {{count}}",
+        "in_total": "out of {{total}} students",
+        "delete": "Delete",
+        "confirm": {
+          "title": "Confirm delete",
+          "message": "Are you sure you want to delete {{count}} selected students?",
+          "cancel": "Cancel",
+          "confirm": "Delete"
+        }
+      },
+      "toast": {
+        "bulk_delete_success": "Students deleted successfully",
+        "bulk_delete_error": "Failed to delete students",
+        "delete_success": "Student deleted successfully",
+        "delete_error": "Failed to delete student",
+        "update_success": "Student updated successfully",
+        "update_error": "Failed to update student"
+      },
+      "delete_confirm": {
+        "title": "Confirm delete",
+        "message": "Are you sure you want to delete {{count}} students?",
+        "action": "Delete",
+        "cancel": "Cancel"
+      },
+      "confirm_single_delete": {
+        "title_pending": "Confirm delete student",
+        "description_pending": "Are you sure you want to delete student {{name}}? This action cannot be undone.",
+        "action_pending": "Delete",
+        "title_success": "Deleted successfully",
+        "description_success": "Successfully deleted student {{name}}.",
+        "action_success": "Done",
+        "title_error": "Delete failed",
+        "description_error": "An error occurred while deleting student. Please try again.",
+        "action_error": "Retry"
+      },
+      "delete_success": {
+        "title": "Students deleted successfully",
+        "description": "Successfully deleted {{count}} students.",
+        "action": "Done"
+      },
+      "delete_error": {
+        "title": "Delete failed",
+        "description": "An error occurred while deleting students. Please try again.",
+        "action": "Retry"
+      },
+      "delete_cancel": "Cancel"
+    }
+  },
+  "train_ops": {
+    "nominal_class": {
+      "title": "Nominal Class",
+      "list_nominal_class": "List nominal class",
+      "create_nominal_class_success": "Create nominal class successfully",
+      "create_nominal_class_failed": "Create nominal class failed",
+      "edit_nominal_class_success": "Edit nominal class successfully",
+      "edit_nominal_class_failed": "Edit nominal class failed",
+      "get_detail_failed": "Failed to get detail information",
+      "loading_detail": "Loading detail information...",
+      "filters": {
+        "status": "Status",
+        "all_status": "All status",
+        "major_id": "All major",
+        "faculty_id": "All faculty",
+        "program_id": "All program",
+        "academic_year_id": "All academic year",
+        "keyword": "Search by nominal class name"
+      },
+      "actions": {
+        "add_nominal_class": "Add nominal class",
+        "add_nominal_class_by_file": "Add by file",
+        "download_template": "Download template",
+        "export_excel": "Export Excel",
+        "export_pdf": "Export PDF",
+        "delete": "Delete",
+        "view": "View",
+        "edit_title": "Edit nominal class",
+        "delete_title": "Delete nominal class"
+      },
+      "confirm": {
+        "delete": {
+          "pending": {
+            "title": "Delete nominal class?",
+            "description": "This action cannot be undone.",
+            "action": "Delete"
+          },
+          "success": {
+            "title": "Deleted successfully",
+            "action": "Close"
+          },
+          "error": {
+            "title": "Delete failed",
+            "description": "Please try again.",
+            "action": "Try again"
+          }
+        }
+      },
+      "selected_rows": {
+        "selected_count": "Selected {{count}}",
+        "in_total": "out of {{total}} nominal classes",
+        "delete": "Delete",
+        "confirm": {
+          "title": "Confirm delete",
+          "message": "Are you sure you want to delete {{count}} selected nominal classes?",
+          "cancel": "Cancel",
+          "confirm": "Delete"
+        }
+      },
+      "toast": {
+        "delete_success": "Nominal class deleted successfully",
+        "delete_error": "Failed to delete nominal class",
+        "bulk_delete_success": "Selected nominal classes deleted",
+        "bulk_delete_error": "Failed to delete multiple nominal classes"
+      },
+      "detail": {
+        "tabs": {
+          "overview": "Overview",
+          "student_list": "Student List",
+          "instructor_in_charge": "Instructor in Charge",
+          "course": "Course",
+          "schedule": "Schedule",
+          "training_progress": "Training Progress",
+          "general_activity": "General Activity",
+          "notification_and_interaction": "Notification & Interaction",
+          "report_and_statistics": "Report & Statistics",
+          "program_name": "Training program",
+          "homeroom_teacher": "Homeroom teacher",
+          "class_size": "Class size",
+          "major": "Major",
+          "faculty": "Faculty",
+          "program_type": "Program type",
+          "admission_year": "Admission cohort",
+          "academic_year": "Academic year",
+          "course_name": "Course name",
+          "current_school_year": "Current school year",
+          "training_structure": "Training structure",
+          "training_year_coefficient": "Training year coefficient",
+          "max_duration": "Maximum allowed duration",
+          "training_system": "Training system",
+          "training_level": "Training level",
+          "degree": "Degree",
+          "training_method": "Training method",
+          "enrollment_date": "Enrollment date",
+          "expected_graduation_date": "Expected graduation date",
+          "total_credits_required": "Total required credits for graduation (if any)",
+          "note": "Note",
+          "created_at": "Created at",
+          "updated_at": "Updated at",
+          "updated_by": "Updated by"
+        }
+      },
+      "modal": {
+        "add_title": "Add New Nominal Class",
+        "edit_title": "Edit Nominal Class",
+        "fields": {
+          "code": "Nominal class code",
+          "code_placeholder": "Enter nominal class code",
+          "code_required": "Nominal class code is required",
+          "title": "Nominal class name (if any)",
+          "title_placeholder": "Enter nominal class name",
+          "faculty": "Belongs to faculty",
+          "faculty_placeholder": "Select faculty",
+          "faculty_required": "Faculty is required",
+          "major": "Belongs to major",
+          "major_placeholder": "Select major",
+          "major_required": "Major is required",
+          "program": "Belongs to training program",
+          "program_placeholder": "Select training program",
+          "program_required": "Training program is required",
+          "program_details": "Training program details",
+          "program_type": "Program type",
+          "training_structure": "Training structure",
+          "training_level": "Training level",
+          "training_system": "Training system",
+          "training_method": "Training method",
+          "degree": "Degree",
+          "total_credits": "Total required credits for graduation (if any)",
+          "application_period": "Training program application period",
+          "from_academic_year": "From academic year",
+          "to_academic_year": "To academic year",
+          "training_year_coefficient": "Training year coefficient",
+          "training_year_coefficient_placeholder": "Number of training years of the Training Program",
+          "training_year_coefficient_required": "Training year coefficient is required",
+          "academic_year": "Select academic year",
+          "academic_year_placeholder": "YYYY-YYYY",
+          "academic_year_required": "Academic year is required",
+          "admission_year": "Admission cohort",
+          "admission_year_placeholder": "According to academic year",
+          "course_name": "Cohort Name/Code (if any)",
+          "course_name_placeholder": "Enter cohort name. E.g.: K66",
+          "homeroom_teacher": "Homeroom Teacher/Advisor",
+          "homeroom_teacher_placeholder": "Select lecturer",
+          "homeroom_teacher_required": "Homeroom teacher is required",
+          "expected_graduation_date": "Expected Graduation Date",
+          "expected_graduation_date_placeholder": "DD/MM/YYYY",
+          "status": "Status",
+          "status_placeholder": "Select status",
+          "status_required": "Status is required",
+          "description": "Notes",
+          "description_placeholder": "Add notes (if any)"
+        },
+        "buttons": {
+          "cancel": "Cancel",
+          "add": "Add new nominal class",
+          "update": "Update",
+          "processing": "Processing..."
+        },
+        "options": {
+          "status": {
+            "active": "Active",
+            "inactive": "Inactive"
+          }
+        }
+      }
+    }
+  },
+  "course_structure": {
+    "title": "Course Structure",
+    "tabs": {
+      "overview": "Overview",
+      "content_manager": "Content Manager",
+      "learning_structure": "Learning Structure"
+    }
+  },
+  "classsection_course": {
+    "my_courses": {
+      "my_course": "My Course",
+      "add_new_course": "Add new course",
+      "chuong_trinh_chinh_khoa": "Main Course",
+      "chuong_trinh_mo_rong_tu_do": "Free Extension",
+      "course_name": "Course name",
+      "course_name_placeholder": "Enter course name",
+      "course_name_required": "Course name is required",
+      "course_code": "Course code",
+      "course_code_placeholder": "Enter course code",
+      "course_code_required": "Course code is required",
+      "description": "Description of course",
+      "description_placeholder": "Enter description of course",
+      "image": "Image of course(if any)",
+      "program_type": "Program type",
+      "program_type_placeholder": "Select program type",
+      "field": "Field",
+      "field_placeholder": "Select field",
+      "field_required": "Field is required",
+      "faculty": "Faculty",
+      "faculty_placeholder": "Select faculty",
+      "faculty_required": "Faculty is required",
+      "department": "Department",
+      "department_placeholder": "Select department",
+      "department_required": "Department is required",
+      "subject": "Subject",
+      "subject_placeholder": "Select subject",
+      "subject_required": "Subject is required",
+      "lecturer": "Lecturer",
+      "published_date": "Published date",
+      "semester": "Semester",
+      "all_semesters": "All semesters",
+      "class_code": "Class code",
+      "enrolled": "Enrolled",
+      "opening_materials": "Opening materials...",
+      "no_sections": "No course sections yet",
+      "no_courses": "No extension courses yet",
+      "no_courses_hint": "Click \"Add new course\" to create your first course.",
+      "coming_soon": "This feature is under development",
+      "course_created_success": "Course created successfully",
+      "course_created_error": "Failed to create course"
+    }
+  },
+  "academic_ops": {
+    "common": {
+      "loading": "Loading...",
+      "load_error": "Failed to load data",
+      "retry": "Retry",
+      "confirm": "Confirm",
+      "cancel": "Cancel",
+      "close": "Close",
+      "yes": "Yes",
+      "no": "No",
+      "edit": "Edit",
+      "delete": "Delete",
+      "delete_success": "Deleted successfully",
+      "delete_error": "Delete failed",
+      "status_active": "Active",
+      "status_inactive": "Inactive",
+      "columns": {
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "actions": "Actions",
+      "add_new": "Add new",
+      "create": "Create",
+      "create_success": "Created successfully",
+      "delete_failed": "Delete failed",
+      "deleted": "Deleted",
+      "done": "Done",
+      "failed": "Failed",
+      "filter_all": "All",
+      "filter_status": "Status",
+      "no_data": "No results found",
+      "save": "Save",
+      "saving": "Saving...",
+      "update_success": "Updated successfully",
+      "search_placeholder": "Search...",
+      "delete_confirm": "Are you sure you want to delete this item?",
+      "back": "Back",
+      "detail": "Details",
+      "materials": "Course materials",
+      "materials_resolving": "Opening course materials...",
+      "go_learn": "Go to learn"
+    },
+    "credit_transfers": {
+      "page": {
+        "title": "Credit Transfers",
+        "subtitle": "Select a student to view credit transfer records",
+        "subtitle_student": "Student: {{name}}",
+        "select_student": "Select student",
+        "search_student": "Search student by name...",
+        "student_placeholder": "-- Select student --",
+        "no_student_selected": "Please select a student to display data",
+        "btn_add": "Add credit transfer"
+      },
+      "columns": {
+        "stt": "#",
+        "subject": "Subject",
+        "source_desc": "Source",
+        "credits": "Credits",
+        "decision_no": "Decision No.",
+        "note": "Note",
+        "created_at": "Created at"
+      },
+      "add_modal": {
+        "title": "Add Credit Transfer",
+        "cancel": "Cancel",
+        "submit": {
+          "creating": "Adding...",
+          "create": "Add"
+        }
+      },
+      "fields": {
+        "subject_id": "Subject",
+        "subject_placeholder": "Select subject",
+        "source_desc": "Source / Institution",
+        "source_desc_placeholder": "e.g. University ABC",
+        "credits_recognized": "Credits recognized",
+        "decision_no": "Decision No.",
+        "decision_no_placeholder": "e.g. QD-123/2024",
+        "note": "Note",
+        "note_placeholder": "Additional note (optional)"
+      },
+      "validation": {
+        "subject_required": "Please select a subject",
+        "source_required": "Please enter the source institution",
+        "credits_required": "Please enter the number of credits",
+        "credits_min": "Credits must be greater than 0",
+        "decision_required": "Please enter the decision number"
+      },
+      "delete_confirm": {
+        "title": "Delete credit transfer",
+        "description": "Are you sure you want to delete this record?"
+      },
+      "toast": {
+        "create_success": "Credit transfer added successfully",
+        "create_error": "Failed to add credit transfer"
+      },
+      "empty": "No credit transfers yet"
+    },
+    "grade_appeals": {
+      "page": {
+        "title": "Grade Appeals",
+        "subtitle": "Manage student grade appeal requests"
+      },
+      "columns": {
+        "stt": "#",
+        "student": "Student",
+        "subject": "Subject",
+        "reason": "Reason",
+        "status": "Status",
+        "new_score": "New score",
+        "created_at": "Submitted at",
+        "actions": "Actions"
+      },
+      "status": {
+        "pending": "Pending",
+        "approved": "Approved",
+        "rejected": "Rejected"
+      },
+      "filter": {
+        "status": "Filter by status"
+      },
+      "btn_submit": "Submit appeal",
+      "btn_review": "Review",
+      "submit_modal": {
+        "title": "Submit Grade Appeal",
+        "cancel": "Cancel",
+        "submitting": "Submitting...",
+        "submit": "Submit appeal"
+      },
+      "review_modal": {
+        "title": "Review Appeal",
+        "cancel": "Cancel",
+        "processing": "Processing...",
+        "confirm": "Confirm",
+        "appeal_reason": "Appeal reason:"
+      },
+      "fields": {
+        "enrollment_id": "Enrollment ID",
+        "reason": "Reason for appeal",
+        "reason_placeholder": "Enter reason for appeal...",
+        "decision": "Decision",
+        "decision_placeholder": "Select decision",
+        "approve": "Approve",
+        "reject": "Reject",
+        "new_score": "New score (if any)",
+        "note": "Review note",
+        "note_placeholder": "Note (optional)"
+      },
+      "validation": {
+        "enrollment_required": "Please enter the enrollment ID",
+        "reason_required": "Please enter the reason for appeal",
+        "score_min": "Score must be at least 0",
+        "score_max": "Maximum score is 10"
+      },
+      "toast": {
+        "submit_success": "Appeal submitted successfully",
+        "submit_error": "Failed to submit appeal",
+        "review_success": "Appeal reviewed successfully",
+        "review_error": "Failed to review appeal"
+      },
+      "empty": "No appeals yet",
+      "empty_text": "No grade appeal requests have been submitted yet"
+    },
+    "conduct_scores": {
+      "page": {
+        "title": "Conduct Scores",
+        "subtitle": "Select a student to view and enter conduct scores",
+        "subtitle_student": "Student: {{name}}",
+        "select_student": "Select student",
+        "search_student": "Search student by name...",
+        "student_placeholder": "-- Select student --",
+        "no_student_selected": "Please select a student to display data",
+        "btn_enter": "Enter score"
+      },
+      "columns": {
+        "stt": "#",
+        "semester": "Semester",
+        "score": "Conduct score",
+        "status": "Status",
+        "note": "Note",
+        "updated_at": "Updated",
+        "actions": "Approve"
+      },
+      "status": {
+        "draft": "Pending approval",
+        "approved": "Approved"
+      },
+      "btn_approve": "Approve",
+      "upsert_modal": {
+        "title": "Enter Conduct Score",
+        "cancel": "Cancel",
+        "saving": "Saving...",
+        "save": "Save score"
+      },
+      "fields": {
+        "semester": "Semester",
+        "semester_placeholder": "Select semester",
+        "score": "Conduct score (0–100)",
+        "note": "Note",
+        "note_placeholder": "Note (optional)"
+      },
+      "validation": {
+        "semester_required": "Please select a semester",
+        "score_required": "Please enter the score",
+        "score_min": "Minimum score is 0",
+        "score_max": "Maximum score is 100"
+      },
+      "toast": {
+        "upsert_success": "Conduct score saved successfully",
+        "upsert_error": "Failed to save conduct score",
+        "approve_success": "Score approved successfully",
+        "approve_error": "Failed to approve score"
+      },
+      "empty": "No conduct scores yet"
+    },
+    "program_history": {
+      "page": {
+        "title": "Program Transfer History",
+        "subtitle": "Select a student to view program transfer history",
+        "subtitle_student": "Student: {{name}}",
+        "select_student": "Select student",
+        "search_student": "Search student by name...",
+        "student_placeholder": "-- Select student --",
+        "no_student_selected": "Please select a student to display data",
+        "btn_transfer": "Transfer program"
+      },
+      "columns": {
+        "stt": "#",
+        "from_program": "Previous program",
+        "to_program": "New program",
+        "to_class": "New nominal class",
+        "effective_date": "Effective date",
+        "decision_no": "Decision No.",
+        "reason": "Reason",
+        "created_at": "Created at"
+      },
+      "transfer_modal": {
+        "title": "Transfer Academic Program",
+        "cancel": "Cancel",
+        "transferring": "Processing...",
+        "confirm": "Confirm transfer"
+      },
+      "fields": {
+        "to_program": "New training program",
+        "program_placeholder": "Select training program",
+        "to_nominal_class": "New nominal class",
+        "class_placeholder": "Select nominal class",
+        "effective_date": "Effective date",
+        "date_placeholder": "Select effective date",
+        "decision_no": "Decision No.",
+        "decision_no_placeholder": "e.g. QD-456/2024",
+        "reason": "Reason for transfer",
+        "reason_placeholder": "Enter reason for transfer..."
+      },
+      "validation": {
+        "program_required": "Please select a training program",
+        "class_required": "Please select a nominal class",
+        "date_required": "Please select the effective date",
+        "decision_required": "Please enter the decision number",
+        "reason_required": "Please enter the reason"
+      },
+      "toast": {
+        "transfer_success": "Program transfer completed successfully",
+        "transfer_error": "Program transfer failed"
+      },
+      "empty": "No program transfer history"
+    },
+    "grade_scales": {
+      "title": "Grade Scale Management",
+      "subtitle": "Configure grade scales and letter grade conversions ({{count}} items)",
+      "search_placeholder": "Search by letter grade...",
+      "pass": "Pass",
+      "fail": "Fail",
+      "buttons": {
+        "add_new": "Add Grade Scale"
+      },
+      "columns": {
+        "stt": "No.",
+        "order_no": "Order",
+        "letter": "Letter",
+        "min_score": "Min Score",
+        "max_score": "Max Score",
+        "grade_point": "Grade Point",
+        "is_pass": "Pass/Fail",
+        "counts_gpa": "Counts GPA"
+      },
+      "form": {
+        "letter": {
+          "label": "Letter Grade (A, B, C...)",
+          "required": "Please enter letter grade",
+          "max": "Max 5 characters"
+        },
+        "order_no": {
+          "label": "Order",
+          "required": "Please enter order"
+        },
+        "min_score": {
+          "label": "Min Score",
+          "required": "Please enter min score"
+        },
+        "max_score": {
+          "label": "Max Score",
+          "required": "Please enter max score"
+        },
+        "grade_point": {
+          "label": "Grade Point (0-4)",
+          "required": "Please enter grade point"
+        },
+        "is_pass": {
+          "label": "Pass / Fail",
+          "placeholder": "Select"
+        },
+        "counts_gpa": {
+          "label": "Counts GPA",
+          "placeholder": "Select"
+        }
+      },
+      "add_modal": {
+        "title": "Add Grade Scale"
+      },
+      "edit_modal": {
+        "title": "Edit Grade Scale"
+      },
+      "delete_confirm": {
+        "title": "Delete Grade Scale",
+        "description": "Are you sure you want to delete this grade scale?"
+      },
+      "bulk_delete": {
+        "title": "Delete Selected Grade Scales",
+        "description": "Are you sure you want to delete the selected grade scales?"
+      },
+      "toast": {
+        "create_success": "Grade scale added successfully",
+        "create_error": "Failed to add grade scale",
+        "update_success": "Grade scale updated successfully",
+        "update_error": "Update failed"
+      },
+      "convert": {
+        "title": "Test Score Conversion",
+        "score_label": "Score (0-10)",
+        "button": "Convert",
+        "loading": "Converting...",
+        "result_label": "Result:",
+        "invalid_score": "Please enter a valid score",
+        "error": "Could not convert score"
+      }
+    },
+    "transcript": {
+      "title": "Transcript & GPA",
+      "subtitle": "View student transcript and GPA by semester",
+      "select_student": "Select Student",
+      "student_placeholder": "Search and select a student...",
+      "select_student_hint": "Please select a student to view transcript",
+      "recompute_button": "Recompute GPA",
+      "recompute_success": "GPA recomputed successfully",
+      "recompute_error": "GPA recomputation failed",
+      "term_gpa": "Term GPA:",
+      "cumulative_gpa": "Cumulative GPA:",
+      "credits_earned": "Credits Earned:",
+      "total_credits": "Total Credits Earned",
+      "num_terms": "Terms",
+      "no_terms": "No transcript data available",
+      "columns": {
+        "subject_code": "Code",
+        "subject_name": "Subject",
+        "credits": "Cr.",
+        "score": "Score",
+        "letter_grade": "Grade",
+        "grade_point": "Points",
+        "is_pass": "Result"
+      }
+    },
+    "academic_warnings": {
+      "title": "Academic Warnings",
+      "subtitle": "{{count}} students with academic warnings",
+      "subtitle_empty": "No students with academic warnings",
+      "all_semesters": "All Semesters",
+      "semester_placeholder": "Select semester",
+      "search_placeholder": "Search by name or student ID...",
+      "students": "students",
+      "level_1": "Warning Level 1",
+      "level_2": "Warning Level 2",
+      "level_3": "Expulsion",
+      "columns": {
+        "stt": "No.",
+        "student_code": "Student ID",
+        "student_name": "Full Name",
+        "semester": "Semester",
+        "warning_level": "Warning Level",
+        "cumulative_gpa": "Cumulative GPA",
+        "credits_earned": "Credits Earned",
+        "note": "Note"
+      },
+      "empty_title": "No warnings",
+      "empty_text": "No students have academic warnings this term"
+    },
+    "graduation": {
+      "title": "Graduation Review",
+      "subtitle": "{{count}} students eligible for graduation",
+      "search_placeholder": "Search by name, ID, faculty, major...",
+      "no_eligible": "No students eligible for graduation",
+      "status": {
+        "pending": "Pending Review",
+        "reviewed": "Reviewed",
+        "confirmed": "Confirmed"
+      },
+      "columns": {
+        "stt": "No.",
+        "student_code": "Student ID",
+        "student_name": "Full Name",
+        "faculty": "Faculty",
+        "major": "Major",
+        "gpa": "GPA",
+        "credits": "Cr.",
+        "status": "Status",
+        "action": "Action"
+      },
+      "buttons": {
+        "review": "Review",
+        "review_short": "Review",
+        "confirm": "Confirm Graduation",
+        "confirm_short": "Confirm",
+        "view": "View"
+      },
+      "detail_modal": {
+        "title": "Graduation Review",
+        "student_info": "Student Information",
+        "review_status": "Review Status",
+        "note": "Review Note",
+        "note_label": "Note:",
+        "note_placeholder": "Enter note (optional)..."
+      },
+      "toast": {
+        "review_success": "Graduation review submitted successfully",
+        "review_error": "Graduation review failed",
+        "confirm_success": "Graduation confirmed successfully",
+        "confirm_error": "Confirmation failed"
+      },
+      "empty_title": "No eligible students yet",
+      "empty_search_title": "No results found",
+      "empty_search_text": "Try changing your search keyword to see other results"
+    },
+    "academic_years": {
+      "add_modal": {
+        "title": "Add academic year"
+      },
+      "bulk_delete": {
+        "description": "Are you sure you want to delete the selected academic years?",
+        "title": "Delete selected academic years"
+      },
+      "columns": {
+        "code": "Code",
+        "end_date": "End date",
+        "is_current": "Current",
+        "name": "Name",
+        "start_date": "Start date",
+        "status": "Status",
+        "stt": "No."
+      },
+      "delete_confirm": {
+        "description": "Are you sure you want to delete this academic year?",
+        "title": "Delete academic year"
+      },
+      "edit_modal": {
+        "title": "Update academic year"
+      },
+      "empty": "No academic years yet",
+      "form": {
+        "code": {
+          "label": "Academic year code",
+          "placeholder": "e.g. 2024-2025",
+          "required": "Please enter the academic year code"
+        },
+        "end_date": {
+          "label": "End date"
+        },
+        "is_current": {
+          "label": "Current year",
+          "placeholder": "Select"
+        },
+        "name": {
+          "label": "Academic year name",
+          "placeholder": "e.g. Academic year 2024-2025"
+        },
+        "start_date": {
+          "label": "Start date"
+        },
+        "status": {
+          "label": "Status",
+          "placeholder": "Select status"
+        }
+      },
+      "page_title": "Academic years",
+      "search_placeholder": "Search by code, name..."
+    },
+    "course_sections": {
+      "add_modal": {
+        "title": "Add course section"
+      },
+      "columns": {
+        "code": "Section code",
+        "lecturer_id": "Lecturer",
+        "max_capacity": "Capacity",
+        "semester": "Semester",
+        "status": "Status",
+        "subject": "Subject"
+      },
+      "delete": {
+        "desc": "Are you sure you want to delete this course section?",
+        "title": "Delete course section"
+      },
+      "edit_modal": {
+        "title": "Edit course section"
+      },
+      "errors": {
+        "code_required": "Section code is required",
+        "semester_required": "Select a semester",
+        "subject_required": "Select a subject"
+      },
+      "fields": {
+        "code": "Section code",
+        "code_placeholder": "e.g. CS101-01",
+        "lecturer_id": "Lecturer ID",
+        "lecturer_id_placeholder": "Lecturer ID",
+        "max_capacity": "Max capacity",
+        "max_capacity_placeholder": "e.g. 40",
+        "semester": "Semester",
+        "semester_placeholder": "Select semester",
+        "status": "Status",
+        "status_placeholder": "Select status",
+        "subject": "Subject",
+        "subject_placeholder": "Select subject"
+      },
+      "page": {
+        "add_btn": "Add course section",
+        "search_placeholder": "Search by section code...",
+        "subtitle": "Manage course sections within a semester",
+        "title": "Course sections"
+      },
+      "status": {
+        "cancelled": "Cancelled",
+        "closed": "Closed",
+        "open": "Open",
+        "all": "All"
+      },
+      "detail": {
+        "page_title": "Course section details",
+        "page_subtitle": "Information, students and grades of the section",
+        "tab_info": "Information"
+      },
+      "filter": {
+        "status": "Filter by status"
+      }
+    },
+    "courses": {
+      "add_modal": {
+        "title": "Add course"
+      },
+      "bulk_delete": {
+        "description": "Are you sure you want to delete the selected courses?",
+        "title": "Delete selected courses"
+      },
+      "columns": {
+        "code": "Code",
+        "department_id": "Department",
+        "english_name": "English name",
+        "faculty_id": "Faculty",
+        "name": "Course name",
+        "status": "Status",
+        "stt": "No."
+      },
+      "delete_confirm": {
+        "description": "Are you sure you want to delete this course?",
+        "title": "Delete course"
+      },
+      "edit_modal": {
+        "title": "Update course"
+      },
+      "empty": "No courses yet",
+      "form": {
+        "code": {
+          "label": "Course code",
+          "placeholder": "e.g. MATH101",
+          "required": "Please enter the course code"
+        },
+        "department_id": {
+          "label": "Department ID",
+          "placeholder": "Enter department ID"
+        },
+        "english_name": {
+          "label": "English name",
+          "placeholder": "e.g. Advanced Mathematics"
+        },
+        "faculty_id": {
+          "label": "Faculty ID",
+          "placeholder": "Enter faculty ID"
+        },
+        "name": {
+          "label": "Course name",
+          "placeholder": "e.g. Advanced Mathematics",
+          "required": "Please enter the course name"
+        },
+        "status": {
+          "label": "Status",
+          "placeholder": "Select status"
+        }
+      },
+      "page_title": "Courses",
+      "search_placeholder": "Search by code, course name..."
+    },
+    "elective_groups": {
+      "add_btn": "Add elective group",
+      "add_modal": {
+        "description": "Description",
+        "description_placeholder": "Short description of the elective group",
+        "group_code": "Group code",
+        "group_code_placeholder": "e.g. TC01",
+        "group_code_required": "Please enter the group code",
+        "min_credits": "Minimum credits",
+        "min_credits_min": "Credits must be >= 0",
+        "min_credits_placeholder": "e.g. 6",
+        "min_credits_required": "Please enter the number of credits",
+        "name": "Elective group name",
+        "name_placeholder": "e.g. Engineering elective group",
+        "name_required": "Please enter the group name",
+        "title": "Add elective group"
+      },
+      "columns": {
+        "description": "Description",
+        "group_code": "Group code",
+        "min_credits": "Minimum credits",
+        "name": "Group name",
+        "stt": "No."
+      },
+      "delete_confirm": {
+        "description": "Are you sure you want to delete this elective group?",
+        "title": "Delete elective group"
+      },
+      "edit_modal": {
+        "title": "Update elective group"
+      },
+      "empty": "No elective groups yet",
+      "page_subtitle": "Manage elective groups within each training program",
+      "page_title": "Elective groups",
+      "search_placeholder": "Search elective groups...",
+      "select_program_hint": "Please select a training program to view the elective groups",
+      "select_program_placeholder": "-- Select training program --",
+      "tab_title": "Elective groups"
+    },
+    "enrollments": {
+      "actions": {
+        "withdraw": "Withdraw"
+      },
+      "add_modal": {
+        "submit": "Enroll",
+        "title": "Enroll student in section"
+      },
+      "columns": {
+        "created_at": "Enrolled at",
+        "status": "Status",
+        "student_id": "Student ID"
+      },
+      "errors": {
+        "student_required": "Enter the student ID"
+      },
+      "fields": {
+        "student_id": "Student ID",
+        "student_id_placeholder": "Enter student ID"
+      },
+      "page": {
+        "add_btn": "Enroll",
+        "search_placeholder": "Search by student ID...",
+        "section_placeholder": "Select section...",
+        "select_section": "Select course section",
+        "subtitle": "Manage students enrolled in course sections",
+        "title": "Course enrollment"
+      },
+      "toast": {
+        "enroll_success": "Enrolled successfully",
+        "withdraw_success": "Withdrawn successfully"
+      },
+      "withdraw": {
+        "confirm": "Withdraw",
+        "desc": "Confirm withdrawing this student's enrollment?",
+        "title": "Withdraw enrollment"
+      },
+      "tab_title": "Students"
+    },
+    "equivalences": {
+      "add_btn": "Add equivalence",
+      "add_modal": {
+        "direction": "Direction",
+        "direction_required": "Please select a direction",
+        "equivalent_subject": "Equivalent subject",
+        "equivalent_subject_placeholder": "Select subject",
+        "equivalent_subject_required": "Please select an equivalent subject",
+        "note": "Note",
+        "note_placeholder": "Additional note (optional)",
+        "title": "Add equivalent subject"
+      },
+      "columns": {
+        "direction": "Direction",
+        "equivalent_subject_code": "Equivalent code",
+        "equivalent_subject_name": "Equivalent name",
+        "note": "Note",
+        "stt": "No."
+      },
+      "delete_confirm": {
+        "description": "Are you sure you want to delete this equivalence link?",
+        "title": "Delete equivalent subject"
+      },
+      "direction": {
+        "one_way": "One-way",
+        "two_way": "Two-way"
+      },
+      "edit_modal": {
+        "subject_label": "Equivalent subject",
+        "title": "Update equivalent subject"
+      },
+      "empty": "No equivalent subjects yet",
+      "page_subtitle": "Manage equivalences between subjects",
+      "page_title": "Equivalent subjects",
+      "search_placeholder": "Search equivalent subjects...",
+      "select_subject_hint": "Please select a subject to view its equivalent subjects",
+      "select_subject_placeholder": "-- Select subject --",
+      "tab_title": "Equivalent subjects"
+    },
+    "grade_entry": {
+      "actions": {
+        "lock": "Lock grades"
+      },
+      "columns": {
+        "student_id": "Student ID"
+      },
+      "hint": "Enter a grade then press Tab/Enter to save. After locking, the system will compute the final result.",
+      "lock": {
+        "confirm": "Lock grades",
+        "desc": "After locking, grades cannot be edited and the system will compute the final grade. Confirm?",
+        "success": "Grades locked",
+        "title": "Lock grades"
+      },
+      "no_components": "No grade components yet — please configure first",
+      "no_enrollments": "No enrolled students",
+      "page": {
+        "section_placeholder": "Select section...",
+        "select_section": "Select course section",
+        "subtitle": "Enter and lock grades per component for students",
+        "title": "Enter student grades"
+      },
+      "toast": {
+        "lock_success": "Grades locked successfully",
+        "save_success": "Grades saved successfully"
+      },
+      "tab_title": "Grade entry"
+    },
+    "prerequisites": {
+      "add_btn": "Add condition",
+      "add_modal": {
+        "relation": "Relation",
+        "relation_required": "Please select a relation",
+        "required_subject": "Condition subject",
+        "required_subject_placeholder": "Select subject",
+        "required_subject_required": "Please select a condition subject",
+        "title": "Add prerequisite"
+      },
+      "columns": {
+        "relation": "Relation",
+        "required_subject_code": "Condition code",
+        "required_subject_name": "Condition name",
+        "stt": "No."
+      },
+      "delete_confirm": {
+        "description": "Are you sure you want to delete this condition?",
+        "title": "Delete prerequisite"
+      },
+      "edit_modal": {
+        "subject_label": "Condition subject",
+        "title": "Update prerequisite"
+      },
+      "empty": "No prerequisites yet",
+      "page_subtitle": "Manage subject prerequisites",
+      "page_title": "Prerequisites",
+      "relation": {
+        "corequisite": "Corequisite",
+        "prerequisite": "Prerequisite",
+        "previous": "Previously taken"
+      },
+      "search_placeholder": "Search conditions...",
+      "select_subject_hint": "Please select a subject to view its prerequisites",
+      "select_subject_placeholder": "-- Select subject --",
+      "tab_title": "Prerequisites"
+    },
+    "program_subjects": {
+      "add_btn": "Add subject",
+      "add_modal": {
+        "elective_group": "Elective group",
+        "elective_group_placeholder": "Not in any group",
+        "is_required": "Subject type",
+        "semester_no": "Semester",
+        "semester_placeholder": "Select semester",
+        "semester_required": "Please select a semester",
+        "subject": "Subject",
+        "subject_placeholder": "Select subject",
+        "subject_required": "Please select a subject",
+        "title": "Add subject to program"
+      },
+      "columns": {
+        "credits": "Credits",
+        "elective_group": "Elective group",
+        "is_required": "Type",
+        "semester_no": "Semester",
+        "stt": "No.",
+        "subject_code": "Subject code",
+        "subject_name": "Subject name"
+      },
+      "delete_confirm": {
+        "description": "Are you sure you want to remove this subject from the training program?",
+        "title": "Remove subject from program"
+      },
+      "edit_modal": {
+        "subject_label": "Subject",
+        "title": "Update subject in program"
+      },
+      "elective": "Elective",
+      "empty": "No subjects in the program yet",
+      "no_group": "No group",
+      "page_subtitle": "Manage subjects within each training program",
+      "page_title": "Program framework — Subjects",
+      "required": "Required",
+      "search_placeholder": "Search subjects...",
+      "select_program_hint": "Please select a training program to view its subjects",
+      "select_program_placeholder": "-- Select training program --",
+      "semester_label": "Semester {{n}}",
+      "detail": {
+        "page_title": "Curriculum framework",
+        "page_subtitle": "Required subjects and elective groups"
+      },
+      "tab_title": "Required subjects",
+      "open_detail": "Curriculum details",
+      "empty_title": "No program selected",
+      "add_program_btn": "Add training program"
+    },
+    "score_components": {
+      "add_modal": {
+        "title": "Add grade component"
+      },
+      "columns": {
+        "code": "Code",
+        "floor_score": "Floor score",
+        "is_final": "Final exam",
+        "max_score": "Max score",
+        "name": "Component name",
+        "weight": "Weight (%)"
+      },
+      "delete": {
+        "desc": "Confirm deleting this grade component?",
+        "title": "Delete grade component"
+      },
+      "edit_modal": {
+        "title": "Edit grade component"
+      },
+      "errors": {
+        "code_required": "Code is required",
+        "max_score_required": "Enter the max score",
+        "name_required": "Name is required",
+        "weight_required": "Enter the weight"
+      },
+      "fields": {
+        "code": "Component code",
+        "floor_score": "Floor score",
+        "is_final": "Is the final exam component",
+        "max_score": "Max score",
+        "name": "Component name",
+        "name_placeholder": "e.g. Coursework",
+        "weight": "Weight (%)"
+      },
+      "page": {
+        "add_btn": "Add component",
+        "section_placeholder": "Select section...",
+        "select_section": "Select course section",
+        "subtitle": "Configure grade components for each course section",
+        "title": "Section grade components"
+      },
+      "tab_title": "Score components"
+    },
+    "semesters": {
+      "add_modal": {
+        "title": "Add semester"
+      },
+      "bulk_delete": {
+        "description": "Are you sure you want to delete the selected semesters?",
+        "title": "Delete selected semesters"
+      },
+      "columns": {
+        "code": "Code",
+        "is_current": "Current",
+        "name": "Semester name",
+        "order_no": "Order",
+        "status": "Status",
+        "stt": "No.",
+        "term_type": "Term type"
+      },
+      "delete_confirm": {
+        "description": "Are you sure you want to delete this semester?",
+        "title": "Delete semester"
+      },
+      "edit_modal": {
+        "title": "Update semester"
+      },
+      "empty": "No semesters yet",
+      "form": {
+        "academic_year_id": {
+          "label": "Academic year",
+          "placeholder": "Select academic year",
+          "required": "Please select an academic year"
+        },
+        "code": {
+          "label": "Semester code",
+          "placeholder": "e.g. HK1-2024",
+          "required": "Please enter the semester code"
+        },
+        "is_current": {
+          "label": "Current semester",
+          "placeholder": "Select"
+        },
+        "name": {
+          "label": "Semester name",
+          "placeholder": "e.g. Semester 1, 2024-2025"
+        },
+        "order_no": {
+          "label": "Order"
+        },
+        "status": {
+          "label": "Status",
+          "placeholder": "Select status"
+        },
+        "term_type": {
+          "label": "Term type",
+          "placeholder": "Select term type"
+        }
+      },
+      "page_title": "Semesters",
+      "search_placeholder": "Search by code, name...",
+      "term_type": {
+        "main": "Main term",
+        "summer": "Summer term",
+        "supplementary": "Supplementary term"
+      }
+    },
+    "subjects": {
+      "add_modal": {
+        "title": "Add subject"
+      },
+      "bulk_delete": {
+        "description": "Are you sure you want to delete the selected subjects?",
+        "title": "Delete selected subjects"
+      },
+      "columns": {
+        "code": "Code",
+        "credits": "Credits",
+        "english_name": "English name",
+        "grade_kind": "Grading type",
+        "name": "Subject name",
+        "practice_hours": "Practice hrs",
+        "status": "Status",
+        "stt": "No.",
+        "subject_type": "Subject type",
+        "theory_hours": "Theory hrs"
+      },
+      "delete_confirm": {
+        "description": "Are you sure you want to delete this subject?",
+        "title": "Delete subject"
+      },
+      "edit_modal": {
+        "title": "Update subject"
+      },
+      "empty": "No subjects yet",
+      "form": {
+        "code": {
+          "label": "Subject code",
+          "placeholder": "e.g. HP-MATH101-01",
+          "required": "Please enter the subject code"
+        },
+        "course_id": {
+          "label": "Course",
+          "placeholder": "Select course"
+        },
+        "credits": {
+          "label": "Credits"
+        },
+        "department_id": {
+          "label": "Department ID",
+          "placeholder": "Enter department ID"
+        },
+        "english_name": {
+          "label": "English name",
+          "placeholder": "e.g. Advanced Mathematics A1"
+        },
+        "grade_kind": {
+          "label": "Grading type",
+          "placeholder": "Select type"
+        },
+        "name": {
+          "label": "Subject name",
+          "placeholder": "e.g. Advanced Mathematics A1",
+          "required": "Please enter the subject name"
+        },
+        "practice_hours": {
+          "label": "Practice hours"
+        },
+        "status": {
+          "label": "Status",
+          "placeholder": "Select status"
+        },
+        "subject_type": {
+          "label": "Subject type",
+          "placeholder": "Select type"
+        },
+        "theory_hours": {
+          "label": "Theory hours"
+        }
+      },
+      "grade_kind": {
+        "exempt": "Exempt",
+        "numeric": "Numeric",
+        "pass_fail": "Pass/Fail"
+      },
+      "page_title": "Subjects",
+      "search_placeholder": "Search by code, subject name...",
+      "subject_type": {
+        "elective": "Elective",
+        "general": "General education",
+        "required": "Required"
+      },
+      "detail": {
+        "page_title": "Subject details",
+        "page_subtitle": "Subject information and relations",
+        "tab_info": "Information"
+      }
+    }
+  },
+  "dashboard": {
+    "page_title": "Home",
+    "role_wip": "Dashboard for this role is under development",
+    "quick_access": "Quick access",
+    "welcome": {
+      "greeting": "Hello, {{name}}",
+      "guest": "Administrator"
+    },
+    "context": {
+      "year": "Academic year {{year}}",
+      "semester": "Semester {{semester}}"
+    },
+    "common": {
+      "no_data": "No data",
+      "view_all": "View all"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive",
+      "pending": "Pending",
+      "eligible": "Eligible"
+    },
+    "stats": {
+      "students": "Total students",
+      "lecturers": "Total lecturers",
+      "subjects": "Subjects",
+      "sections": "Course sections",
+      "training_programs": "Training programs",
+      "warnings": "Academic warnings",
+      "appeals_pending": "Pending appeals",
+      "eligible_graduates": "Eligible graduates"
+    },
+    "charts": {
+      "subject_status": "Subjects by status",
+      "sections_by_semester": "Course sections by semester"
+    },
+    "lists": {
+      "pending_appeals": "Pending grade appeals",
+      "no_appeals": "No pending appeals",
+      "eligible_graduates": "Graduation-eligible students",
+      "no_graduates": "No eligible students yet"
+    },
+    "quick_actions": {
+      "title": "Quick actions",
+      "grade_entry": "Enter grades",
+      "add_section": "Add section",
+      "graduation": "Graduation review",
+      "users": "Manage users"
+    }
+  },
+  "soan_giang": {
+    "add_lesson": "Add interactive lesson",
+    "new_content_title": "New lesson",
+    "dropdown": {
+      "add_interaction": "Add new interaction",
+      "new_interactive_lesson": "New interactive lesson",
+      "upload_local": "Upload from device (HTML, SCORM)",
+      "add_from_my_interactions": "Add from my interactive library",
+      "add_material": "Add material",
+      "upload_material_local": "Upload from device",
+      "add_from_my_materials": "Add from my material library"
+    },
+    "picker": {
+      "title": "Choose a lesson type",
+      "title_theory": "Choose a material type (Theory)",
+      "title_exercise": "Choose an exercise type",
+      "search_placeholder": "Search lesson types…",
+      "no_result": "No matching lesson type found.",
+      "not_installed": "Not installed on the H5P server"
+    },
+    "content_picker": {
+      "coming_soon": "Coming soon",
+      "coming_soon_hint": "This type is not installed on the content server yet"
+    },
+    "groups": {
+      "video": "Interactive video",
+      "quiz": "Questions & Quizzes",
+      "presentation": "Presentations & Books",
+      "document": "Documents & Layout",
+      "game": "Learning games",
+      "other": "Other"
+    },
+    "actions": {
+      "save": "Save",
+      "cancel": "Cancel",
+      "preview": "Preview",
+      "close_preview": "Close preview",
+      "edit": "Edit",
+      "delete": "Delete",
+      "download": "Download",
+      "retry": "Retry"
+    },
+    "states": {
+      "loading_editor": "Loading editor…",
+      "loading_player": "Loading content…",
+      "loading_structure": "Loading learning materials…"
+    },
+    "errors": {
+      "server_unreachable": "Cannot reach the H5P server. Please try again.",
+      "save_failed": "Failed to save the lesson. Please try again.",
+      "missing_course": "Course not found. Please check the URL.",
+      "load_structure_failed": "Failed to load learning materials. Please try again."
+    },
+    "toasts": {
+      "create_success": "Interactive lesson created successfully",
+      "create_failed": "Failed to create interactive lesson"
+    },
+    "types": {
+      "interactive_video": {
+        "label": "Interactive video",
+        "desc": "Add questions and notes inside a lecture video"
+      },
+      "question_set": {
+        "label": "Question set (Quiz)",
+        "desc": "Combine several questions into a short quiz"
+      },
+      "single_choice_set": {
+        "label": "Single choice",
+        "desc": "Questions with exactly one correct answer"
+      },
+      "multi_choice": {
+        "label": "Multiple choice",
+        "desc": "Questions allowing several correct answers"
+      },
+      "blanks": {
+        "label": "Fill in the blanks",
+        "desc": "Complete sentences with the missing words"
+      },
+      "drag_text": {
+        "label": "Drag the words",
+        "desc": "Drag words into the correct gaps in a text"
+      },
+      "true_false": {
+        "label": "True / False",
+        "desc": "A statement to mark as true or false"
+      },
+      "essay": {
+        "label": "Essay",
+        "desc": "Open question graded manually by the lecturer"
+      },
+      "mark_the_words": {
+        "label": "Mark the words",
+        "desc": "Click the correct words within a passage"
+      },
+      "drag_question": {
+        "label": "Drag and drop",
+        "desc": "Match or arrange items by dragging"
+      },
+      "summary": {
+        "label": "Summary",
+        "desc": "Reinforce a lesson by picking the best statement"
+      },
+      "dictation": {
+        "label": "Dictation",
+        "desc": "Listen and type the content to practise spelling"
+      },
+      "guess_the_answer": {
+        "label": "Guess the answer",
+        "desc": "Show a hint then reveal the answer"
+      },
+      "questionnaire": {
+        "label": "Questionnaire",
+        "desc": "Collect feedback through a set of survey questions"
+      },
+      "personality_quiz": {
+        "label": "Personality quiz",
+        "desc": "A quiz that classifies based on choices"
+      },
+      "multi_media_choice": {
+        "label": "Image choice",
+        "desc": "Pick the correct answer shown as images/media"
+      },
+      "sort_paragraphs": {
+        "label": "Sort the paragraphs",
+        "desc": "Arrange paragraphs in the correct order"
+      },
+      "course_presentation": {
+        "label": "Interactive presentation",
+        "desc": "Slide-based lessons with embedded interactions"
+      },
+      "interactive_book": {
+        "label": "Interactive book",
+        "desc": "Combine many pages and content types into a book"
+      },
+      "column": {
+        "label": "Column",
+        "desc": "Stack several interactive contents in a column"
+      },
+      "branching_scenario": {
+        "label": "Branching scenario",
+        "desc": "A learning path that branches by choice"
+      },
+      "accordion": {
+        "label": "Accordion",
+        "desc": "Present concepts in collapsible sections"
+      },
+      "dialog_cards": {
+        "label": "Dialog cards",
+        "desc": "Two-sided cards to memorise terms"
+      },
+      "flashcards": {
+        "label": "Flashcards",
+        "desc": "A set of flashcards for vocabulary and concepts"
+      },
+      "documentation_tool": {
+        "label": "Documentation tool",
+        "desc": "Guide learners to complete a document step by step"
+      },
+      "cornell": {
+        "label": "Cornell notes",
+        "desc": "A Cornell note-taking template for learners"
+      },
+      "structure_strip": {
+        "label": "Structure strip",
+        "desc": "Support writing paragraphs with a fixed layout"
+      },
+      "timeline": {
+        "label": "Timeline",
+        "desc": "Present events along a timeline"
+      },
+      "chart": {
+        "label": "Chart",
+        "desc": "Show data with a bar or pie chart"
+      },
+      "memory_game": {
+        "label": "Memory game",
+        "desc": "Flip and match pairs of identical cards"
+      },
+      "crossword": {
+        "label": "Crossword",
+        "desc": "Solve a crossword from the clues"
+      },
+      "find_the_words": {
+        "label": "Find the words",
+        "desc": "Find hidden words in a letter grid"
+      },
+      "image_pair": {
+        "label": "Image pairing",
+        "desc": "Match corresponding pairs of images"
+      },
+      "image_sequencing": {
+        "label": "Image sequencing",
+        "desc": "Arrange images in the correct order"
+      },
+      "arithmetic_quiz": {
+        "label": "Arithmetic quiz",
+        "desc": "Timed arithmetic practice"
+      },
+      "image_hotspots": {
+        "label": "Image hotspots",
+        "desc": "Interactive annotations on an image or diagram"
+      },
+      "image_hotspot_question": {
+        "label": "Find the hotspot",
+        "desc": "Question asking to click the right spot on an image"
+      },
+      "image_multiple_hotspot_question": {
+        "label": "Find multiple hotspots",
+        "desc": "Question asking to click several correct spots"
+      },
+      "image_slider": {
+        "label": "Image slider",
+        "desc": "A slider browsing through many images"
+      },
+      "image_juxtaposition": {
+        "label": "Image juxtaposition",
+        "desc": "Drag a slider to compare two image versions"
+      },
+      "agamotto": {
+        "label": "Image sequence",
+        "desc": "Browse a sequence of images showing change"
+      },
+      "collage": {
+        "label": "Collage",
+        "desc": "Combine several images into one layout"
+      },
+      "three_image": {
+        "label": "Virtual tour 360°",
+        "desc": "Create a virtual tour using 360° images"
+      },
+      "audio": {
+        "label": "Audio",
+        "desc": "Embed an audio clip in the lesson"
+      },
+      "audio_recorder": {
+        "label": "Audio recorder",
+        "desc": "Let learners record their own answers"
+      },
+      "speak_the_words": {
+        "label": "Speak the words",
+        "desc": "Learners answer by voice"
+      },
+      "speak_the_words_set": {
+        "label": "Speak the words set",
+        "desc": "Several questions answered by voice"
+      },
+      "iframe_embed": {
+        "label": "Iframe embed",
+        "desc": "Embed external web content in the lesson"
+      },
+      "kewar_code": {
+        "label": "QR code",
+        "desc": "Generate a QR code for a link or info"
+      },
+      "advent_calendar": {
+        "label": "Event calendar",
+        "desc": "A calendar revealing content day by day"
+      },
+      "ar_scavenger": {
+        "label": "AR scavenger",
+        "desc": "A scavenger hunt using augmented reality"
+      },
+      "twitter_user_feed": {
+        "label": "Twitter feed",
+        "desc": "Show a feed of posts from a Twitter account"
+      }
+    },
+    "structure": {
+      "toc": "TABLE OF CONTENTS",
+      "add_chapter": "Add chapter",
+      "add_lesson": "Add lesson",
+      "empty": "No chapters yet. Click \"Add chapter\" to get started.",
+      "empty_lessons": "This chapter has no lessons yet",
+      "lessons_in_chapter": "Lessons in this chapter",
+      "delete_title": "Confirm structure deletion",
+      "delete_message": "Are you sure you want to delete \"{{name}}\"? This action cannot be undone.",
+      "delete_success": "Structure deleted successfully",
+      "delete_failed": "Failed to delete structure"
+    },
+    "content": {
+      "add_h5p": "Add lesson content",
+      "list_title": "Content list ({{count}})",
+      "empty_lesson": "This lesson has no content yet",
+      "empty_lesson_hint": "Click \"Add lesson content\" to create new content for this lesson",
+      "select_lesson_prompt": "Select a lesson on the left to view and add content",
+      "select_lesson_hint": "Please select a lesson to add content",
+      "type_exercise": "Exercise",
+      "type_lesson": "Lesson",
+      "section_theory": "📘 Theory (Study)",
+      "section_exercise": "📝 Exercises & Assessment",
+      "add_to_section": "Add",
+      "empty_section": "No content yet. Click \"Add\" to create one.",
+      "learn_then_practice": "Study the Theory first, then do the Exercises.",
+      "kind_theory": "Theory",
+      "kind_exercise": "Exercise",
+      "play": "Play",
+      "back_to_list": "Back to list",
+      "untitled": "Untitled content",
+      "view_detail": "View detail →",
+      "drag_hint": "Drag to reorder",
+      "reorder_success": "Order updated.",
+      "reorder_failed": "Failed to update order.",
+      "delete_title": "Delete lesson",
+      "delete_message": "Are you sure you want to delete \"{{name}}\"?",
+      "delete_success": "Lesson deleted.",
+      "delete_failed": "Failed to delete lesson.",
+      "delete_h5p_warning": "Removed from the list, but the original content may still exist on the server."
+    },
+    "publish": {
+      "badge_draft": "Draft",
+      "badge_published": "Published",
+      "publish_btn": "Publish",
+      "unpublish_btn": "Unpublish",
+      "content_published": "Lesson published.",
+      "content_unpublished": "Lesson reverted to draft.",
+      "toggle_failed": "Failed to update publish status."
+    },
+    "docs": {
+      "section_title": "Documents",
+      "add": "+ Add",
+      "view": "View/Download",
+      "loading": "Loading documents…",
+      "empty": "No documents yet.",
+      "delete_title": "Delete document",
+      "delete_message": "Are you sure you want to delete \"{{name}}\"?",
+      "course_section_title": "Course documents",
+      "modal": {
+        "title": "Add learning material",
+        "tab_interactive": "Create interactive lecture",
+        "tab_doc": "Upload digital document",
+        "interactive_hint": "Create an interactive H5P lecture (interactive video, presentation, questions…).",
+        "interactive_cta": "Choose lecture type"
+      },
+      "upload": {
+        "subtitle": "Choose files to upload for this course",
+        "choose_prompt": "Drag & drop or click to choose files",
+        "choose_file": "CHOOSE FILE",
+        "upload_btn": "UPLOAD",
+        "uploading": "Uploading…",
+        "no_file": "No file selected"
+      },
+      "toasts": {
+        "upload_success": "Uploaded {{count}} document(s).",
+        "delete_success": "Document deleted.",
+        "delete_failed": "Failed to delete document."
+      }
+    },
+    "progress": {
+      "summary": "Completed {{completed}}/{{total}} lessons ({{percent}}%)",
+      "completed_badge": "Completed",
+      "mark_btn": "Complete",
+      "unmark_btn": "Study again",
+      "marked": "Lesson marked as complete.",
+      "unmarked": "Lesson completion removed.",
+      "toggle_failed": "Failed to update progress. Please try again."
+    }
+  },
+  "hoc_tap": {
+    "page_title": "Course section materials",
+    "toc": "Course content",
+    "states": {
+      "loading": "Loading materials...",
+      "resolving": "Opening section materials..."
+    },
+    "errors": {
+      "missing_course": "Missing course section id.",
+      "resolve_failed": "Could not open the section materials. Please try again.",
+      "load_failed": "Failed to load learning content."
+    },
+    "actions": {
+      "retry": "Retry",
+      "back": "Back"
+    },
+    "structure": {
+      "empty": "This section has no published content yet.",
+      "empty_lessons": "This chapter has no published lessons yet."
+    },
+    "content": {
+      "select_lesson_prompt": "Select a lesson on the left to start.",
+      "lesson_contents": "Lectures",
+      "empty_section": "This lesson has no published lectures yet.",
+      "play": "Open"
+    },
+    "progress": {
+      "summary": "Completed {{completed}}/{{total}} lessons ({{percent}}%)",
+      "completed_badge": "Completed",
+      "mark_btn": "Mark lesson as complete",
+      "unmark_btn": "Unmark",
+      "marked": "Lesson marked as complete.",
+      "unmarked": "Lesson completion removed.",
+      "toggle_failed": "Failed to update progress. Please try again."
+    },
+    "class_progress": {
+      "tab_title": "Learning progress",
+      "title": "Class learning progress",
+      "subtitle": "Completed / total published lessons per student.",
+      "col_index": "#",
+      "col_student": "Student",
+      "col_completed": "Completed",
+      "col_percent": "Percent",
+      "loading": "Loading progress...",
+      "empty": "No enrolled students yet.",
+      "error": "Failed to load class progress. Please try again.",
+      "retry": "Retry",
+      "be_todo": "There is no aggregated class-progress API for lecturers yet. The table below only lists enrolled students; progress columns await a backend endpoint that returns per-student progress (e.g. GET /gd/v3/course_sections/{section_id}/progress)."
+    }
+  },
+  "super_admin_page": {
+    "title": "SaaS System Management",
+    "subtitle": "{{count}} schools (tenants)",
+    "loading": "Loading schools...",
+    "search_placeholder": "Search by school name or code...",
+    "count": "{{count}} schools",
+    "columns": {
+      "stt": "No.",
+      "name": "School name",
+      "code": "Code",
+      "status": "Status",
+      "subscription_plan": "Subscription plan",
+      "max_users": "Max users",
+      "trial_ends_at": "Trial ends at",
+      "created_at": "Created at",
+      "actions": "Actions"
+    },
+    "status": {
+      "active": "Active",
+      "trial": "Trial",
+      "suspended": "Suspended"
+    },
+    "buttons": {
+      "add_new": "Add school",
+      "retry": "Retry"
+    },
+    "empty": {
+      "no_items": "No schools yet"
+    },
+    "error": {
+      "load_failed": "Failed to load schools"
+    },
+    "toast": {
+      "create_success": "School created successfully",
+      "update_success": "School updated successfully",
+      "save_error": "Failed to save school"
+    },
+    "form": {
+      "add_title": "Add school",
+      "edit_title": "Update school",
+      "save": "Save",
+      "saving": "Saving...",
+      "cancel": "Cancel",
+      "name": {
+        "label": "School name",
+        "placeholder": "Enter school name",
+        "required": "Please enter the school name"
+      },
+      "code": {
+        "label": "School code",
+        "placeholder": "Enter school code",
+        "required": "Please enter the school code"
+      },
+      "status": {
+        "label": "Status",
+        "placeholder": "Select status",
+        "required": "Please select a status"
+      },
+      "subscription_plan": {
+        "label": "Subscription plan",
+        "placeholder": "e.g. free, standard, premium"
+      },
+      "max_users": {
+        "label": "Max users",
+        "placeholder": "Enter max users",
+        "invalid": "Max users must be a non-negative number"
+      },
+      "trial_ends_at": {
+        "label": "Trial ends at",
+        "placeholder": "Select date"
+      },
+      "is_active": {
+        "label": "Active",
+        "active": "Active",
+        "inactive": "Inactive"
+      }
+    }
+  }
+}

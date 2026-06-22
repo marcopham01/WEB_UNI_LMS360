@@ -1,0 +1,40 @@
+import { Meta, Canvas, Story, ArgsTable } from "@storybook/blocks";
+import { Input } from "@/components/ui";
+
+<Meta title="UI/Input/Docs" component={Input} />
+
+# Input
+
+Form input with label, prefix/suffix, error, and description support.
+
+## Usage
+
+<Canvas>
+  <Story name="Default">
+    <Input label="Email" placeholder="you@example.com" />
+  </Story>
+</Canvas>
+
+## States
+
+<Canvas>
+  <Story name="With prefix/suffix">
+    <div className="w-80 space-y-4">
+      <Input
+        label="With prefix"
+        prefix={<span>@</span>}
+        placeholder="username"
+      />
+      <Input
+        label="With suffix"
+        suffix={<span>.com</span>}
+        placeholder="domain"
+      />
+      <Input label="Error" error="Invalid value" placeholder="Error state" />
+    </div>
+  </Story>
+</Canvas>
+
+## Props
+
+<ArgsTable />

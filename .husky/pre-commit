@@ -1,0 +1,20 @@
+#
+# pre-commit (LMS360 frontend) — chạy `vitest related` cho các file src/*.ts(x)
+# được stage (chỉ chạy test có import tới file đổi). Cấu hình: WARN-ONLY (in kết
+# quả, KHÔNG chặn commit). Bỏ qua bằng: git commit --no-verify.
+#
+
+CHANGED="$(git diff --cached --name-only --diff-filter=ACM | grep -E '^src/.*\.(ts|tsx)$' || true)"
+[ -z "$CHANGED" ] && exit 0
+
+echo "▶ pre-commit: vitest related cho file FE thay đổi:"
+printf '%s\n' "$CHANGED" | sed 's/^/   • /'
+
+# --passWithNoTests: không báo lỗi khi file đổi không có test liên quan.
+# shellcheck disable=SC2086
+if pnpm exec vitest related --run --passWithNoTests $CHANGED; then
+  echo "✅ pre-commit: test FE liên quan PASS."
+else
+  echo "⚠️  pre-commit: test FE FAIL — VẪN cho commit (warn-only)."
+fi
+exit 0

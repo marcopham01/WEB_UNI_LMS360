@@ -1,0 +1,44 @@
+import { Meta, Canvas, Story, ArgsTable } from "@storybook/blocks";
+import {
+  Accordion,
+  AccordionItem,
+  AccordionButton,
+  AccordionPanel,
+} from "@/components/ui/Accordion";
+
+<Meta title="UI/Accordion/Docs" component={Accordion} />
+
+# Accordion
+
+Disclosure to show/hide content. Supports multiple items and keyboard nav.
+
+## Usage
+
+<Canvas>
+  <Story name="Default">
+    <div className="w-[360px]">
+      <Accordion defaultValue={"item-1"}>
+        <AccordionItem value="item-1" className="border-b border-gray-200">
+          <AccordionButton className="w-full py-3 text-left">
+            Item 1
+          </AccordionButton>
+          <AccordionPanel className="p-3 text-sm text-gray-600">
+            Content for item 1
+          </AccordionPanel>
+        </AccordionItem>
+        <AccordionItem value="item-2" className="border-b border-gray-200">
+          <AccordionButton className="w-full py-3 text-left">
+            Item 2
+          </AccordionButton>
+          <AccordionPanel className="p-3 text-sm text-gray-600">
+            Content for item 2
+          </AccordionPanel>
+        </AccordionItem>
+      </Accordion>
+    </div>
+  </Story>
+</Canvas>
+
+## Props
+
+<ArgsTable />
